@@ -3312,9 +3312,9 @@
         "statTags": []
       },
       {
-        "name": "Leech Lifeforce III",
-        "slug": "Leech_Lifeforce_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leech_Lifeforce_III",
+        "name": "Leech Lifeforce IV",
+        "slug": "Leech_Lifeforce_IV",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leech_Lifeforce_IV",
         "description": "Leech the soul of your target, dealing 80 Corruption Damage every 6 seconds and restoring your Health by the same amount for 1 minute.",
         "category": "Evo",
         "categorySlug": "Skill_Evocation",
@@ -7376,9 +7376,9 @@
       "statTags": []
     },
     {
-      "name": "Leech Lifeforce III",
-      "slug": "Leech_Lifeforce_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leech_Lifeforce_III",
+      "name": "Leech Lifeforce IV",
+      "slug": "Leech_Lifeforce_IV",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leech_Lifeforce_IV",
       "description": "Leech the soul of your target, dealing 80 Corruption Damage every 6 seconds and restoring your Health by the same amount for 1 minute.",
       "category": "Evo",
       "categorySlug": "Skill_Evocation",

@@ -1,9 +1,9 @@
 {
   "source": "https://monstersandmemories.miraheze.org/wiki/Spells_By_Class",
-  "fetchedAt": "2026-11-10T04:34:24.702Z",
+  "fetchedAt": "2026-12-02T00:26:06.225Z",
   "classCount": 18,
-  "totalEntries": 1631,
-  "uniqueEntries": 1397,
+  "totalEntries": 1617,
+  "uniqueEntries": 1382,
   "tags": [
     "damage",
     "dot",
@@ -43,5 +43,5 @@
     "aoe",
     "mana-drain"
   ],
-  "taggedAt": "2026-11-10T04:34:24.702Z"
+  "taggedAt": "2026-12-02T00:26:06.225Z"
 }

@@ -116,10 +116,11 @@ export const CREDIT_SECTIONS = [
         contrib("Nindaan"),
         file("Evershade Weald", "Evershade Weald june 26.jpg"),
       ]),
-      person("Skoop", "Rothold, Fallen Watch.", [
+      person("Skoop", "Rothold, Fallen Watch, Sunken Resort.", [
         contrib("Skoop"),
         file("Rothold", "Rothold map by skoop.png"),
         file("Fallen Watch", "Fallen watch map by skoop.png"),
+        file("Sunken Resort", "Sunken resort.png"),
       ]),
       person("Walabus Ala'bus", "Faelindral, Fallen Pass, Tomb of the Last Wyrmsbane.", [
         contrib("Walabus Ala'bus"),

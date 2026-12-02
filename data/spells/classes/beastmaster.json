@@ -197,9 +197,9 @@
         "statTags": []
       },
       {
-        "name": "Fear Beast",
-        "slug": "Fear_Beast",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Fear_Beast",
+        "name": "Fear Beasts",
+        "slug": "Fear_Beasts",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Fear_Beasts",
         "description": "Fear a target beast, causing them to flee for 18 seconds. This spell has a slight chance to be removed by damage.",
         "category": "Alt",
         "categorySlug": "Skill_Alteration",
@@ -2923,9 +2923,9 @@
       "statTags": []
     },
     {
-      "name": "Fear Beast",
-      "slug": "Fear_Beast",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Fear_Beast",
+      "name": "Fear Beasts",
+      "slug": "Fear_Beasts",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Fear_Beasts",
       "description": "Fear a target beast, causing them to flee for 18 seconds. This spell has a slight chance to be removed by damage.",
       "category": "Alt",
       "categorySlug": "Skill_Alteration",

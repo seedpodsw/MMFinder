@@ -4,7 +4,7 @@
   "type": "spell",
   "sectionTitle": "Seasonal Exclusive Spells",
   "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Druid",
-  "entryCount": 149,
+  "entryCount": 150,
   "levels": [
     1,
     4,
@@ -3388,35 +3388,6 @@
     ],
     "44": [
       {
-        "name": "Burning Sun",
-        "slug": "Burning_Sun",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Burning_Sun",
-        "description": "Expose your target to the burning sun, dealing 259 Fire Damage.",
-        "category": "Evo",
-        "categorySlug": "Skill_Evocation",
-        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
-        "location": "Vendor",
-        "mana": 0,
-        "castTime": null,
-        "level": 44,
-        "type": "spell",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "amount": 259,
-            "damageType": "Fire",
-            "display": "259 Fire dmg",
-            "sortKey": 259
-          }
-        ],
-        "valuesSummary": "259 Fire dmg",
-        "statTags": []
-      },
-      {
         "name": "Diamondskin",
         "slug": "Diamondskin",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Diamondskin",
@@ -3425,7 +3396,7 @@
         "categorySlug": "Skill_Abjuration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 90,
         "castTime": null,
         "level": 44,
         "type": "spell",
@@ -3454,12 +3425,12 @@
         "name": "Greater Gust of Wind",
         "slug": "Greater_Gust_of_Wind",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Gust_of_Wind",
-        "description": "Buffet your target with a gust of wind, dealing 170 Magic Damage and interrupting their casting.",
+        "description": "Buffet your target with a gust of wind, dealing 301 Magic Damage and interrupting their casting.",
         "category": "Evo",
         "categorySlug": "Skill_Evocation",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 135,
         "castTime": null,
         "level": 44,
         "type": "spell",
@@ -3471,13 +3442,13 @@
         "effects": [
           {
             "kind": "damage",
-            "amount": 170,
+            "amount": 301,
             "damageType": "Magic",
-            "display": "170 Magic dmg",
-            "sortKey": 170
+            "display": "301 Magic dmg",
+            "sortKey": 301
           }
         ],
-        "valuesSummary": "170 Magic dmg",
+        "valuesSummary": "301 Magic dmg",
         "statTags": []
       },
       {
@@ -3539,12 +3510,12 @@
         "name": "Summer's Grace",
         "slug": "Summer's_Grace",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Summer's_Grace",
-        "description": "Bless your target with the grace of summer, restoring 750 Health. Additionally, if the target is under the effect of any spell in the Touch line, this spell gains a healing bonus.",
+        "description": "Bless your target with the grace of summer, restoring 463 Health. Additionally, if the target is under the effect of any spell in the Touch line, this spell gains a healing bonus.",
         "category": "Alt",
         "categorySlug": "Skill_Alteration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 305,
         "castTime": null,
         "level": 44,
         "type": "spell",
@@ -3555,24 +3526,24 @@
         "effects": [
           {
             "kind": "heal",
-            "amount": 750,
-            "display": "750 heal",
-            "sortKey": 750
+            "amount": 463,
+            "display": "463 heal",
+            "sortKey": 463
           }
         ],
-        "valuesSummary": "750 heal",
+        "valuesSummary": "463 heal",
         "statTags": []
       },
       {
         "name": "Thorny Barrier",
         "slug": "Thorny_Barrier",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Thorny_Barrier",
-        "description": "Surround your target with a thorny barrier, granting them a Damage Shield that deals 25 damage when hit for 30 minutes.",
+        "description": "Surround your target with a thorny barrier, granting them a Damage Shield that deals 25 damage when hit for 10 minutes.",
         "category": "Abj",
         "categorySlug": "Skill_Abjuration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 125,
         "castTime": null,
         "level": 44,
         "type": "spell",
@@ -3594,15 +3565,49 @@
         "statTags": []
       },
       {
+        "name": "Union of Diamond",
+        "slug": "Union_of_Diamond",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Union_of_Diamond",
+        "description": "Coats your party skin as hard as diamond, increasing their Armor Class by 20 for 1 hour.",
+        "category": "Abj",
+        "categorySlug": "Skill_Abjuration",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
+        "location": "Vendor",
+        "mana": 360,
+        "castTime": null,
+        "level": 44,
+        "type": "spell",
+        "tags": [
+          "buff",
+          "utility",
+          "AC"
+        ],
+        "primaryTag": "buff",
+        "effects": [
+          {
+            "kind": "buff",
+            "stat": "Armor Class",
+            "amount": 20,
+            "display": "+20 Armor Class",
+            "sortKey": 20,
+            "statTag": "AC"
+          }
+        ],
+        "valuesSummary": "+20 Armor Class",
+        "statTags": [
+          "AC"
+        ]
+      },
+      {
         "name": "Winter's Wrath",
         "slug": "Winter's_Wrath",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Winter's_Wrath",
-        "description": "Freeze your target with winter's wrath, dealing 298 (L1.44) to 340 (L1.5) Cold Damage and decreasing their Movement Speed by 25% for 3 seconds. Additionally, if the target is under the effect of any spell in the Embers line, this spell gains a damage bonus.",
+        "description": "Freeze your target with winter's wrath, dealing 526 (L44) to 600 (L55) Cold Damage and decreasing their Movement Speed by 25% for 3 seconds.",
         "category": "Evo",
         "categorySlug": "Skill_Evocation",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 271,
         "castTime": null,
         "level": 44,
         "type": "spell",
@@ -3614,6 +3619,16 @@
         "primaryTag": "damage",
         "effects": [
           {
+            "kind": "damage",
+            "min": 526,
+            "max": 600,
+            "minLevel": 44,
+            "maxLevel": 55,
+            "damageType": "Cold",
+            "display": "526–600 Cold dmg (L44–L55)",
+            "sortKey": 600
+          },
+          {
             "kind": "debuff",
             "stat": "Movement Speed",
             "min": 25,
@@ -3623,7 +3638,7 @@
             "sortKey": 25
           }
         ],
-        "valuesSummary": "−25%",
+        "valuesSummary": "526–600 Cold dmg (L44–L55) · −25%",
         "statTags": []
       }
     ],
@@ -3637,7 +3652,7 @@
         "categorySlug": "Skill_Alteration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 55,
         "castTime": null,
         "level": 48,
         "type": "spell",
@@ -3708,15 +3723,48 @@
         "statTags": []
       },
       {
-        "name": "Greater Regeneration",
-        "slug": "Greater_Regeneration",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Regeneration",
-        "description": "Greatly regenerate your target, increasing their Health Regeneration by 11 for 10 minutes.",
+        "name": "Greater Communion of Greater Regeneration",
+        "slug": "Greater_Communion_of_Greater_Regeneration",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Communion_of_Greater_Regeneration",
+        "description": "Greatly regenerate your party, increasing their Health Regeneration by 11 for 1 hour.",
         "category": "Alt",
         "categorySlug": "Skill_Alteration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 300,
+        "castTime": null,
+        "level": 48,
+        "type": "spell",
+        "tags": [
+          "buff",
+          "HP REGEN"
+        ],
+        "primaryTag": "buff",
+        "effects": [
+          {
+            "kind": "buff",
+            "stat": "Health Regeneration",
+            "amount": 11,
+            "display": "+11 Health Regeneration",
+            "sortKey": 11,
+            "statTag": "HP REGEN"
+          }
+        ],
+        "valuesSummary": "+11 Health Regeneration",
+        "statTags": [
+          "HP REGEN"
+        ]
+      },
+      {
+        "name": "Greater Regeneration",
+        "slug": "Greater_Regeneration",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Regeneration",
+        "description": "Greatly regenerate your target, increasing their Health Regeneration by 11 for 1 hour.",
+        "category": "Alt",
+        "categorySlug": "Skill_Alteration",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
+        "location": "Vendor",
+        "mana": 150,
         "castTime": null,
         "level": 48,
         "type": "spell",
@@ -3762,15 +3810,15 @@
         "statTags": []
       },
       {
-        "name": "Smoldering Embers",
-        "slug": "Smoldering_Embers",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Smoldering_Embers",
-        "description": "Ignite your target with smoldering embers, dealing 30 Fire Damage every 6 seconds and decreasing their Armor Class by 15 for 1 minute. This spell requires a Fire Beetle Eye.",
+        "name": "Savage Frostbite",
+        "slug": "Savage_Frostbite",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Savage_Frostbite",
+        "description": "Expose your target to frostbite, dealing 88 (L55) to 114 (L56) Cold Damage every 6 seconds and decreasing their Armor Class by 25 for 1 minute.",
         "category": "Evo",
         "categorySlug": "Skill_Evocation",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 197,
         "castTime": null,
         "level": 48,
         "type": "spell",
@@ -3783,38 +3831,40 @@
         "effects": [
           {
             "kind": "dot",
-            "min": 30,
-            "max": 30,
+            "min": 88,
+            "max": 114,
+            "minLevel": 55,
+            "maxLevel": 56,
             "interval": 6,
             "duration": 60,
-            "damageType": "Fire",
-            "display": "30 Fire/6s (60s)",
-            "sortKey": 300
+            "damageType": "Cold",
+            "display": "88–114 Cold/6s (60s) (L55–L56)",
+            "sortKey": 1140
           },
           {
             "kind": "debuff",
             "stat": "Armor Class",
-            "amount": 15,
-            "display": "−15 Armor Class",
-            "sortKey": 15,
+            "amount": 25,
+            "display": "−25 Armor Class",
+            "sortKey": 25,
             "statTag": "AC"
           }
         ],
-        "valuesSummary": "30 Fire/6s (60s) · −15 Armor Class",
+        "valuesSummary": "88–114 Cold/6s (60s) (L55–L56) · −25 Armor Class",
         "statTags": [
           "AC"
         ]
       },
       {
-        "name": "Superior Heal",
-        "slug": "Superior_Heal",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Superior_Heal",
-        "description": "Massively heal your target, restoring 850 Health.",
+        "name": "Spark of Creation",
+        "slug": "Spark_of_Creation",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spark_of_Creation",
+        "description": "Gift your target a spark of creation, restoring 333 Health.",
         "category": "Alt",
         "categorySlug": "Skill_Alteration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": 0,
+        "mana": 206,
         "castTime": null,
         "level": 48,
         "type": "spell",
@@ -3825,12 +3875,12 @@
         "effects": [
           {
             "kind": "heal",
-            "amount": 850,
-            "display": "850 heal",
-            "sortKey": 850
+            "amount": 333,
+            "display": "333 heal",
+            "sortKey": 333
           }
         ],
-        "valuesSummary": "850 heal",
+        "valuesSummary": "333 heal",
         "statTags": []
       }
     ],
@@ -7798,35 +7848,6 @@
       "statTags": []
     },
     {
-      "name": "Burning Sun",
-      "slug": "Burning_Sun",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Burning_Sun",
-      "description": "Expose your target to the burning sun, dealing 259 Fire Damage.",
-      "category": "Evo",
-      "categorySlug": "Skill_Evocation",
-      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
-      "location": "Vendor",
-      "mana": 0,
-      "castTime": null,
-      "level": 44,
-      "type": "spell",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "amount": 259,
-          "damageType": "Fire",
-          "display": "259 Fire dmg",
-          "sortKey": 259
-        }
-      ],
-      "valuesSummary": "259 Fire dmg",
-      "statTags": []
-    },
-    {
       "name": "Diamondskin",
       "slug": "Diamondskin",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Diamondskin",
@@ -7835,7 +7856,7 @@
       "categorySlug": "Skill_Abjuration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 90,
       "castTime": null,
       "level": 44,
       "type": "spell",
@@ -7864,12 +7885,12 @@
       "name": "Greater Gust of Wind",
       "slug": "Greater_Gust_of_Wind",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Gust_of_Wind",
-      "description": "Buffet your target with a gust of wind, dealing 170 Magic Damage and interrupting their casting.",
+      "description": "Buffet your target with a gust of wind, dealing 301 Magic Damage and interrupting their casting.",
       "category": "Evo",
       "categorySlug": "Skill_Evocation",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 135,
       "castTime": null,
       "level": 44,
       "type": "spell",
@@ -7881,13 +7902,13 @@
       "effects": [
         {
           "kind": "damage",
-          "amount": 170,
+          "amount": 301,
           "damageType": "Magic",
-          "display": "170 Magic dmg",
-          "sortKey": 170
+          "display": "301 Magic dmg",
+          "sortKey": 301
         }
       ],
-      "valuesSummary": "170 Magic dmg",
+      "valuesSummary": "301 Magic dmg",
       "statTags": []
     },
     {
@@ -7949,12 +7970,12 @@
       "name": "Summer's Grace",
       "slug": "Summer's_Grace",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Summer's_Grace",
-      "description": "Bless your target with the grace of summer, restoring 750 Health. Additionally, if the target is under the effect of any spell in the Touch line, this spell gains a healing bonus.",
+      "description": "Bless your target with the grace of summer, restoring 463 Health. Additionally, if the target is under the effect of any spell in the Touch line, this spell gains a healing bonus.",
       "category": "Alt",
       "categorySlug": "Skill_Alteration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 305,
       "castTime": null,
       "level": 44,
       "type": "spell",
@@ -7965,24 +7986,24 @@
       "effects": [
         {
           "kind": "heal",
-          "amount": 750,
-          "display": "750 heal",
-          "sortKey": 750
+          "amount": 463,
+          "display": "463 heal",
+          "sortKey": 463
         }
       ],
-      "valuesSummary": "750 heal",
+      "valuesSummary": "463 heal",
       "statTags": []
     },
     {
       "name": "Thorny Barrier",
       "slug": "Thorny_Barrier",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Thorny_Barrier",
-      "description": "Surround your target with a thorny barrier, granting them a Damage Shield that deals 25 damage when hit for 30 minutes.",
+      "description": "Surround your target with a thorny barrier, granting them a Damage Shield that deals 25 damage when hit for 10 minutes.",
       "category": "Abj",
       "categorySlug": "Skill_Abjuration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 125,
       "castTime": null,
       "level": 44,
       "type": "spell",
@@ -8004,15 +8025,49 @@
       "statTags": []
     },
     {
+      "name": "Union of Diamond",
+      "slug": "Union_of_Diamond",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Union_of_Diamond",
+      "description": "Coats your party skin as hard as diamond, increasing their Armor Class by 20 for 1 hour.",
+      "category": "Abj",
+      "categorySlug": "Skill_Abjuration",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Abjuration",
+      "location": "Vendor",
+      "mana": 360,
+      "castTime": null,
+      "level": 44,
+      "type": "spell",
+      "tags": [
+        "buff",
+        "utility",
+        "AC"
+      ],
+      "primaryTag": "buff",
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "Armor Class",
+          "amount": 20,
+          "display": "+20 Armor Class",
+          "sortKey": 20,
+          "statTag": "AC"
+        }
+      ],
+      "valuesSummary": "+20 Armor Class",
+      "statTags": [
+        "AC"
+      ]
+    },
+    {
       "name": "Winter's Wrath",
       "slug": "Winter's_Wrath",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Winter's_Wrath",
-      "description": "Freeze your target with winter's wrath, dealing 298 (L1.44) to 340 (L1.5) Cold Damage and decreasing their Movement Speed by 25% for 3 seconds. Additionally, if the target is under the effect of any spell in the Embers line, this spell gains a damage bonus.",
+      "description": "Freeze your target with winter's wrath, dealing 526 (L44) to 600 (L55) Cold Damage and decreasing their Movement Speed by 25% for 3 seconds.",
       "category": "Evo",
       "categorySlug": "Skill_Evocation",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 271,
       "castTime": null,
       "level": 44,
       "type": "spell",
@@ -8024,6 +8079,16 @@
       "primaryTag": "damage",
       "effects": [
         {
+          "kind": "damage",
+          "min": 526,
+          "max": 600,
+          "minLevel": 44,
+          "maxLevel": 55,
+          "damageType": "Cold",
+          "display": "526–600 Cold dmg (L44–L55)",
+          "sortKey": 600
+        },
+        {
           "kind": "debuff",
           "stat": "Movement Speed",
           "min": 25,
@@ -8033,7 +8098,7 @@
           "sortKey": 25
         }
       ],
-      "valuesSummary": "−25%",
+      "valuesSummary": "526–600 Cold dmg (L44–L55) · −25%",
       "statTags": []
     },
     {
@@ -8045,7 +8110,7 @@
       "categorySlug": "Skill_Alteration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 55,
       "castTime": null,
       "level": 48,
       "type": "spell",
@@ -8116,15 +8181,48 @@
       "statTags": []
     },
     {
-      "name": "Greater Regeneration",
-      "slug": "Greater_Regeneration",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Regeneration",
-      "description": "Greatly regenerate your target, increasing their Health Regeneration by 11 for 10 minutes.",
+      "name": "Greater Communion of Greater Regeneration",
+      "slug": "Greater_Communion_of_Greater_Regeneration",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Communion_of_Greater_Regeneration",
+      "description": "Greatly regenerate your party, increasing their Health Regeneration by 11 for 1 hour.",
       "category": "Alt",
       "categorySlug": "Skill_Alteration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 300,
+      "castTime": null,
+      "level": 48,
+      "type": "spell",
+      "tags": [
+        "buff",
+        "HP REGEN"
+      ],
+      "primaryTag": "buff",
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "Health Regeneration",
+          "amount": 11,
+          "display": "+11 Health Regeneration",
+          "sortKey": 11,
+          "statTag": "HP REGEN"
+        }
+      ],
+      "valuesSummary": "+11 Health Regeneration",
+      "statTags": [
+        "HP REGEN"
+      ]
+    },
+    {
+      "name": "Greater Regeneration",
+      "slug": "Greater_Regeneration",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Greater_Regeneration",
+      "description": "Greatly regenerate your target, increasing their Health Regeneration by 11 for 1 hour.",
+      "category": "Alt",
+      "categorySlug": "Skill_Alteration",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
+      "location": "Vendor",
+      "mana": 150,
       "castTime": null,
       "level": 48,
       "type": "spell",
@@ -8170,15 +8268,15 @@
       "statTags": []
     },
     {
-      "name": "Smoldering Embers",
-      "slug": "Smoldering_Embers",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Smoldering_Embers",
-      "description": "Ignite your target with smoldering embers, dealing 30 Fire Damage every 6 seconds and decreasing their Armor Class by 15 for 1 minute. This spell requires a Fire Beetle Eye.",
+      "name": "Savage Frostbite",
+      "slug": "Savage_Frostbite",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Savage_Frostbite",
+      "description": "Expose your target to frostbite, dealing 88 (L55) to 114 (L56) Cold Damage every 6 seconds and decreasing their Armor Class by 25 for 1 minute.",
       "category": "Evo",
       "categorySlug": "Skill_Evocation",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 197,
       "castTime": null,
       "level": 48,
       "type": "spell",
@@ -8191,38 +8289,40 @@
       "effects": [
         {
           "kind": "dot",
-          "min": 30,
-          "max": 30,
+          "min": 88,
+          "max": 114,
+          "minLevel": 55,
+          "maxLevel": 56,
           "interval": 6,
           "duration": 60,
-          "damageType": "Fire",
-          "display": "30 Fire/6s (60s)",
-          "sortKey": 300
+          "damageType": "Cold",
+          "display": "88–114 Cold/6s (60s) (L55–L56)",
+          "sortKey": 1140
         },
         {
           "kind": "debuff",
           "stat": "Armor Class",
-          "amount": 15,
-          "display": "−15 Armor Class",
-          "sortKey": 15,
+          "amount": 25,
+          "display": "−25 Armor Class",
+          "sortKey": 25,
           "statTag": "AC"
         }
       ],
-      "valuesSummary": "30 Fire/6s (60s) · −15 Armor Class",
+      "valuesSummary": "88–114 Cold/6s (60s) (L55–L56) · −25 Armor Class",
       "statTags": [
         "AC"
       ]
     },
     {
-      "name": "Superior Heal",
-      "slug": "Superior_Heal",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Superior_Heal",
-      "description": "Massively heal your target, restoring 850 Health.",
+      "name": "Spark of Creation",
+      "slug": "Spark_of_Creation",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spark_of_Creation",
+      "description": "Gift your target a spark of creation, restoring 333 Health.",
       "category": "Alt",
       "categorySlug": "Skill_Alteration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": 0,
+      "mana": 206,
       "castTime": null,
       "level": 48,
       "type": "spell",
@@ -8233,12 +8333,12 @@
       "effects": [
         {
           "kind": "heal",
-          "amount": 850,
-          "display": "850 heal",
-          "sortKey": 850
+          "amount": 333,
+          "display": "333 heal",
+          "sortKey": 333
         }
       ],
-      "valuesSummary": "850 heal",
+      "valuesSummary": "333 heal",
       "statTags": []
     },
     {

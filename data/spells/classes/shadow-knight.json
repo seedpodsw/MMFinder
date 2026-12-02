@@ -815,7 +815,7 @@
         "name": "Reave",
         "slug": "Reave",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave",
-        "description": "Reave your target, dealing 150% Weapon Ratio Damage plus 1 (L10) to 10 (L20) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike ability.",
+        "description": "Reave your target, dealing 150% Weapon Ratio Damage plus 5 (L10) to 15 (L20) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike ability.",
         "category": "Mit",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -836,16 +836,16 @@
           },
           {
             "kind": "damage",
-            "min": 1,
-            "max": 10,
+            "min": 5,
+            "max": 15,
             "minLevel": 10,
             "maxLevel": 20,
             "damageType": "Corruption",
-            "display": "1–10 Corruption dmg (L10–L20)",
-            "sortKey": 10
+            "display": "5–15 Corruption dmg (L10–L20)",
+            "sortKey": 15
           }
         ],
-        "valuesSummary": "150% weapon dmg · 1–10 Corruption dmg (L10–L20)",
+        "valuesSummary": "150% weapon dmg · 5–15 Corruption dmg (L10–L20)",
         "statTags": []
       },
       {
@@ -1054,7 +1054,7 @@
         "name": "Reave II",
         "slug": "Reave_II",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_II",
-        "description": "Reave your target, dealing 160% Weapon Ratio Damage plus 10 (L20) to 20 (L30) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+        "description": "Reave your target, dealing 160% Weapon Ratio Damage plus 15 (L20) to 25 (L30) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
         "category": "Mit",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -1075,16 +1075,16 @@
           },
           {
             "kind": "damage",
-            "min": 10,
-            "max": 20,
+            "min": 15,
+            "max": 25,
             "minLevel": 20,
             "maxLevel": 30,
             "damageType": "Corruption",
-            "display": "10–20 Corruption dmg (L20–L30)",
-            "sortKey": 20
+            "display": "15–25 Corruption dmg (L20–L30)",
+            "sortKey": 25
           }
         ],
-        "valuesSummary": "160% weapon dmg · 10–20 Corruption dmg (L20–L30)",
+        "valuesSummary": "160% weapon dmg · 15–25 Corruption dmg (L20–L30)",
         "statTags": []
       },
       {
@@ -1170,7 +1170,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 40,
         "castTime": null,
         "level": 20,
         "type": "ability",
@@ -1253,7 +1253,7 @@
         "categorySlug": "Skill_Alteration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": null,
+        "mana": 16,
         "castTime": null,
         "level": 22,
         "type": "ability",
@@ -1348,7 +1348,7 @@
         "categorySlug": "Skill_Conjuration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Conjuration",
         "location": "Vendor",
-        "mana": null,
+        "mana": 87,
         "castTime": null,
         "level": 24,
         "type": "ability",
@@ -1395,7 +1395,7 @@
         "categorySlug": "Skill_Conjuration",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Conjuration",
         "location": "Vendor",
-        "mana": null,
+        "mana": 70,
         "castTime": null,
         "level": 26,
         "type": "ability",
@@ -1414,7 +1414,7 @@
         "categorySlug": "Skill_Evocation",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
         "location": "Vendor",
-        "mana": null,
+        "mana": 80,
         "castTime": null,
         "level": 26,
         "type": "ability",
@@ -1528,7 +1528,7 @@
         "name": "Reave III",
         "slug": "Reave_III",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_III",
-        "description": "Reave your target, dealing 170% Weapon Ratio Damage plus 20 (L30) to 30 (L40) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+        "description": "Reave your target, dealing 170% Weapon Ratio Damage plus 25 (L30) to 35 (L40) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
         "category": "Mit",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -1549,16 +1549,16 @@
           },
           {
             "kind": "damage",
-            "min": 20,
-            "max": 30,
+            "min": 25,
+            "max": 35,
             "minLevel": 30,
             "maxLevel": 40,
             "damageType": "Corruption",
-            "display": "20–30 Corruption dmg (L30–L40)",
-            "sortKey": 30
+            "display": "25–35 Corruption dmg (L30–L40)",
+            "sortKey": 35
           }
         ],
-        "valuesSummary": "170% weapon dmg · 20–30 Corruption dmg (L30–L40)",
+        "valuesSummary": "170% weapon dmg · 25–35 Corruption dmg (L30–L40)",
         "statTags": []
       }
     ],
@@ -1762,7 +1762,7 @@
         "name": "Reave IV",
         "slug": "Reave_IV",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_IV",
-        "description": "Reave your target, dealing 180% Weapon Ratio Damage plus 30 (L40) to 40 (L50) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+        "description": "Reave your target, dealing 180% Weapon Ratio Damage plus 35 (L40) to 45 (L50) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
         "category": "Mit",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -1783,16 +1783,16 @@
           },
           {
             "kind": "damage",
-            "min": 30,
-            "max": 40,
+            "min": 35,
+            "max": 45,
             "minLevel": 40,
             "maxLevel": 50,
             "damageType": "Corruption",
-            "display": "30–40 Corruption dmg (L40–L50)",
-            "sortKey": 40
+            "display": "35–45 Corruption dmg (L40–L50)",
+            "sortKey": 45
           }
         ],
-        "valuesSummary": "180% weapon dmg · 30–40 Corruption dmg (L40–L50)",
+        "valuesSummary": "180% weapon dmg · 35–45 Corruption dmg (L40–L50)",
         "statTags": []
       },
       {
@@ -2184,7 +2184,7 @@
         "name": "Reave V",
         "slug": "Reave_V",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_V",
-        "description": "Reave your target, dealing 200% Weapon Ratio Damage plus 40 (L50) to 60 (L60) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+        "description": "Reave your target, dealing 200% Weapon Ratio Damage plus 45 (L50) to 65 (L60) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
         "category": "Mit",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -2205,16 +2205,16 @@
           },
           {
             "kind": "damage",
-            "min": 40,
-            "max": 60,
+            "min": 45,
+            "max": 65,
             "minLevel": 50,
             "maxLevel": 60,
             "damageType": "Corruption",
-            "display": "40–60 Corruption dmg (L50–L60)",
-            "sortKey": 60
+            "display": "45–65 Corruption dmg (L50–L60)",
+            "sortKey": 65
           }
         ],
-        "valuesSummary": "200% weapon dmg · 40–60 Corruption dmg (L50–L60)",
+        "valuesSummary": "200% weapon dmg · 45–65 Corruption dmg (L50–L60)",
         "statTags": []
       }
     ],
@@ -3238,7 +3238,7 @@
       "name": "Reave",
       "slug": "Reave",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave",
-      "description": "Reave your target, dealing 150% Weapon Ratio Damage plus 1 (L10) to 10 (L20) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike ability.",
+      "description": "Reave your target, dealing 150% Weapon Ratio Damage plus 5 (L10) to 15 (L20) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike ability.",
       "category": "Mit",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -3259,16 +3259,16 @@
         },
         {
           "kind": "damage",
-          "min": 1,
-          "max": 10,
+          "min": 5,
+          "max": 15,
           "minLevel": 10,
           "maxLevel": 20,
           "damageType": "Corruption",
-          "display": "1–10 Corruption dmg (L10–L20)",
-          "sortKey": 10
+          "display": "5–15 Corruption dmg (L10–L20)",
+          "sortKey": 15
         }
       ],
-      "valuesSummary": "150% weapon dmg · 1–10 Corruption dmg (L10–L20)",
+      "valuesSummary": "150% weapon dmg · 5–15 Corruption dmg (L10–L20)",
       "statTags": []
     },
     {
@@ -3465,7 +3465,7 @@
       "name": "Reave II",
       "slug": "Reave_II",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_II",
-      "description": "Reave your target, dealing 160% Weapon Ratio Damage plus 10 (L20) to 20 (L30) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+      "description": "Reave your target, dealing 160% Weapon Ratio Damage plus 15 (L20) to 25 (L30) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
       "category": "Mit",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -3486,16 +3486,16 @@
         },
         {
           "kind": "damage",
-          "min": 10,
-          "max": 20,
+          "min": 15,
+          "max": 25,
           "minLevel": 20,
           "maxLevel": 30,
           "damageType": "Corruption",
-          "display": "10–20 Corruption dmg (L20–L30)",
-          "sortKey": 20
+          "display": "15–25 Corruption dmg (L20–L30)",
+          "sortKey": 25
         }
       ],
-      "valuesSummary": "160% weapon dmg · 10–20 Corruption dmg (L20–L30)",
+      "valuesSummary": "160% weapon dmg · 15–25 Corruption dmg (L20–L30)",
       "statTags": []
     },
     {
@@ -3581,7 +3581,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 40,
       "castTime": null,
       "level": 20,
       "type": "ability",
@@ -3660,7 +3660,7 @@
       "categorySlug": "Skill_Alteration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": null,
+      "mana": 16,
       "castTime": null,
       "level": 22,
       "type": "ability",
@@ -3753,7 +3753,7 @@
       "categorySlug": "Skill_Conjuration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Conjuration",
       "location": "Vendor",
-      "mana": null,
+      "mana": 87,
       "castTime": null,
       "level": 24,
       "type": "ability",
@@ -3796,7 +3796,7 @@
       "categorySlug": "Skill_Conjuration",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Conjuration",
       "location": "Vendor",
-      "mana": null,
+      "mana": 70,
       "castTime": null,
       "level": 26,
       "type": "ability",
@@ -3815,7 +3815,7 @@
       "categorySlug": "Skill_Evocation",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Evocation",
       "location": "Vendor",
-      "mana": null,
+      "mana": 80,
       "castTime": null,
       "level": 26,
       "type": "ability",
@@ -3925,7 +3925,7 @@
       "name": "Reave III",
       "slug": "Reave_III",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_III",
-      "description": "Reave your target, dealing 170% Weapon Ratio Damage plus 20 (L30) to 30 (L40) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+      "description": "Reave your target, dealing 170% Weapon Ratio Damage plus 25 (L30) to 35 (L40) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
       "category": "Mit",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -3946,16 +3946,16 @@
         },
         {
           "kind": "damage",
-          "min": 20,
-          "max": 30,
+          "min": 25,
+          "max": 35,
           "minLevel": 30,
           "maxLevel": 40,
           "damageType": "Corruption",
-          "display": "20–30 Corruption dmg (L30–L40)",
-          "sortKey": 30
+          "display": "25–35 Corruption dmg (L30–L40)",
+          "sortKey": 35
         }
       ],
-      "valuesSummary": "170% weapon dmg · 20–30 Corruption dmg (L30–L40)",
+      "valuesSummary": "170% weapon dmg · 25–35 Corruption dmg (L30–L40)",
       "statTags": []
     },
     {
@@ -4149,7 +4149,7 @@
       "name": "Reave IV",
       "slug": "Reave_IV",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_IV",
-      "description": "Reave your target, dealing 180% Weapon Ratio Damage plus 30 (L40) to 40 (L50) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+      "description": "Reave your target, dealing 180% Weapon Ratio Damage plus 35 (L40) to 45 (L50) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
       "category": "Mit",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -4170,16 +4170,16 @@
         },
         {
           "kind": "damage",
-          "min": 30,
-          "max": 40,
+          "min": 35,
+          "max": 45,
           "minLevel": 40,
           "maxLevel": 50,
           "damageType": "Corruption",
-          "display": "30–40 Corruption dmg (L40–L50)",
-          "sortKey": 40
+          "display": "35–45 Corruption dmg (L40–L50)",
+          "sortKey": 45
         }
       ],
-      "valuesSummary": "180% weapon dmg · 30–40 Corruption dmg (L40–L50)",
+      "valuesSummary": "180% weapon dmg · 35–45 Corruption dmg (L40–L50)",
       "statTags": []
     },
     {
@@ -4559,7 +4559,7 @@
       "name": "Reave V",
       "slug": "Reave_V",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Reave_V",
-      "description": "Reave your target, dealing 200% Weapon Ratio Damage plus 40 (L50) to 60 (L60) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
+      "description": "Reave your target, dealing 200% Weapon Ratio Damage plus 45 (L50) to 65 (L60) Corruption Damage. This ability requires a two handed weapon. This ability shares a cooldown with your Siphoning Strike Ability.",
       "category": "Mit",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -4580,16 +4580,16 @@
         },
         {
           "kind": "damage",
-          "min": 40,
-          "max": 60,
+          "min": 45,
+          "max": 65,
           "minLevel": 50,
           "maxLevel": 60,
           "damageType": "Corruption",
-          "display": "40–60 Corruption dmg (L50–L60)",
-          "sortKey": 60
+          "display": "45–65 Corruption dmg (L50–L60)",
+          "sortKey": 65
         }
       ],
-      "valuesSummary": "200% weapon dmg · 40–60 Corruption dmg (L50–L60)",
+      "valuesSummary": "200% weapon dmg · 45–65 Corruption dmg (L50–L60)",
       "statTags": []
     },
     {

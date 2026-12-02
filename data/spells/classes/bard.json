@@ -4,7 +4,7 @@
   "type": "ability",
   "sectionTitle": "Bard Songs & Abilities",
   "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Bard",
-  "entryCount": 57,
+  "entryCount": 59,
   "levels": [
     1,
     2,
@@ -31,6 +31,7 @@
     30,
     32,
     33,
+    34,
     36,
     40,
     44,
@@ -361,7 +362,7 @@
         "name": "Chant of Purity",
         "slug": "Chant_of_Purity",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Purity",
-        "description": "Immerse your gorup in a rhythmic chant, increasing their Poison and Disease Resistance by 5 (L6) to 10 (L26) for 18 seconds.",
+        "description": "Immerse your group in a rhythmic chant, increasing their Poison and Disease Resistance by 5 (L6) to 10 (L26) for 18 seconds.",
         "category": "Percussion",
         "categorySlug": "Skill_Percussion_Instruments",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Percussion_Instruments",
@@ -860,9 +861,9 @@
         "statTags": []
       },
       {
-        "name": "Chant of Magic Resistance",
-        "slug": "Chant_of_Magic_Resistance",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Magic_Resistance",
+        "name": "Chant of Magic Protection",
+        "slug": "Chant_of_Magic_Protection",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Magic_Protection",
         "description": "Immerse your party in a rhythmic chant, increasing their Magic Resistance by 5 (L16) to 10 (L36) for 18 seconds.",
         "category": "Percussion",
         "categorySlug": "Skill_Percussion_Instruments",
@@ -1437,7 +1438,7 @@
         "name": "Despondent Riffs",
         "slug": "Despondent_Riffs",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Despondent_Riffs",
-        "description": "Overwhelm your target with unnerving riffs, dealing 12 (L32) to 20 (L60) Magic Damage every 6 seconds for 18 seconds.",
+        "description": "Overwhelm your target with unnerving riffs, dealing 12 (L32) to 20 (L60) Magic Damage every 6 seconds for 18 seconds. This spell no longer appears at the vendor as of 11/12/2026.",
         "category": "String",
         "categorySlug": "Skill_Stringed_Instruments",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Stringed_Instruments",
@@ -1491,6 +1492,44 @@
         "statTags": []
       }
     ],
+    "34": [
+      {
+        "name": "Faedawyn's Piping of Protection",
+        "slug": "Faedawyn's_Piping_of_Protection",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Faedawyn's_Piping_of_Protection",
+        "description": "Weave a musical barrier around your party, increasing their Armor Class by 4 (L34) to 20 (L60) and absorbing 5 (L34) to 45 (L60) damage received for 18 seconds.",
+        "category": "Wind",
+        "categorySlug": "Skill_Wind_Instrument",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Wind_Instrument",
+        "location": "Vendor",
+        "mana": 0,
+        "castTime": null,
+        "level": 34,
+        "type": "ability",
+        "tags": [
+          "buff",
+          "AC"
+        ],
+        "primaryTag": "buff",
+        "effects": [
+          {
+            "kind": "buff",
+            "stat": "Armor Class",
+            "min": 4,
+            "max": 20,
+            "minLevel": 34,
+            "maxLevel": 60,
+            "display": "+4–20 Armor Class (L34–L60)",
+            "sortKey": 20,
+            "statTag": "AC"
+          }
+        ],
+        "valuesSummary": "+4–20 Armor Class (L34–L60)",
+        "statTags": [
+          "AC"
+        ]
+      }
+    ],
     "36": [
       {
         "name": "Entrancing Whisper",
@@ -1520,6 +1559,52 @@
         ],
         "valuesSummary": "4s duration",
         "statTags": []
+      },
+      {
+        "name": "Chant of Neutrality",
+        "slug": "Chant_of_Neutrality",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Neutrality",
+        "description": "Immerse your party in a neutral chant, Increasing their Holy and Corruption Resistance by 5 (L36) to 10 (L60) for 18 seconds.",
+        "category": "Singing",
+        "categorySlug": "Skill_Singing",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Singing",
+        "location": "Vendor",
+        "mana": null,
+        "castTime": null,
+        "level": 36,
+        "type": "ability",
+        "tags": [
+          "buff",
+          "COR"
+        ],
+        "primaryTag": "buff",
+        "effects": [
+          {
+            "kind": "buff",
+            "stat": "Holy and Corruption Resistance",
+            "min": 5,
+            "max": 10,
+            "minLevel": 36,
+            "maxLevel": 60,
+            "display": "+5–10 Holy and Corruption Resistance (L36–L60)",
+            "sortKey": 10
+          },
+          {
+            "kind": "buff",
+            "stat": "Corruption Resistance",
+            "min": 5,
+            "max": 10,
+            "minLevel": 36,
+            "maxLevel": 60,
+            "display": "+5–10 Corruption Resistance (L36–L60)",
+            "sortKey": 10,
+            "statTag": "COR"
+          }
+        ],
+        "valuesSummary": "+5–10 Holy and Corruption Resistance (L36–L60) · +5–10 Corruption Resistance (L36–L60)",
+        "statTags": [
+          "COR"
+        ]
       },
       {
         "name": "Siren's Compulsion",
@@ -2234,7 +2319,7 @@
       "name": "Chant of Purity",
       "slug": "Chant_of_Purity",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Purity",
-      "description": "Immerse your gorup in a rhythmic chant, increasing their Poison and Disease Resistance by 5 (L6) to 10 (L26) for 18 seconds.",
+      "description": "Immerse your group in a rhythmic chant, increasing their Poison and Disease Resistance by 5 (L6) to 10 (L26) for 18 seconds.",
       "category": "Percussion",
       "categorySlug": "Skill_Percussion_Instruments",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Percussion_Instruments",
@@ -2713,9 +2798,9 @@
       "statTags": []
     },
     {
-      "name": "Chant of Magic Resistance",
-      "slug": "Chant_of_Magic_Resistance",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Magic_Resistance",
+      "name": "Chant of Magic Protection",
+      "slug": "Chant_of_Magic_Protection",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Magic_Protection",
       "description": "Immerse your party in a rhythmic chant, increasing their Magic Resistance by 5 (L16) to 10 (L36) for 18 seconds.",
       "category": "Percussion",
       "categorySlug": "Skill_Percussion_Instruments",
@@ -3274,7 +3359,7 @@
       "name": "Despondent Riffs",
       "slug": "Despondent_Riffs",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Despondent_Riffs",
-      "description": "Overwhelm your target with unnerving riffs, dealing 12 (L32) to 20 (L60) Magic Damage every 6 seconds for 18 seconds.",
+      "description": "Overwhelm your target with unnerving riffs, dealing 12 (L32) to 20 (L60) Magic Damage every 6 seconds for 18 seconds. This spell no longer appears at the vendor as of 11/12/2026.",
       "category": "String",
       "categorySlug": "Skill_Stringed_Instruments",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Stringed_Instruments",
@@ -3326,6 +3411,42 @@
       "statTags": []
     },
     {
+      "name": "Faedawyn's Piping of Protection",
+      "slug": "Faedawyn's_Piping_of_Protection",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Faedawyn's_Piping_of_Protection",
+      "description": "Weave a musical barrier around your party, increasing their Armor Class by 4 (L34) to 20 (L60) and absorbing 5 (L34) to 45 (L60) damage received for 18 seconds.",
+      "category": "Wind",
+      "categorySlug": "Skill_Wind_Instrument",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Wind_Instrument",
+      "location": "Vendor",
+      "mana": 0,
+      "castTime": null,
+      "level": 34,
+      "type": "ability",
+      "tags": [
+        "buff",
+        "AC"
+      ],
+      "primaryTag": "buff",
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "Armor Class",
+          "min": 4,
+          "max": 20,
+          "minLevel": 34,
+          "maxLevel": 60,
+          "display": "+4–20 Armor Class (L34–L60)",
+          "sortKey": 20,
+          "statTag": "AC"
+        }
+      ],
+      "valuesSummary": "+4–20 Armor Class (L34–L60)",
+      "statTags": [
+        "AC"
+      ]
+    },
+    {
       "name": "Entrancing Whisper",
       "slug": "Entrancing_Whisper",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Entrancing_Whisper",
@@ -3353,6 +3474,52 @@
       ],
       "valuesSummary": "4s duration",
       "statTags": []
+    },
+    {
+      "name": "Chant of Neutrality",
+      "slug": "Chant_of_Neutrality",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Chant_of_Neutrality",
+      "description": "Immerse your party in a neutral chant, Increasing their Holy and Corruption Resistance by 5 (L36) to 10 (L60) for 18 seconds.",
+      "category": "Singing",
+      "categorySlug": "Skill_Singing",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Singing",
+      "location": "Vendor",
+      "mana": null,
+      "castTime": null,
+      "level": 36,
+      "type": "ability",
+      "tags": [
+        "buff",
+        "COR"
+      ],
+      "primaryTag": "buff",
+      "effects": [
+        {
+          "kind": "buff",
+          "stat": "Holy and Corruption Resistance",
+          "min": 5,
+          "max": 10,
+          "minLevel": 36,
+          "maxLevel": 60,
+          "display": "+5–10 Holy and Corruption Resistance (L36–L60)",
+          "sortKey": 10
+        },
+        {
+          "kind": "buff",
+          "stat": "Corruption Resistance",
+          "min": 5,
+          "max": 10,
+          "minLevel": 36,
+          "maxLevel": 60,
+          "display": "+5–10 Corruption Resistance (L36–L60)",
+          "sortKey": 10,
+          "statTag": "COR"
+        }
+      ],
+      "valuesSummary": "+5–10 Holy and Corruption Resistance (L36–L60) · +5–10 Corruption Resistance (L36–L60)",
+      "statTags": [
+        "COR"
+      ]
     },
     {
       "name": "Siren's Compulsion",

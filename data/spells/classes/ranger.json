@@ -4,10 +4,9 @@
   "type": "ability",
   "sectionTitle": "Ranger Spells & Abilities",
   "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Ranger",
-  "entryCount": 103,
+  "entryCount": 86,
   "levels": [
     1,
-    2,
     3,
     4,
     5,
@@ -28,28 +27,28 @@
     20,
     21,
     22,
+    23,
     24,
     26,
     28,
     29,
-    30,
     31,
     32,
-    34,
+    33,
     36,
     38,
     39,
     40,
     41,
     42,
+    43,
     44,
-    46,
     48,
     49,
     50,
     51,
     52,
-    54,
+    53,
     56,
     59,
     60
@@ -60,7 +59,7 @@
         "name": "Opening Strike",
         "slug": "Opening_Strike",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike",
-        "description": "Violently strike your target, dealing 90% Weapon Ratio Damage plus 1 (L1) to 4 (L11) Physical Damage. This ability shares a cooldown with Leading Shot. This ability resets the cooldown of your swordplay and marksmanship abilities.",
+        "description": "Violently strike your target, dealing 90% Weapon Ratio Damage plus 1 (L1) to 4 (L10) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 90% Weapon Ratio Damage plus 2 (L1) to 5 (L10) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
         "category": "Might",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -84,13 +83,13 @@
             "min": 1,
             "max": 4,
             "minLevel": 1,
-            "maxLevel": 11,
+            "maxLevel": 10,
             "damageType": "Physical",
-            "display": "1–4 Physical dmg (L1–L11)",
+            "display": "1–4 Physical dmg (L1–L10)",
             "sortKey": 4
           }
         ],
-        "valuesSummary": "90% weapon dmg · 1–4 Physical dmg (L1–L11)",
+        "valuesSummary": "90% weapon dmg · 1–4 Physical dmg (L1–L10)",
         "statTags": []
       },
       {
@@ -209,19 +208,19 @@
         "statTags": []
       }
     ],
-    "2": [
+    "3": [
       {
-        "name": "Finishing Blow",
-        "slug": "Finishing_Blow",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow",
-        "description": "Strike your target with a finishing blow, dealing 140% Weapon Ratio Damage plus 10 (L2) to 19 (L12) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+        "name": "Kill Shot",
+        "slug": "Kill_Shot",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot",
+        "description": "Deliver a killing blow to your target dealing 140% Weapon Ratio Damage plus 10 (L3) to 19 (L12) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 100% Weapon Ratio Damage plus 1 (L3) to 11 (L12) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
         "category": "Might",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
         "location": "Vendor",
         "mana": "Innate",
         "castTime": null,
-        "level": 2,
+        "level": 3,
         "type": "ability",
         "tags": [
           "damage"
@@ -235,91 +234,25 @@
           },
           {
             "kind": "damage",
+            "display": "100% weapon dmg",
+            "sortKey": 100
+          },
+          {
+            "kind": "damage",
             "min": 10,
             "max": 19,
-            "minLevel": 2,
+            "minLevel": 3,
             "maxLevel": 12,
             "damageType": "Physical",
-            "display": "10–19 Physical dmg (L2–L12)",
+            "display": "10–19 Physical dmg (L3–L12)",
             "sortKey": 19
           }
         ],
-        "valuesSummary": "140% weapon dmg · 10–19 Physical dmg (L2–L12)",
-        "statTags": []
-      }
-    ],
-    "3": [
-      {
-        "name": "Hamstring Slice",
-        "slug": "Hamstring_Slice",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Hamstring_Slice",
-        "description": "Slice at the hamstrings of your target, decreasing their Movement Speed by 50% for 24 seconds. While in Survivor Stance, this ability also slow the Attack Speed of its target. While in Warden Stance, this ability also decreases the Armor Class of its target. In PvP the snare lasts 12 seconds and has diminishing returns. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
-        "category": "Martial",
-        "categorySlug": "Skill_Martial",
-        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
-        "location": "Vendor",
-        "mana": "Innate",
-        "castTime": null,
-        "level": 3,
-        "type": "ability",
-        "tags": [
-          "debuff",
-          "slow"
-        ],
-        "primaryTag": "slow",
-        "effects": [
-          {
-            "kind": "debuff",
-            "stat": "Movement Speed",
-            "min": 50,
-            "max": 50,
-            "unit": "%",
-            "display": "−50%",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "−50%",
+        "valuesSummary": "140% weapon dmg · 100% weapon dmg · 10–19 Physical dmg (L3–L12)",
         "statTags": []
       }
     ],
     "4": [
-      {
-        "name": "Leading Shot",
-        "slug": "Leading_Shot",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot",
-        "description": "Fire a leading shot at your target, dealing 90% Weapon Ratio Damage plus 2 (L4) to 5 (L14) Physical Damage. This ability requires a bow and arrows. This ability shares a cooldown with Opening Strike. This ability resets the cooldown of your swordplay and marksmanship abilities.",
-        "category": "Martial",
-        "categorySlug": "Skill_Martial",
-        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
-        "location": "Vendor",
-        "mana": "Innate",
-        "castTime": null,
-        "level": 4,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "90% weapon dmg",
-            "sortKey": 90
-          },
-          {
-            "kind": "damage",
-            "min": 2,
-            "max": 5,
-            "minLevel": 4,
-            "maxLevel": 14,
-            "damageType": "Physical",
-            "display": "2–5 Physical dmg (L4–L14)",
-            "sortKey": 5
-          }
-        ],
-        "valuesSummary": "90% weapon dmg · 2–5 Physical dmg (L4–L14)",
-        "statTags": []
-      },
       {
         "name": "Lull Minor Beasts",
         "slug": "Lull_Minor_Beasts",
@@ -459,41 +392,51 @@
     ],
     "6": [
       {
-        "name": "Swift Shot",
-        "slug": "Swift_Shot",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot",
-        "description": "Fire a swift shot at your target, dealing 100% Weapon Ratio Damage plus 1 (L6) to 11 (L16) Physical Damage. This ability requires a bow and arrows. This ability shares a cooldown with your other swordplay abilities and marksmanship abilities.",
-        "category": "Might",
-        "categorySlug": "Skill_Might",
-        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+        "name": "Maiming Strike",
+        "slug": "Maiming_Strike",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Maiming_Strike",
+        "description": "Maim your target, decreasing their Movement Speed by 50% for 24 seconds. Outside of melee range, fire a maiming shot at your target, decreasing their Dexterity by 5 (L6) to 18 (L60) for 1 minute. This ability has diminishing returns when used in PvP. This ability is empowered while in Marksman Stance, Survivor Stance, or Warden Stance.",
+        "category": "Martial",
+        "categorySlug": "Skill_Martial",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
         "location": "Vendor",
         "mana": "Innate",
         "castTime": null,
         "level": 6,
         "type": "ability",
         "tags": [
-          "damage"
+          "buff",
+          "debuff",
+          "slow",
+          "DEX"
         ],
-        "primaryTag": "damage",
+        "primaryTag": "slow",
         "effects": [
           {
-            "kind": "damage",
-            "display": "100% weapon dmg",
-            "sortKey": 100
+            "kind": "debuff",
+            "stat": "Movement Speed",
+            "min": 50,
+            "max": 50,
+            "unit": "%",
+            "display": "−50%",
+            "sortKey": 50
           },
           {
-            "kind": "damage",
-            "min": 1,
-            "max": 11,
+            "kind": "debuff",
+            "stat": "Dexterity",
+            "min": 5,
+            "max": 18,
             "minLevel": 6,
-            "maxLevel": 16,
-            "damageType": "Physical",
-            "display": "1–11 Physical dmg (L6–L16)",
-            "sortKey": 11
+            "maxLevel": 60,
+            "display": "−5–18 Dexterity (L6–L60)",
+            "sortKey": 18,
+            "statTag": "DEX"
           }
         ],
-        "valuesSummary": "100% weapon dmg · 1–11 Physical dmg (L6–L16)",
-        "statTags": []
+        "valuesSummary": "−50% · −5–18 Dexterity (L6–L60)",
+        "statTags": [
+          "DEX"
+        ]
       }
     ],
     "7": [
@@ -626,14 +569,46 @@
         "effects": [],
         "valuesSummary": "",
         "statTags": []
+      },
+      {
+        "name": "Snare",
+        "slug": "Snare",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Snare",
+        "description": "Ensnare your target with clinging roots, decreasing their Movement Speed by 35% for 30 seconds.",
+        "category": "Alt",
+        "categorySlug": "Skill_Alteration",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
+        "location": "Vendor",
+        "mana": 10,
+        "castTime": null,
+        "level": 8,
+        "type": "ability",
+        "tags": [
+          "debuff",
+          "slow"
+        ],
+        "primaryTag": "slow",
+        "effects": [
+          {
+            "kind": "debuff",
+            "stat": "Movement Speed",
+            "min": 35,
+            "max": 35,
+            "unit": "%",
+            "display": "−35%",
+            "sortKey": 35
+          }
+        ],
+        "valuesSummary": "−35%",
+        "statTags": []
       }
     ],
     "9": [
       {
-        "name": "Barbed Shot",
-        "slug": "Barbed_Shot",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot",
-        "description": "Fire a barbed shot at your target, dealing 50% Weapon Ratio Damage plus 2 Bleed Damage every 6 seconds. While in Marksman Stance, this ability also refreshes the duration of your Rending Cut on its target. This ability requires a bow and arrows. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+        "name": "Barbed Wound",
+        "slug": "Barbed_Wound",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 8 (L9) to 13 (L18) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
         "category": "Might",
         "categorySlug": "Skill_Might",
         "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -644,6 +619,7 @@
         "type": "ability",
         "tags": [
           "dot",
+          "buff",
           "damage"
         ],
         "primaryTag": "dot",
@@ -767,33 +743,6 @@
         ]
       },
       {
-        "name": "Rending Cut",
-        "slug": "Rending_Cut",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut",
-        "description": "Deal 50% Weapon Ratio Damage plus 2 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 10,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
-        "statTags": []
-      },
-      {
         "name": "Survivor Stance",
         "slug": "Survivor_Stance",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Survivor_Stance",
@@ -837,12 +786,12 @@
         "name": "Opening Strike II",
         "slug": "Opening_Strike_II",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_II",
-        "description": "Deal 95% Weapon Ratio Damage plus 4 (L11) to 7 (L21) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
+        "description": "Violently strike your target, dealing 95% Weapon Ratio Damage plus 5 (L7) to 7 (L20) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 90% Weapon Ratio Damage plus 6 (L11) to 8 (L20) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
         "location": "Vendor",
-        "mana": null,
+        "mana": "Innate",
         "castTime": null,
         "level": 11,
         "type": "ability",
@@ -858,16 +807,21 @@
           },
           {
             "kind": "damage",
-            "min": 4,
+            "display": "90% weapon dmg",
+            "sortKey": 90
+          },
+          {
+            "kind": "damage",
+            "min": 5,
             "max": 7,
-            "minLevel": 11,
-            "maxLevel": 21,
+            "minLevel": 7,
+            "maxLevel": 20,
             "damageType": "Physical",
-            "display": "4–7 Physical dmg (L11–L21)",
+            "display": "5–7 Physical dmg (L7–L20)",
             "sortKey": 7
           }
         ],
-        "valuesSummary": "95% weapon dmg · 4–7 Physical dmg (L11–L21)",
+        "valuesSummary": "95% weapon dmg · 90% weapon dmg · 5–7 Physical dmg (L7–L20)",
         "statTags": []
       },
       {
@@ -914,43 +868,6 @@
         "statTags": []
       },
       {
-        "name": "Finishing Blow II",
-        "slug": "Finishing_Blow_II",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_II",
-        "description": "Deal 150% Weapon Ratio Damage plus 19 (L12) to 27 (L22) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 12,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "150% weapon dmg",
-            "sortKey": 150
-          },
-          {
-            "kind": "damage",
-            "min": 19,
-            "max": 27,
-            "minLevel": 12,
-            "maxLevel": 22,
-            "damageType": "Physical",
-            "display": "19–27 Physical dmg (L12–L22)",
-            "sortKey": 27
-          }
-        ],
-        "valuesSummary": "150% weapon dmg · 19–27 Physical dmg (L12–L22)",
-        "statTags": []
-      },
-      {
         "name": "Lesser Healing Poultice",
         "slug": "Lesser_Healing_Poultice",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Lesser_Healing_Poultice",
@@ -987,27 +904,6 @@
         ],
         "valuesSummary": "29 + 19/6s heal (18s) · 29 heal",
         "statTags": []
-      },
-      {
-        "name": "Maiming Shot",
-        "slug": "Maiming_Shot",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Maiming_Shot",
-        "description": "Decrease target Dexterity by 5 (L12) to 18 (L60) for 1 minute. Marksman Stance also decreases Movement Speed. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 12,
-        "type": "ability",
-        "tags": [
-          "movement"
-        ],
-        "primaryTag": "movement",
-        "effects": [],
-        "valuesSummary": "",
-        "statTags": []
       }
     ],
     "13": [
@@ -1028,6 +924,48 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
+        "statTags": []
+      },
+      {
+        "name": "Kill Shot II",
+        "slug": "Kill_Shot_II",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_II",
+        "description": "Deliver a killing blow to your target dealing 150% Weapon Ratio Damage plus 20 (L13) to 27 (L22) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 121% Weapon Ratio Damage plus 12 (L13) to 21 (L22) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+        "location": "Vendor",
+        "mana": "Innate",
+        "castTime": null,
+        "level": 13,
+        "type": "ability",
+        "tags": [
+          "damage"
+        ],
+        "primaryTag": "damage",
+        "effects": [
+          {
+            "kind": "damage",
+            "display": "150% weapon dmg",
+            "sortKey": 150
+          },
+          {
+            "kind": "damage",
+            "display": "121% weapon dmg",
+            "sortKey": 121
+          },
+          {
+            "kind": "damage",
+            "min": 20,
+            "max": 27,
+            "minLevel": 13,
+            "maxLevel": 22,
+            "damageType": "Physical",
+            "display": "20–27 Physical dmg (L13–L22)",
+            "sortKey": 27
+          }
+        ],
+        "valuesSummary": "150% weapon dmg · 121% weapon dmg · 20–27 Physical dmg (L13–L22)",
         "statTags": []
       }
     ],
@@ -1070,43 +1008,6 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Leading Shot II",
-        "slug": "Leading_Shot_II",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_II",
-        "description": "Deal 95% Weapon Ratio Damage plus 5 (L14) to 8 (L24) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 14,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "95% weapon dmg",
-            "sortKey": 95
-          },
-          {
-            "kind": "damage",
-            "min": 5,
-            "max": 8,
-            "minLevel": 14,
-            "maxLevel": 24,
-            "damageType": "Physical",
-            "display": "5–8 Physical dmg (L14–L24)",
-            "sortKey": 8
-          }
-        ],
-        "valuesSummary": "95% weapon dmg · 5–8 Physical dmg (L14–L24)",
         "statTags": []
       },
       {
@@ -1224,7 +1125,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 55,
         "castTime": null,
         "level": 16,
         "type": "ability",
@@ -1232,43 +1133,6 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Swift Shot II",
-        "slug": "Swift_Shot_II",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_II",
-        "description": "Deal 121% Weapon Ratio Damage plus 11 (L16) to 21 (L26) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 16,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "121% weapon dmg",
-            "sortKey": 121
-          },
-          {
-            "kind": "damage",
-            "min": 11,
-            "max": 21,
-            "minLevel": 16,
-            "maxLevel": 26,
-            "damageType": "Physical",
-            "display": "11–21 Physical dmg (L16–L26)",
-            "sortKey": 21
-          }
-        ],
-        "valuesSummary": "121% weapon dmg · 11–21 Physical dmg (L16–L26)",
         "statTags": []
       }
     ],
@@ -1322,22 +1186,24 @@
     ],
     "19": [
       {
-        "name": "Barbed Shot II",
-        "slug": "Barbed_Shot_II",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_II",
-        "description": "Deal 50% Weapon Ratio Damage plus 6 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
+        "name": "Barbed Wound II",
+        "slug": "Barbed_Wound_II",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_II",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 14 (L19) to 19 (L28) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
         "location": "Vendor",
-        "mana": null,
+        "mana": "Innate",
         "castTime": null,
         "level": 19,
         "type": "ability",
         "tags": [
+          "dot",
+          "buff",
           "damage"
         ],
-        "primaryTag": "damage",
+        "primaryTag": "dot",
         "effects": [
           {
             "kind": "damage",
@@ -1359,7 +1225,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 30,
         "castTime": null,
         "level": 20,
         "type": "ability",
@@ -1390,33 +1256,6 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Rending Cut II",
-        "slug": "Rending_Cut_II",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_II",
-        "description": "Deal 50% Weapon Ratio Damage plus 6 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 20,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
         "statTags": []
       },
       {
@@ -1513,7 +1352,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 50,
         "castTime": null,
         "level": 22,
         "type": "ability",
@@ -1527,17 +1366,51 @@
         "statTags": []
       },
       {
-        "name": "Finishing Blow III",
-        "slug": "Finishing_Blow_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_III",
-        "description": "Deal 160% Weapon Ratio Damage plus 27 (L22) to 36 (L32) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
+        "name": "Ensnare",
+        "slug": "Ensnare",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Ensnare",
+        "description": "Ensnare your target with clinging roots, decreasing their Movement Speed by 50% for 5 minutes.",
+        "category": "Alt",
+        "categorySlug": "Skill_Alteration",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
         "location": "Vendor",
-        "mana": null,
+        "mana": 40,
         "castTime": null,
         "level": 22,
+        "type": "ability",
+        "tags": [
+          "debuff",
+          "slow"
+        ],
+        "primaryTag": "slow",
+        "effects": [
+          {
+            "kind": "debuff",
+            "stat": "Movement Speed",
+            "min": 50,
+            "max": 50,
+            "unit": "%",
+            "display": "−50%",
+            "sortKey": 50
+          }
+        ],
+        "valuesSummary": "−50%",
+        "statTags": []
+      }
+    ],
+    "23": [
+      {
+        "name": "Kill Shot III",
+        "slug": "Kill_Shot_III",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_III",
+        "description": "Deliver a killing blow to your target dealing 160% Weapon Ratio Damage plus 28 (L23) to 36 (L32) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 142% Weapon Ratio Damage plus 22 (L23) to 31 (L32) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+        "location": "Vendor",
+        "mana": "Innate",
+        "castTime": null,
+        "level": 23,
         "type": "ability",
         "tags": [
           "damage"
@@ -1551,16 +1424,21 @@
           },
           {
             "kind": "damage",
-            "min": 27,
+            "display": "142% weapon dmg",
+            "sortKey": 142
+          },
+          {
+            "kind": "damage",
+            "min": 28,
             "max": 36,
-            "minLevel": 22,
+            "minLevel": 23,
             "maxLevel": 32,
             "damageType": "Physical",
-            "display": "27–36 Physical dmg (L22–L32)",
+            "display": "28–36 Physical dmg (L23–L32)",
             "sortKey": 36
           }
         ],
-        "valuesSummary": "160% weapon dmg · 27–36 Physical dmg (L22–L32)",
+        "valuesSummary": "160% weapon dmg · 142% weapon dmg · 28–36 Physical dmg (L23–L32)",
         "statTags": []
       }
     ],
@@ -1574,7 +1452,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 122,
         "castTime": null,
         "level": 24,
         "type": "ability",
@@ -1601,43 +1479,6 @@
           }
         ],
         "valuesSummary": "59 + 38/6s heal (18s) · 59 heal",
-        "statTags": []
-      },
-      {
-        "name": "Leading Shot III",
-        "slug": "Leading_Shot_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_III",
-        "description": "Deal 100% Weapon Ratio Damage plus 8 (L24) to 12 (L34) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 24,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "100% weapon dmg",
-            "sortKey": 100
-          },
-          {
-            "kind": "damage",
-            "min": 8,
-            "max": 12,
-            "minLevel": 24,
-            "maxLevel": 34,
-            "damageType": "Physical",
-            "display": "8–12 Physical dmg (L24–L34)",
-            "sortKey": 12
-          }
-        ],
-        "valuesSummary": "100% weapon dmg · 8–12 Physical dmg (L24–L34)",
         "statTags": []
       },
       {
@@ -1710,7 +1551,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 100,
         "castTime": null,
         "level": 26,
         "type": "ability",
@@ -1718,43 +1559,6 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Swift Shot III",
-        "slug": "Swift_Shot_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_III",
-        "description": "Deal 142% Weapon Ratio Damage plus 21 (L26) to 31 (L36) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 26,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "142% weapon dmg",
-            "sortKey": 142
-          },
-          {
-            "kind": "damage",
-            "min": 21,
-            "max": 31,
-            "minLevel": 26,
-            "maxLevel": 36,
-            "damageType": "Physical",
-            "display": "21–31 Physical dmg (L26–L36)",
-            "sortKey": 31
-          }
-        ],
-        "valuesSummary": "142% weapon dmg · 21–31 Physical dmg (L26–L36)",
         "statTags": []
       }
     ],
@@ -1768,7 +1572,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 110,
         "castTime": null,
         "level": 28,
         "type": "ability",
@@ -1781,51 +1585,24 @@
     ],
     "29": [
       {
-        "name": "Barbed Shot III",
-        "slug": "Barbed_Shot_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_III",
-        "description": "Deal 50% Weapon Ratio Damage plus 20 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
+        "name": "Barbed Wound III",
+        "slug": "Barbed_Wound_III",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_III",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 20 (L29) to 39 (L38) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
         "location": "Vendor",
-        "mana": null,
+        "mana": "Innate",
         "castTime": null,
         "level": 29,
         "type": "ability",
         "tags": [
+          "dot",
+          "buff",
           "damage"
         ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
-        "statTags": []
-      }
-    ],
-    "30": [
-      {
-        "name": "Rending Cut III",
-        "slug": "Rending_Cut_III",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_III",
-        "description": "Deal 50% Weapon Ratio Damage plus 20 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 30,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
+        "primaryTag": "dot",
         "effects": [
           {
             "kind": "damage",
@@ -1842,7 +1619,7 @@
         "name": "Opening Strike IV",
         "slug": "Opening_Strike_IV",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_IV",
-        "description": "Deal 105% Weapon Ratio Damage plus 11 (L31) to 14 (L41) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+        "description": "Violently strike your target, dealing 105% Weapon Ratio Damage plus 12 (L31) to 14 (L40) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 105% Weapon Ratio Damage plus 13 (L31) to 15 (L40) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -1863,16 +1640,16 @@
           },
           {
             "kind": "damage",
-            "min": 11,
+            "min": 12,
             "max": 14,
             "minLevel": 31,
-            "maxLevel": 41,
+            "maxLevel": 40,
             "damageType": "Physical",
-            "display": "11–14 Physical dmg (L31–L41)",
+            "display": "12–14 Physical dmg (L31–L40)",
             "sortKey": 14
           }
         ],
-        "valuesSummary": "105% weapon dmg · 11–14 Physical dmg (L31–L41)",
+        "valuesSummary": "105% weapon dmg · 12–14 Physical dmg (L31–L40)",
         "statTags": []
       }
     ],
@@ -1907,7 +1684,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 75,
         "castTime": null,
         "level": 32,
         "type": "ability",
@@ -1918,43 +1695,6 @@
         "primaryTag": "damage",
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Finishing Blow IV",
-        "slug": "Finishing_Blow_IV",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_IV",
-        "description": "Deal 170% Weapon Ratio Damage plus 36 (L32) to 45 (L42) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 32,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "170% weapon dmg",
-            "sortKey": 170
-          },
-          {
-            "kind": "damage",
-            "min": 36,
-            "max": 45,
-            "minLevel": 32,
-            "maxLevel": 42,
-            "damageType": "Physical",
-            "display": "36–45 Physical dmg (L32–L42)",
-            "sortKey": 45
-          }
-        ],
-        "valuesSummary": "170% weapon dmg · 36–45 Physical dmg (L32–L42)",
         "statTags": []
       },
       {
@@ -2000,19 +1740,19 @@
         "statTags": []
       }
     ],
-    "34": [
+    "33": [
       {
-        "name": "Leading Shot IV",
-        "slug": "Leading_Shot_IV",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_IV",
-        "description": "Deal 105% Weapon Ratio Damage plus 12 (L34) to 15 (L44) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
+        "name": "Kill Shot IV",
+        "slug": "Kill_Shot_IV",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_IV",
+        "description": "Deliver a killing blow to your target dealing 170% Weapon Ratio Damage plus 37 (L33) to 45 (L42) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 163% Weapon Ratio Damage plus 32 (L33) to 41 (L42) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+        "category": "Might",
+        "categorySlug": "Skill_Might",
+        "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
         "location": "Vendor",
-        "mana": null,
+        "mana": "Innate",
         "castTime": null,
-        "level": 34,
+        "level": 33,
         "type": "ability",
         "tags": [
           "damage"
@@ -2021,21 +1761,26 @@
         "effects": [
           {
             "kind": "damage",
-            "display": "105% weapon dmg",
-            "sortKey": 105
+            "display": "170% weapon dmg",
+            "sortKey": 170
           },
           {
             "kind": "damage",
-            "min": 12,
-            "max": 15,
-            "minLevel": 34,
-            "maxLevel": 44,
+            "display": "163% weapon dmg",
+            "sortKey": 163
+          },
+          {
+            "kind": "damage",
+            "min": 37,
+            "max": 45,
+            "minLevel": 33,
+            "maxLevel": 42,
             "damageType": "Physical",
-            "display": "12–15 Physical dmg (L34–L44)",
-            "sortKey": 15
+            "display": "37–45 Physical dmg (L33–L42)",
+            "sortKey": 45
           }
         ],
-        "valuesSummary": "105% weapon dmg · 12–15 Physical dmg (L34–L44)",
+        "valuesSummary": "170% weapon dmg · 163% weapon dmg · 37–45 Physical dmg (L33–L42)",
         "statTags": []
       }
     ],
@@ -2049,7 +1794,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 226,
         "castTime": null,
         "level": 36,
         "type": "ability",
@@ -2095,43 +1840,6 @@
         "primaryTag": null,
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Swift Shot IV",
-        "slug": "Swift_Shot_IV",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_IV",
-        "description": "Deal 163% Weapon Ratio Damage plus 31 (L36) to 41 (L46) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 36,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "163% weapon dmg",
-            "sortKey": 163
-          },
-          {
-            "kind": "damage",
-            "min": 31,
-            "max": 41,
-            "minLevel": 36,
-            "maxLevel": 46,
-            "damageType": "Physical",
-            "display": "31–41 Physical dmg (L36–L46)",
-            "sortKey": 41
-          }
-        ],
-        "valuesSummary": "163% weapon dmg · 31–41 Physical dmg (L36–L46)",
         "statTags": []
       }
     ],
@@ -2183,7 +1891,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 250,
         "castTime": null,
         "level": 38,
         "type": "ability",
@@ -2196,10 +1904,10 @@
     ],
     "39": [
       {
-        "name": "Barbed Shot IV",
-        "slug": "Barbed_Shot_IV",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_IV",
-        "description": "Deal 50% Weapon Ratio Damage plus 40 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+        "name": "Barbed Wound IV",
+        "slug": "Barbed_Wound_IV",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_IV",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 40 (L39) to 51 (L48) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -2209,9 +1917,11 @@
         "level": 39,
         "type": "ability",
         "tags": [
+          "dot",
+          "buff",
           "damage"
         ],
-        "primaryTag": "damage",
+        "primaryTag": "dot",
         "effects": [
           {
             "kind": "damage",
@@ -2233,7 +1943,7 @@
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
-        "mana": null,
+        "mana": 165,
         "castTime": null,
         "level": 40,
         "type": "ability",
@@ -2242,33 +1952,6 @@
         "effects": [],
         "valuesSummary": "",
         "statTags": []
-      },
-      {
-        "name": "Rending Cut IV",
-        "slug": "Rending_Cut_IV",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_IV",
-        "description": "Deal 50% Weapon Ratio Damage plus 40 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 40,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
-        "statTags": []
       }
     ],
     "41": [
@@ -2276,7 +1959,7 @@
         "name": "Opening Strike V",
         "slug": "Opening_Strike_V",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_V",
-        "description": "Deal 110% Weapon Ratio Damage plus 14 (L41) to 17 (L51) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+        "description": "Violently strike your target, dealing 110% Weapon Ratio Damage plus 15 (L41) to 17 (L50) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 110% Weapon Ratio Damage plus 16 (L41) to 18 (L50) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -2297,32 +1980,56 @@
           },
           {
             "kind": "damage",
-            "min": 14,
+            "min": 15,
             "max": 17,
             "minLevel": 41,
-            "maxLevel": 51,
+            "maxLevel": 50,
             "damageType": "Physical",
-            "display": "14–17 Physical dmg (L41–L51)",
+            "display": "15–17 Physical dmg (L41–L50)",
             "sortKey": 17
           }
         ],
-        "valuesSummary": "110% weapon dmg · 14–17 Physical dmg (L41–L51)",
+        "valuesSummary": "110% weapon dmg · 15–17 Physical dmg (L41–L50)",
         "statTags": []
       }
     ],
     "42": [
       {
-        "name": "Finishing Blow V",
-        "slug": "Finishing_Blow_V",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_V",
-        "description": "Deal 180% Weapon Ratio Damage plus 45 (L42) to 53 (L52) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
+        "name": "Spikey Shield",
+        "slug": "Spikey_Shield",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spikey_Shield",
+        "description": "Grant your target a Damage Shield dealing 16 damage when hit for 10 minutes.",
+        "category": null,
+        "categorySlug": null,
+        "categoryUrl": null,
+        "location": "Vendor",
+        "mana": 100,
+        "castTime": null,
+        "level": 42,
+        "type": "ability",
+        "tags": [
+          "damage",
+          "buff"
+        ],
+        "primaryTag": "damage",
+        "effects": [],
+        "valuesSummary": "",
+        "statTags": []
+      }
+    ],
+    "43": [
+      {
+        "name": "Kill Shot V",
+        "slug": "Kill_Shot_V",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_V",
+        "description": "Deliver a killing blow to your target dealing 180% Weapon Ratio Damage plus 46 (L43) to 53 (L52) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 184% Weapon Ratio Damage plus 42 (L43) to 51 (L52) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
         "mana": null,
         "castTime": null,
-        "level": 42,
+        "level": 43,
         "type": "ability",
         "tags": [
           "damage"
@@ -2336,38 +2043,21 @@
           },
           {
             "kind": "damage",
-            "min": 45,
+            "display": "184% weapon dmg",
+            "sortKey": 184
+          },
+          {
+            "kind": "damage",
+            "min": 46,
             "max": 53,
-            "minLevel": 42,
+            "minLevel": 43,
             "maxLevel": 52,
             "damageType": "Physical",
-            "display": "45–53 Physical dmg (L42–L52)",
+            "display": "46–53 Physical dmg (L43–L52)",
             "sortKey": 53
           }
         ],
-        "valuesSummary": "180% weapon dmg · 45–53 Physical dmg (L42–L52)",
-        "statTags": []
-      },
-      {
-        "name": "Spikey Shield",
-        "slug": "Spikey_Shield",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spikey_Shield",
-        "description": "Grant your target a Damage Shield dealing 16 damage when hit for 10 minutes.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 42,
-        "type": "ability",
-        "tags": [
-          "damage",
-          "buff"
-        ],
-        "primaryTag": "damage",
-        "effects": [],
-        "valuesSummary": "",
+        "valuesSummary": "184% weapon dmg · 180% weapon dmg · 46–53 Physical dmg (L43–L52)",
         "statTags": []
       }
     ],
@@ -2393,82 +2083,6 @@
         "primaryTag": "damage",
         "effects": [],
         "valuesSummary": "",
-        "statTags": []
-      },
-      {
-        "name": "Leading Shot V",
-        "slug": "Leading_Shot_V",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_V",
-        "description": "Deal 110% Weapon Ratio Damage plus 15 (L44) to 18 (L54) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 44,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "110% weapon dmg",
-            "sortKey": 110
-          },
-          {
-            "kind": "damage",
-            "min": 15,
-            "max": 18,
-            "minLevel": 44,
-            "maxLevel": 54,
-            "damageType": "Physical",
-            "display": "15–18 Physical dmg (L44–L54)",
-            "sortKey": 18
-          }
-        ],
-        "valuesSummary": "110% weapon dmg · 15–18 Physical dmg (L44–L54)",
-        "statTags": []
-      }
-    ],
-    "46": [
-      {
-        "name": "Swift Shot V",
-        "slug": "Swift_Shot_V",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_V",
-        "description": "Deal 184% Weapon Ratio Damage plus 41 (L46) to 51 (L56) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 46,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "184% weapon dmg",
-            "sortKey": 184
-          },
-          {
-            "kind": "damage",
-            "min": 41,
-            "max": 51,
-            "minLevel": 46,
-            "maxLevel": 56,
-            "damageType": "Physical",
-            "display": "41–51 Physical dmg (L46–L56)",
-            "sortKey": 51
-          }
-        ],
-        "valuesSummary": "184% weapon dmg · 41–51 Physical dmg (L46–L56)",
         "statTags": []
       }
     ],
@@ -2536,10 +2150,10 @@
     ],
     "49": [
       {
-        "name": "Barbed Shot V",
-        "slug": "Barbed_Shot_V",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_V",
-        "description": "Deal 50% Weapon Ratio Damage plus 52 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+        "name": "Barbed Wound V",
+        "slug": "Barbed_Wound_V",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_V",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 52 (L49) to 59 (L58) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability stacks up to two times.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -2549,9 +2163,11 @@
         "level": 49,
         "type": "ability",
         "tags": [
+          "dot",
+          "buff",
           "damage"
         ],
-        "primaryTag": "damage",
+        "primaryTag": "dot",
         "effects": [
           {
             "kind": "damage",
@@ -2620,33 +2236,6 @@
         "effects": [],
         "valuesSummary": "",
         "statTags": []
-      },
-      {
-        "name": "Rending Cut V",
-        "slug": "Rending_Cut_V",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_V",
-        "description": "Deal 50% Weapon Ratio Damage plus 52 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 50,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
-        "statTags": []
       }
     ],
     "51": [
@@ -2654,7 +2243,7 @@
         "name": "Opening Strike VI",
         "slug": "Opening_Strike_VI",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_VI",
-        "description": "Deal 120% Weapon Ratio Damage plus 17 (L51) to 20 (L60) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+        "description": "Violently strike your target, dealing 120% Weapon Ratio Damage plus 18 (L51) to 20 (L60) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 120% Weapon Ratio Damage plus 19 (L51) to 20 (L60) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -2675,57 +2264,20 @@
           },
           {
             "kind": "damage",
-            "min": 17,
+            "min": 18,
             "max": 20,
             "minLevel": 51,
             "maxLevel": 60,
             "damageType": "Physical",
-            "display": "17–20 Physical dmg (L51–L60)",
+            "display": "18–20 Physical dmg (L51–L60)",
             "sortKey": 20
           }
         ],
-        "valuesSummary": "120% weapon dmg · 17–20 Physical dmg (L51–L60)",
+        "valuesSummary": "120% weapon dmg · 18–20 Physical dmg (L51–L60)",
         "statTags": []
       }
     ],
     "52": [
-      {
-        "name": "Finishing Blow VI",
-        "slug": "Finishing_Blow_VI",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_VI",
-        "description": "Deal 226% Weapon Ratio Damage plus 53 (L52) to 60 (L60) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 52,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "226% weapon dmg",
-            "sortKey": 226
-          },
-          {
-            "kind": "damage",
-            "min": 53,
-            "max": 60,
-            "minLevel": 52,
-            "maxLevel": 60,
-            "damageType": "Physical",
-            "display": "53–60 Physical dmg (L52–L60)",
-            "sortKey": 60
-          }
-        ],
-        "valuesSummary": "226% weapon dmg · 53–60 Physical dmg (L52–L60)",
-        "statTags": []
-      },
       {
         "name": "Nature's Serenity",
         "slug": "Nature's_Serenity",
@@ -2768,19 +2320,19 @@
         "statTags": []
       }
     ],
-    "54": [
+    "53": [
       {
-        "name": "Leading Shot VI",
-        "slug": "Leading_Shot_VI",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_VI",
-        "description": "Deal 120% Weapon Ratio Damage plus 18 (L54) to 20 (L60) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
+        "name": "Kill Shot VI",
+        "slug": "Kill_Shot_VI",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_VI",
+        "description": "Deliver a killing blow to your target dealing 226% Weapon Ratio Damage plus 54 (L53) to 60 (L60) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 226% Weapon Ratio Damage plus 52 (L53) to 55 (L60) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
         "location": "Vendor",
         "mana": null,
         "castTime": null,
-        "level": 54,
+        "level": 53,
         "type": "ability",
         "tags": [
           "damage"
@@ -2789,21 +2341,21 @@
         "effects": [
           {
             "kind": "damage",
-            "display": "120% weapon dmg",
-            "sortKey": 120
+            "display": "226% weapon dmg",
+            "sortKey": 226
           },
           {
             "kind": "damage",
-            "min": 18,
-            "max": 20,
-            "minLevel": 54,
+            "min": 54,
+            "max": 60,
+            "minLevel": 53,
             "maxLevel": 60,
             "damageType": "Physical",
-            "display": "18–20 Physical dmg (L54–L60)",
-            "sortKey": 20
+            "display": "54–60 Physical dmg (L53–L60)",
+            "sortKey": 60
           }
         ],
-        "valuesSummary": "120% weapon dmg · 18–20 Physical dmg (L54–L60)",
+        "valuesSummary": "226% weapon dmg · 54–60 Physical dmg (L53–L60)",
         "statTags": []
       }
     ],
@@ -2830,51 +2382,14 @@
         "effects": [],
         "valuesSummary": "",
         "statTags": []
-      },
-      {
-        "name": "Swift Shot VI",
-        "slug": "Swift_Shot_VI",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_VI",
-        "description": "Deal 226% Weapon Ratio Damage plus 51 (L56) to 55 (L60) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 56,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "226% weapon dmg",
-            "sortKey": 226
-          },
-          {
-            "kind": "damage",
-            "min": 51,
-            "max": 55,
-            "minLevel": 56,
-            "maxLevel": 60,
-            "damageType": "Physical",
-            "display": "51–55 Physical dmg (L56–L60)",
-            "sortKey": 55
-          }
-        ],
-        "valuesSummary": "226% weapon dmg · 51–55 Physical dmg (L56–L60)",
-        "statTags": []
       }
     ],
     "59": [
       {
-        "name": "Barbed Shot VI",
-        "slug": "Barbed_Shot_VI",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_VI",
-        "description": "Deal 50% Weapon Ratio Damage plus 60 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+        "name": "Barbed Wound VI",
+        "slug": "Barbed_Wound_VI",
+        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_VI",
+        "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 60 (L59) to 61 (L60) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
         "category": null,
         "categorySlug": null,
         "categoryUrl": null,
@@ -2884,9 +2399,11 @@
         "level": 59,
         "type": "ability",
         "tags": [
+          "dot",
+          "buff",
           "damage"
         ],
-        "primaryTag": "damage",
+        "primaryTag": "dot",
         "effects": [
           {
             "kind": "damage",
@@ -2960,33 +2477,6 @@
         "statTags": []
       },
       {
-        "name": "Rending Cut VI",
-        "slug": "Rending_Cut_VI",
-        "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_VI",
-        "description": "Deal 50% Weapon Ratio Damage plus 60 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-        "category": null,
-        "categorySlug": null,
-        "categoryUrl": null,
-        "location": "Vendor",
-        "mana": null,
-        "castTime": null,
-        "level": 60,
-        "type": "ability",
-        "tags": [
-          "damage"
-        ],
-        "primaryTag": "damage",
-        "effects": [
-          {
-            "kind": "damage",
-            "display": "50% weapon dmg",
-            "sortKey": 50
-          }
-        ],
-        "valuesSummary": "50% weapon dmg",
-        "statTags": []
-      },
-      {
         "name": "Speed of the Pack",
         "slug": "Speed_of_the_Pack",
         "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Speed_of_the_Pack",
@@ -3014,7 +2504,7 @@
       "name": "Opening Strike",
       "slug": "Opening_Strike",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike",
-      "description": "Violently strike your target, dealing 90% Weapon Ratio Damage plus 1 (L1) to 4 (L11) Physical Damage. This ability shares a cooldown with Leading Shot. This ability resets the cooldown of your swordplay and marksmanship abilities.",
+      "description": "Violently strike your target, dealing 90% Weapon Ratio Damage plus 1 (L1) to 4 (L10) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 90% Weapon Ratio Damage plus 2 (L1) to 5 (L10) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
       "category": "Might",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -3038,13 +2528,13 @@
           "min": 1,
           "max": 4,
           "minLevel": 1,
-          "maxLevel": 11,
+          "maxLevel": 10,
           "damageType": "Physical",
-          "display": "1–4 Physical dmg (L1–L11)",
+          "display": "1–4 Physical dmg (L1–L10)",
           "sortKey": 4
         }
       ],
-      "valuesSummary": "90% weapon dmg · 1–4 Physical dmg (L1–L11)",
+      "valuesSummary": "90% weapon dmg · 1–4 Physical dmg (L1–L10)",
       "statTags": []
     },
     {
@@ -3163,17 +2653,17 @@
       "statTags": []
     },
     {
-      "name": "Finishing Blow",
-      "slug": "Finishing_Blow",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow",
-      "description": "Strike your target with a finishing blow, dealing 140% Weapon Ratio Damage plus 10 (L2) to 19 (L12) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+      "name": "Kill Shot",
+      "slug": "Kill_Shot",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot",
+      "description": "Deliver a killing blow to your target dealing 140% Weapon Ratio Damage plus 10 (L3) to 19 (L12) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 100% Weapon Ratio Damage plus 1 (L3) to 11 (L12) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
       "category": "Might",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
       "location": "Vendor",
       "mana": "Innate",
       "castTime": null,
-      "level": 2,
+      "level": 3,
       "type": "ability",
       "tags": [
         "damage"
@@ -3187,85 +2677,21 @@
         },
         {
           "kind": "damage",
-          "min": 10,
-          "max": 19,
-          "minLevel": 2,
-          "maxLevel": 12,
-          "damageType": "Physical",
-          "display": "10–19 Physical dmg (L2–L12)",
-          "sortKey": 19
-        }
-      ],
-      "valuesSummary": "140% weapon dmg · 10–19 Physical dmg (L2–L12)",
-      "statTags": []
-    },
-    {
-      "name": "Hamstring Slice",
-      "slug": "Hamstring_Slice",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Hamstring_Slice",
-      "description": "Slice at the hamstrings of your target, decreasing their Movement Speed by 50% for 24 seconds. While in Survivor Stance, this ability also slow the Attack Speed of its target. While in Warden Stance, this ability also decreases the Armor Class of its target. In PvP the snare lasts 12 seconds and has diminishing returns. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
-      "category": "Martial",
-      "categorySlug": "Skill_Martial",
-      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
-      "location": "Vendor",
-      "mana": "Innate",
-      "castTime": null,
-      "level": 3,
-      "type": "ability",
-      "tags": [
-        "debuff",
-        "slow"
-      ],
-      "primaryTag": "slow",
-      "effects": [
-        {
-          "kind": "debuff",
-          "stat": "Movement Speed",
-          "min": 50,
-          "max": 50,
-          "unit": "%",
-          "display": "−50%",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "−50%",
-      "statTags": []
-    },
-    {
-      "name": "Leading Shot",
-      "slug": "Leading_Shot",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot",
-      "description": "Fire a leading shot at your target, dealing 90% Weapon Ratio Damage plus 2 (L4) to 5 (L14) Physical Damage. This ability requires a bow and arrows. This ability shares a cooldown with Opening Strike. This ability resets the cooldown of your swordplay and marksmanship abilities.",
-      "category": "Martial",
-      "categorySlug": "Skill_Martial",
-      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
-      "location": "Vendor",
-      "mana": "Innate",
-      "castTime": null,
-      "level": 4,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "90% weapon dmg",
-          "sortKey": 90
+          "display": "100% weapon dmg",
+          "sortKey": 100
         },
         {
           "kind": "damage",
-          "min": 2,
-          "max": 5,
-          "minLevel": 4,
-          "maxLevel": 14,
+          "min": 10,
+          "max": 19,
+          "minLevel": 3,
+          "maxLevel": 12,
           "damageType": "Physical",
-          "display": "2–5 Physical dmg (L4–L14)",
-          "sortKey": 5
+          "display": "10–19 Physical dmg (L3–L12)",
+          "sortKey": 19
         }
       ],
-      "valuesSummary": "90% weapon dmg · 2–5 Physical dmg (L4–L14)",
+      "valuesSummary": "140% weapon dmg · 100% weapon dmg · 10–19 Physical dmg (L3–L12)",
       "statTags": []
     },
     {
@@ -3403,41 +2829,51 @@
       "statTags": []
     },
     {
-      "name": "Swift Shot",
-      "slug": "Swift_Shot",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot",
-      "description": "Fire a swift shot at your target, dealing 100% Weapon Ratio Damage plus 1 (L6) to 11 (L16) Physical Damage. This ability requires a bow and arrows. This ability shares a cooldown with your other swordplay abilities and marksmanship abilities.",
-      "category": "Might",
-      "categorySlug": "Skill_Might",
-      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+      "name": "Maiming Strike",
+      "slug": "Maiming_Strike",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Maiming_Strike",
+      "description": "Maim your target, decreasing their Movement Speed by 50% for 24 seconds. Outside of melee range, fire a maiming shot at your target, decreasing their Dexterity by 5 (L6) to 18 (L60) for 1 minute. This ability has diminishing returns when used in PvP. This ability is empowered while in Marksman Stance, Survivor Stance, or Warden Stance.",
+      "category": "Martial",
+      "categorySlug": "Skill_Martial",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Martial",
       "location": "Vendor",
       "mana": "Innate",
       "castTime": null,
       "level": 6,
       "type": "ability",
       "tags": [
-        "damage"
+        "buff",
+        "debuff",
+        "slow",
+        "DEX"
       ],
-      "primaryTag": "damage",
+      "primaryTag": "slow",
       "effects": [
         {
-          "kind": "damage",
-          "display": "100% weapon dmg",
-          "sortKey": 100
+          "kind": "debuff",
+          "stat": "Movement Speed",
+          "min": 50,
+          "max": 50,
+          "unit": "%",
+          "display": "−50%",
+          "sortKey": 50
         },
         {
-          "kind": "damage",
-          "min": 1,
-          "max": 11,
+          "kind": "debuff",
+          "stat": "Dexterity",
+          "min": 5,
+          "max": 18,
           "minLevel": 6,
-          "maxLevel": 16,
-          "damageType": "Physical",
-          "display": "1–11 Physical dmg (L6–L16)",
-          "sortKey": 11
+          "maxLevel": 60,
+          "display": "−5–18 Dexterity (L6–L60)",
+          "sortKey": 18,
+          "statTag": "DEX"
         }
       ],
-      "valuesSummary": "100% weapon dmg · 1–11 Physical dmg (L6–L16)",
-      "statTags": []
+      "valuesSummary": "−50% · −5–18 Dexterity (L6–L60)",
+      "statTags": [
+        "DEX"
+      ]
     },
     {
       "name": "Invisibility versus Beasts",
@@ -3568,10 +3004,42 @@
       "statTags": []
     },
     {
-      "name": "Barbed Shot",
-      "slug": "Barbed_Shot",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot",
-      "description": "Fire a barbed shot at your target, dealing 50% Weapon Ratio Damage plus 2 Bleed Damage every 6 seconds. While in Marksman Stance, this ability also refreshes the duration of your Rending Cut on its target. This ability requires a bow and arrows. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+      "name": "Snare",
+      "slug": "Snare",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Snare",
+      "description": "Ensnare your target with clinging roots, decreasing their Movement Speed by 35% for 30 seconds.",
+      "category": "Alt",
+      "categorySlug": "Skill_Alteration",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
+      "location": "Vendor",
+      "mana": 10,
+      "castTime": null,
+      "level": 8,
+      "type": "ability",
+      "tags": [
+        "debuff",
+        "slow"
+      ],
+      "primaryTag": "slow",
+      "effects": [
+        {
+          "kind": "debuff",
+          "stat": "Movement Speed",
+          "min": 35,
+          "max": 35,
+          "unit": "%",
+          "display": "−35%",
+          "sortKey": 35
+        }
+      ],
+      "valuesSummary": "−35%",
+      "statTags": []
+    },
+    {
+      "name": "Barbed Wound",
+      "slug": "Barbed_Wound",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 8 (L9) to 13 (L18) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
       "category": "Might",
       "categorySlug": "Skill_Might",
       "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
@@ -3582,6 +3050,7 @@
       "type": "ability",
       "tags": [
         "dot",
+        "buff",
         "damage"
       ],
       "primaryTag": "dot",
@@ -3703,33 +3172,6 @@
       ]
     },
     {
-      "name": "Rending Cut",
-      "slug": "Rending_Cut",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut",
-      "description": "Deal 50% Weapon Ratio Damage plus 2 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 10,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
-      "statTags": []
-    },
-    {
       "name": "Survivor Stance",
       "slug": "Survivor_Stance",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Survivor_Stance",
@@ -3771,12 +3213,12 @@
       "name": "Opening Strike II",
       "slug": "Opening_Strike_II",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_II",
-      "description": "Deal 95% Weapon Ratio Damage plus 4 (L11) to 7 (L21) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
+      "description": "Violently strike your target, dealing 95% Weapon Ratio Damage plus 5 (L7) to 7 (L20) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 90% Weapon Ratio Damage plus 6 (L11) to 8 (L20) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
       "location": "Vendor",
-      "mana": null,
+      "mana": "Innate",
       "castTime": null,
       "level": 11,
       "type": "ability",
@@ -3792,16 +3234,21 @@
         },
         {
           "kind": "damage",
-          "min": 4,
+          "display": "90% weapon dmg",
+          "sortKey": 90
+        },
+        {
+          "kind": "damage",
+          "min": 5,
           "max": 7,
-          "minLevel": 11,
-          "maxLevel": 21,
+          "minLevel": 7,
+          "maxLevel": 20,
           "damageType": "Physical",
-          "display": "4–7 Physical dmg (L11–L21)",
+          "display": "5–7 Physical dmg (L7–L20)",
           "sortKey": 7
         }
       ],
-      "valuesSummary": "95% weapon dmg · 4–7 Physical dmg (L11–L21)",
+      "valuesSummary": "95% weapon dmg · 90% weapon dmg · 5–7 Physical dmg (L7–L20)",
       "statTags": []
     },
     {
@@ -3846,43 +3293,6 @@
       "statTags": []
     },
     {
-      "name": "Finishing Blow II",
-      "slug": "Finishing_Blow_II",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_II",
-      "description": "Deal 150% Weapon Ratio Damage plus 19 (L12) to 27 (L22) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 12,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "150% weapon dmg",
-          "sortKey": 150
-        },
-        {
-          "kind": "damage",
-          "min": 19,
-          "max": 27,
-          "minLevel": 12,
-          "maxLevel": 22,
-          "damageType": "Physical",
-          "display": "19–27 Physical dmg (L12–L22)",
-          "sortKey": 27
-        }
-      ],
-      "valuesSummary": "150% weapon dmg · 19–27 Physical dmg (L12–L22)",
-      "statTags": []
-    },
-    {
       "name": "Lesser Healing Poultice",
       "slug": "Lesser_Healing_Poultice",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Lesser_Healing_Poultice",
@@ -3921,27 +3331,6 @@
       "statTags": []
     },
     {
-      "name": "Maiming Shot",
-      "slug": "Maiming_Shot",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Maiming_Shot",
-      "description": "Decrease target Dexterity by 5 (L12) to 18 (L60) for 1 minute. Marksman Stance also decreases Movement Speed. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 12,
-      "type": "ability",
-      "tags": [
-        "movement"
-      ],
-      "primaryTag": "movement",
-      "effects": [],
-      "valuesSummary": "",
-      "statTags": []
-    },
-    {
       "name": "Sneak",
       "slug": "Sneak",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Sneak",
@@ -3958,6 +3347,48 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
+      "statTags": []
+    },
+    {
+      "name": "Kill Shot II",
+      "slug": "Kill_Shot_II",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_II",
+      "description": "Deliver a killing blow to your target dealing 150% Weapon Ratio Damage plus 20 (L13) to 27 (L22) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 121% Weapon Ratio Damage plus 12 (L13) to 21 (L22) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+      "location": "Vendor",
+      "mana": "Innate",
+      "castTime": null,
+      "level": 13,
+      "type": "ability",
+      "tags": [
+        "damage"
+      ],
+      "primaryTag": "damage",
+      "effects": [
+        {
+          "kind": "damage",
+          "display": "150% weapon dmg",
+          "sortKey": 150
+        },
+        {
+          "kind": "damage",
+          "display": "121% weapon dmg",
+          "sortKey": 121
+        },
+        {
+          "kind": "damage",
+          "min": 20,
+          "max": 27,
+          "minLevel": 13,
+          "maxLevel": 22,
+          "damageType": "Physical",
+          "display": "20–27 Physical dmg (L13–L22)",
+          "sortKey": 27
+        }
+      ],
+      "valuesSummary": "150% weapon dmg · 121% weapon dmg · 20–27 Physical dmg (L13–L22)",
       "statTags": []
     },
     {
@@ -3998,43 +3429,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Leading Shot II",
-      "slug": "Leading_Shot_II",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_II",
-      "description": "Deal 95% Weapon Ratio Damage plus 5 (L14) to 8 (L24) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 14,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "95% weapon dmg",
-          "sortKey": 95
-        },
-        {
-          "kind": "damage",
-          "min": 5,
-          "max": 8,
-          "minLevel": 14,
-          "maxLevel": 24,
-          "damageType": "Physical",
-          "display": "5–8 Physical dmg (L14–L24)",
-          "sortKey": 8
-        }
-      ],
-      "valuesSummary": "95% weapon dmg · 5–8 Physical dmg (L14–L24)",
       "statTags": []
     },
     {
@@ -4148,7 +3542,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 55,
       "castTime": null,
       "level": 16,
       "type": "ability",
@@ -4156,43 +3550,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Swift Shot II",
-      "slug": "Swift_Shot_II",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_II",
-      "description": "Deal 121% Weapon Ratio Damage plus 11 (L16) to 21 (L26) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 16,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "121% weapon dmg",
-          "sortKey": 121
-        },
-        {
-          "kind": "damage",
-          "min": 11,
-          "max": 21,
-          "minLevel": 16,
-          "maxLevel": 26,
-          "damageType": "Physical",
-          "display": "11–21 Physical dmg (L16–L26)",
-          "sortKey": 21
-        }
-      ],
-      "valuesSummary": "121% weapon dmg · 11–21 Physical dmg (L16–L26)",
       "statTags": []
     },
     {
@@ -4240,22 +3597,24 @@
       "statTags": []
     },
     {
-      "name": "Barbed Shot II",
-      "slug": "Barbed_Shot_II",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_II",
-      "description": "Deal 50% Weapon Ratio Damage plus 6 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
+      "name": "Barbed Wound II",
+      "slug": "Barbed_Wound_II",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_II",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 14 (L19) to 19 (L28) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
       "location": "Vendor",
-      "mana": null,
+      "mana": "Innate",
       "castTime": null,
       "level": 19,
       "type": "ability",
       "tags": [
+        "dot",
+        "buff",
         "damage"
       ],
-      "primaryTag": "damage",
+      "primaryTag": "dot",
       "effects": [
         {
           "kind": "damage",
@@ -4275,7 +3634,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 30,
       "castTime": null,
       "level": 20,
       "type": "ability",
@@ -4306,33 +3665,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Rending Cut II",
-      "slug": "Rending_Cut_II",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_II",
-      "description": "Deal 50% Weapon Ratio Damage plus 6 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 20,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
       "statTags": []
     },
     {
@@ -4425,7 +3757,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 50,
       "castTime": null,
       "level": 22,
       "type": "ability",
@@ -4439,17 +3771,49 @@
       "statTags": []
     },
     {
-      "name": "Finishing Blow III",
-      "slug": "Finishing_Blow_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_III",
-      "description": "Deal 160% Weapon Ratio Damage plus 27 (L22) to 36 (L32) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
+      "name": "Ensnare",
+      "slug": "Ensnare",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Ensnare",
+      "description": "Ensnare your target with clinging roots, decreasing their Movement Speed by 50% for 5 minutes.",
+      "category": "Alt",
+      "categorySlug": "Skill_Alteration",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Alteration",
       "location": "Vendor",
-      "mana": null,
+      "mana": 40,
       "castTime": null,
       "level": 22,
+      "type": "ability",
+      "tags": [
+        "debuff",
+        "slow"
+      ],
+      "primaryTag": "slow",
+      "effects": [
+        {
+          "kind": "debuff",
+          "stat": "Movement Speed",
+          "min": 50,
+          "max": 50,
+          "unit": "%",
+          "display": "−50%",
+          "sortKey": 50
+        }
+      ],
+      "valuesSummary": "−50%",
+      "statTags": []
+    },
+    {
+      "name": "Kill Shot III",
+      "slug": "Kill_Shot_III",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_III",
+      "description": "Deliver a killing blow to your target dealing 160% Weapon Ratio Damage plus 28 (L23) to 36 (L32) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 142% Weapon Ratio Damage plus 22 (L23) to 31 (L32) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
+      "location": "Vendor",
+      "mana": "Innate",
+      "castTime": null,
+      "level": 23,
       "type": "ability",
       "tags": [
         "damage"
@@ -4463,16 +3827,21 @@
         },
         {
           "kind": "damage",
-          "min": 27,
+          "display": "142% weapon dmg",
+          "sortKey": 142
+        },
+        {
+          "kind": "damage",
+          "min": 28,
           "max": 36,
-          "minLevel": 22,
+          "minLevel": 23,
           "maxLevel": 32,
           "damageType": "Physical",
-          "display": "27–36 Physical dmg (L22–L32)",
+          "display": "28–36 Physical dmg (L23–L32)",
           "sortKey": 36
         }
       ],
-      "valuesSummary": "160% weapon dmg · 27–36 Physical dmg (L22–L32)",
+      "valuesSummary": "160% weapon dmg · 142% weapon dmg · 28–36 Physical dmg (L23–L32)",
       "statTags": []
     },
     {
@@ -4484,7 +3853,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 122,
       "castTime": null,
       "level": 24,
       "type": "ability",
@@ -4511,43 +3880,6 @@
         }
       ],
       "valuesSummary": "59 + 38/6s heal (18s) · 59 heal",
-      "statTags": []
-    },
-    {
-      "name": "Leading Shot III",
-      "slug": "Leading_Shot_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_III",
-      "description": "Deal 100% Weapon Ratio Damage plus 8 (L24) to 12 (L34) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 24,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "100% weapon dmg",
-          "sortKey": 100
-        },
-        {
-          "kind": "damage",
-          "min": 8,
-          "max": 12,
-          "minLevel": 24,
-          "maxLevel": 34,
-          "damageType": "Physical",
-          "display": "8–12 Physical dmg (L24–L34)",
-          "sortKey": 12
-        }
-      ],
-      "valuesSummary": "100% weapon dmg · 8–12 Physical dmg (L24–L34)",
       "statTags": []
     },
     {
@@ -4618,7 +3950,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 100,
       "castTime": null,
       "level": 26,
       "type": "ability",
@@ -4626,43 +3958,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Swift Shot III",
-      "slug": "Swift_Shot_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_III",
-      "description": "Deal 142% Weapon Ratio Damage plus 21 (L26) to 31 (L36) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 26,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "142% weapon dmg",
-          "sortKey": 142
-        },
-        {
-          "kind": "damage",
-          "min": 21,
-          "max": 31,
-          "minLevel": 26,
-          "maxLevel": 36,
-          "damageType": "Physical",
-          "display": "21–31 Physical dmg (L26–L36)",
-          "sortKey": 31
-        }
-      ],
-      "valuesSummary": "142% weapon dmg · 21–31 Physical dmg (L26–L36)",
       "statTags": []
     },
     {
@@ -4674,7 +3969,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 110,
       "castTime": null,
       "level": 28,
       "type": "ability",
@@ -4685,49 +3980,24 @@
       "statTags": []
     },
     {
-      "name": "Barbed Shot III",
-      "slug": "Barbed_Shot_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_III",
-      "description": "Deal 50% Weapon Ratio Damage plus 20 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
+      "name": "Barbed Wound III",
+      "slug": "Barbed_Wound_III",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_III",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 20 (L29) to 39 (L38) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
       "location": "Vendor",
-      "mana": null,
+      "mana": "Innate",
       "castTime": null,
       "level": 29,
       "type": "ability",
       "tags": [
+        "dot",
+        "buff",
         "damage"
       ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
-      "statTags": []
-    },
-    {
-      "name": "Rending Cut III",
-      "slug": "Rending_Cut_III",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_III",
-      "description": "Deal 50% Weapon Ratio Damage plus 20 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 30,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
+      "primaryTag": "dot",
       "effects": [
         {
           "kind": "damage",
@@ -4742,7 +4012,7 @@
       "name": "Opening Strike IV",
       "slug": "Opening_Strike_IV",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_IV",
-      "description": "Deal 105% Weapon Ratio Damage plus 11 (L31) to 14 (L41) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+      "description": "Violently strike your target, dealing 105% Weapon Ratio Damage plus 12 (L31) to 14 (L40) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 105% Weapon Ratio Damage plus 13 (L31) to 15 (L40) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -4763,16 +4033,16 @@
         },
         {
           "kind": "damage",
-          "min": 11,
+          "min": 12,
           "max": 14,
           "minLevel": 31,
-          "maxLevel": 41,
+          "maxLevel": 40,
           "damageType": "Physical",
-          "display": "11–14 Physical dmg (L31–L41)",
+          "display": "12–14 Physical dmg (L31–L40)",
           "sortKey": 14
         }
       ],
-      "valuesSummary": "105% weapon dmg · 11–14 Physical dmg (L31–L41)",
+      "valuesSummary": "105% weapon dmg · 12–14 Physical dmg (L31–L40)",
       "statTags": []
     },
     {
@@ -4805,7 +4075,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 75,
       "castTime": null,
       "level": 32,
       "type": "ability",
@@ -4816,43 +4086,6 @@
       "primaryTag": "damage",
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Finishing Blow IV",
-      "slug": "Finishing_Blow_IV",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_IV",
-      "description": "Deal 170% Weapon Ratio Damage plus 36 (L32) to 45 (L42) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 32,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "170% weapon dmg",
-          "sortKey": 170
-        },
-        {
-          "kind": "damage",
-          "min": 36,
-          "max": 45,
-          "minLevel": 32,
-          "maxLevel": 42,
-          "damageType": "Physical",
-          "display": "36–45 Physical dmg (L32–L42)",
-          "sortKey": 45
-        }
-      ],
-      "valuesSummary": "170% weapon dmg · 36–45 Physical dmg (L32–L42)",
       "statTags": []
     },
     {
@@ -4898,17 +4131,17 @@
       "statTags": []
     },
     {
-      "name": "Leading Shot IV",
-      "slug": "Leading_Shot_IV",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_IV",
-      "description": "Deal 105% Weapon Ratio Damage plus 12 (L34) to 15 (L44) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
+      "name": "Kill Shot IV",
+      "slug": "Kill_Shot_IV",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_IV",
+      "description": "Deliver a killing blow to your target dealing 170% Weapon Ratio Damage plus 37 (L33) to 45 (L42) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 163% Weapon Ratio Damage plus 32 (L33) to 41 (L42) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
+      "category": "Might",
+      "categorySlug": "Skill_Might",
+      "categoryUrl": "https://monstersandmemories.miraheze.org/wiki/Skill_Might",
       "location": "Vendor",
-      "mana": null,
+      "mana": "Innate",
       "castTime": null,
-      "level": 34,
+      "level": 33,
       "type": "ability",
       "tags": [
         "damage"
@@ -4917,21 +4150,26 @@
       "effects": [
         {
           "kind": "damage",
-          "display": "105% weapon dmg",
-          "sortKey": 105
+          "display": "170% weapon dmg",
+          "sortKey": 170
         },
         {
           "kind": "damage",
-          "min": 12,
-          "max": 15,
-          "minLevel": 34,
-          "maxLevel": 44,
+          "display": "163% weapon dmg",
+          "sortKey": 163
+        },
+        {
+          "kind": "damage",
+          "min": 37,
+          "max": 45,
+          "minLevel": 33,
+          "maxLevel": 42,
           "damageType": "Physical",
-          "display": "12–15 Physical dmg (L34–L44)",
-          "sortKey": 15
+          "display": "37–45 Physical dmg (L33–L42)",
+          "sortKey": 45
         }
       ],
-      "valuesSummary": "105% weapon dmg · 12–15 Physical dmg (L34–L44)",
+      "valuesSummary": "170% weapon dmg · 163% weapon dmg · 37–45 Physical dmg (L33–L42)",
       "statTags": []
     },
     {
@@ -4943,7 +4181,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 226,
       "castTime": null,
       "level": 36,
       "type": "ability",
@@ -4989,43 +4227,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Swift Shot IV",
-      "slug": "Swift_Shot_IV",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_IV",
-      "description": "Deal 163% Weapon Ratio Damage plus 31 (L36) to 41 (L46) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 36,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "163% weapon dmg",
-          "sortKey": 163
-        },
-        {
-          "kind": "damage",
-          "min": 31,
-          "max": 41,
-          "minLevel": 36,
-          "maxLevel": 46,
-          "damageType": "Physical",
-          "display": "31–41 Physical dmg (L36–L46)",
-          "sortKey": 41
-        }
-      ],
-      "valuesSummary": "163% weapon dmg · 31–41 Physical dmg (L36–L46)",
       "statTags": []
     },
     {
@@ -5075,7 +4276,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 250,
       "castTime": null,
       "level": 38,
       "type": "ability",
@@ -5086,10 +4287,10 @@
       "statTags": []
     },
     {
-      "name": "Barbed Shot IV",
-      "slug": "Barbed_Shot_IV",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_IV",
-      "description": "Deal 50% Weapon Ratio Damage plus 40 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+      "name": "Barbed Wound IV",
+      "slug": "Barbed_Wound_IV",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_IV",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 40 (L39) to 51 (L48) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -5099,9 +4300,11 @@
       "level": 39,
       "type": "ability",
       "tags": [
+        "dot",
+        "buff",
         "damage"
       ],
-      "primaryTag": "damage",
+      "primaryTag": "dot",
       "effects": [
         {
           "kind": "damage",
@@ -5121,7 +4324,7 @@
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
-      "mana": null,
+      "mana": 165,
       "castTime": null,
       "level": 40,
       "type": "ability",
@@ -5132,37 +4335,10 @@
       "statTags": []
     },
     {
-      "name": "Rending Cut IV",
-      "slug": "Rending_Cut_IV",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_IV",
-      "description": "Deal 50% Weapon Ratio Damage plus 40 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 40,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
-      "statTags": []
-    },
-    {
       "name": "Opening Strike V",
       "slug": "Opening_Strike_V",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_V",
-      "description": "Deal 110% Weapon Ratio Damage plus 14 (L41) to 17 (L51) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+      "description": "Violently strike your target, dealing 110% Weapon Ratio Damage plus 15 (L41) to 17 (L50) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 110% Weapon Ratio Damage plus 16 (L41) to 18 (L50) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -5183,30 +4359,52 @@
         },
         {
           "kind": "damage",
-          "min": 14,
+          "min": 15,
           "max": 17,
           "minLevel": 41,
-          "maxLevel": 51,
+          "maxLevel": 50,
           "damageType": "Physical",
-          "display": "14–17 Physical dmg (L41–L51)",
+          "display": "15–17 Physical dmg (L41–L50)",
           "sortKey": 17
         }
       ],
-      "valuesSummary": "110% weapon dmg · 14–17 Physical dmg (L41–L51)",
+      "valuesSummary": "110% weapon dmg · 15–17 Physical dmg (L41–L50)",
       "statTags": []
     },
     {
-      "name": "Finishing Blow V",
-      "slug": "Finishing_Blow_V",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_V",
-      "description": "Deal 180% Weapon Ratio Damage plus 45 (L42) to 53 (L52) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
+      "name": "Spikey Shield",
+      "slug": "Spikey_Shield",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spikey_Shield",
+      "description": "Grant your target a Damage Shield dealing 16 damage when hit for 10 minutes.",
+      "category": null,
+      "categorySlug": null,
+      "categoryUrl": null,
+      "location": "Vendor",
+      "mana": 100,
+      "castTime": null,
+      "level": 42,
+      "type": "ability",
+      "tags": [
+        "damage",
+        "buff"
+      ],
+      "primaryTag": "damage",
+      "effects": [],
+      "valuesSummary": "",
+      "statTags": []
+    },
+    {
+      "name": "Kill Shot V",
+      "slug": "Kill_Shot_V",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_V",
+      "description": "Deliver a killing blow to your target dealing 180% Weapon Ratio Damage plus 46 (L43) to 53 (L52) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 184% Weapon Ratio Damage plus 42 (L43) to 51 (L52) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
       "mana": null,
       "castTime": null,
-      "level": 42,
+      "level": 43,
       "type": "ability",
       "tags": [
         "damage"
@@ -5220,38 +4418,21 @@
         },
         {
           "kind": "damage",
-          "min": 45,
+          "display": "184% weapon dmg",
+          "sortKey": 184
+        },
+        {
+          "kind": "damage",
+          "min": 46,
           "max": 53,
-          "minLevel": 42,
+          "minLevel": 43,
           "maxLevel": 52,
           "damageType": "Physical",
-          "display": "45–53 Physical dmg (L42–L52)",
+          "display": "46–53 Physical dmg (L43–L52)",
           "sortKey": 53
         }
       ],
-      "valuesSummary": "180% weapon dmg · 45–53 Physical dmg (L42–L52)",
-      "statTags": []
-    },
-    {
-      "name": "Spikey Shield",
-      "slug": "Spikey_Shield",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Spikey_Shield",
-      "description": "Grant your target a Damage Shield dealing 16 damage when hit for 10 minutes.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 42,
-      "type": "ability",
-      "tags": [
-        "damage",
-        "buff"
-      ],
-      "primaryTag": "damage",
-      "effects": [],
-      "valuesSummary": "",
+      "valuesSummary": "184% weapon dmg · 180% weapon dmg · 46–53 Physical dmg (L43–L52)",
       "statTags": []
     },
     {
@@ -5275,80 +4456,6 @@
       "primaryTag": "damage",
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Leading Shot V",
-      "slug": "Leading_Shot_V",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_V",
-      "description": "Deal 110% Weapon Ratio Damage plus 15 (L44) to 18 (L54) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 44,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "110% weapon dmg",
-          "sortKey": 110
-        },
-        {
-          "kind": "damage",
-          "min": 15,
-          "max": 18,
-          "minLevel": 44,
-          "maxLevel": 54,
-          "damageType": "Physical",
-          "display": "15–18 Physical dmg (L44–L54)",
-          "sortKey": 18
-        }
-      ],
-      "valuesSummary": "110% weapon dmg · 15–18 Physical dmg (L44–L54)",
-      "statTags": []
-    },
-    {
-      "name": "Swift Shot V",
-      "slug": "Swift_Shot_V",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_V",
-      "description": "Deal 184% Weapon Ratio Damage plus 41 (L46) to 51 (L56) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 46,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "184% weapon dmg",
-          "sortKey": 184
-        },
-        {
-          "kind": "damage",
-          "min": 41,
-          "max": 51,
-          "minLevel": 46,
-          "maxLevel": 56,
-          "damageType": "Physical",
-          "display": "41–51 Physical dmg (L46–L56)",
-          "sortKey": 51
-        }
-      ],
-      "valuesSummary": "184% weapon dmg · 41–51 Physical dmg (L46–L56)",
       "statTags": []
     },
     {
@@ -5412,10 +4519,10 @@
       "statTags": []
     },
     {
-      "name": "Barbed Shot V",
-      "slug": "Barbed_Shot_V",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_V",
-      "description": "Deal 50% Weapon Ratio Damage plus 52 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+      "name": "Barbed Wound V",
+      "slug": "Barbed_Wound_V",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_V",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 52 (L49) to 59 (L58) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability stacks up to two times.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -5425,9 +4532,11 @@
       "level": 49,
       "type": "ability",
       "tags": [
+        "dot",
+        "buff",
         "damage"
       ],
-      "primaryTag": "damage",
+      "primaryTag": "dot",
       "effects": [
         {
           "kind": "damage",
@@ -5496,37 +4605,10 @@
       "statTags": []
     },
     {
-      "name": "Rending Cut V",
-      "slug": "Rending_Cut_V",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_V",
-      "description": "Deal 50% Weapon Ratio Damage plus 52 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 50,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
-      "statTags": []
-    },
-    {
       "name": "Opening Strike VI",
       "slug": "Opening_Strike_VI",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Opening_Strike_VI",
-      "description": "Deal 120% Weapon Ratio Damage plus 17 (L51) to 20 (L60) Physical Damage. Shares a cooldown with Leading Shot and resets the cooldown of swordplay and marksmanship abilities.",
+      "description": "Violently strike your target, dealing 120% Weapon Ratio Damage plus 18 (L51) to 20 (L60) Physical Damage. Outside of melee range, fire an opening shot at your target, dealing 120% Weapon Ratio Damage plus 19 (L51) to 20 (L60) Physical Damage. This ability shares a cooldown with your Barbed Wound, Kill Shot, and Maiming Strike abilities.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -5547,53 +4629,16 @@
         },
         {
           "kind": "damage",
-          "min": 17,
+          "min": 18,
           "max": 20,
           "minLevel": 51,
           "maxLevel": 60,
           "damageType": "Physical",
-          "display": "17–20 Physical dmg (L51–L60)",
+          "display": "18–20 Physical dmg (L51–L60)",
           "sortKey": 20
         }
       ],
-      "valuesSummary": "120% weapon dmg · 17–20 Physical dmg (L51–L60)",
-      "statTags": []
-    },
-    {
-      "name": "Finishing Blow VI",
-      "slug": "Finishing_Blow_VI",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Finishing_Blow_VI",
-      "description": "Deal 226% Weapon Ratio Damage plus 53 (L52) to 60 (L60) Physical Damage. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 52,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "226% weapon dmg",
-          "sortKey": 226
-        },
-        {
-          "kind": "damage",
-          "min": 53,
-          "max": 60,
-          "minLevel": 52,
-          "maxLevel": 60,
-          "damageType": "Physical",
-          "display": "53–60 Physical dmg (L52–L60)",
-          "sortKey": 60
-        }
-      ],
-      "valuesSummary": "226% weapon dmg · 53–60 Physical dmg (L52–L60)",
+      "valuesSummary": "120% weapon dmg · 18–20 Physical dmg (L51–L60)",
       "statTags": []
     },
     {
@@ -5638,17 +4683,17 @@
       "statTags": []
     },
     {
-      "name": "Leading Shot VI",
-      "slug": "Leading_Shot_VI",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Leading_Shot_VI",
-      "description": "Deal 120% Weapon Ratio Damage plus 18 (L54) to 20 (L60) Physical Damage. Requires a bow and arrows. Shares a cooldown with Opening Strike and resets the cooldown of swordplay and marksmanship abilities.",
+      "name": "Kill Shot VI",
+      "slug": "Kill_Shot_VI",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Kill_Shot_VI",
+      "description": "Deliver a killing blow to your target dealing 226% Weapon Ratio Damage plus 54 (L53) to 60 (L60) Physical Damage. Outside of melee range, fire a kill shot at your target, dealing 226% Weapon Ratio Damage plus 52 (L53) to 55 (L60) Physical Damage. This ability shares a cooldown with your other swordplay and marksmanship abilities.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
       "location": "Vendor",
       "mana": null,
       "castTime": null,
-      "level": 54,
+      "level": 53,
       "type": "ability",
       "tags": [
         "damage"
@@ -5657,21 +4702,21 @@
       "effects": [
         {
           "kind": "damage",
-          "display": "120% weapon dmg",
-          "sortKey": 120
+          "display": "226% weapon dmg",
+          "sortKey": 226
         },
         {
           "kind": "damage",
-          "min": 18,
-          "max": 20,
-          "minLevel": 54,
+          "min": 54,
+          "max": 60,
+          "minLevel": 53,
           "maxLevel": 60,
           "damageType": "Physical",
-          "display": "18–20 Physical dmg (L54–L60)",
-          "sortKey": 20
+          "display": "54–60 Physical dmg (L53–L60)",
+          "sortKey": 60
         }
       ],
-      "valuesSummary": "120% weapon dmg · 18–20 Physical dmg (L54–L60)",
+      "valuesSummary": "226% weapon dmg · 54–60 Physical dmg (L53–L60)",
       "statTags": []
     },
     {
@@ -5698,47 +4743,10 @@
       "statTags": []
     },
     {
-      "name": "Swift Shot VI",
-      "slug": "Swift_Shot_VI",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Swift_Shot_VI",
-      "description": "Deal 226% Weapon Ratio Damage plus 51 (L56) to 55 (L60) Physical Damage. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 56,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "226% weapon dmg",
-          "sortKey": 226
-        },
-        {
-          "kind": "damage",
-          "min": 51,
-          "max": 55,
-          "minLevel": 56,
-          "maxLevel": 60,
-          "damageType": "Physical",
-          "display": "51–55 Physical dmg (L56–L60)",
-          "sortKey": 55
-        }
-      ],
-      "valuesSummary": "226% weapon dmg · 51–55 Physical dmg (L56–L60)",
-      "statTags": []
-    },
-    {
-      "name": "Barbed Shot VI",
-      "slug": "Barbed_Shot_VI",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Shot_VI",
-      "description": "Deal 50% Weapon Ratio Damage plus 60 Bleed Damage every 6 seconds for 22 seconds. In Marksman Stance, refreshes Rending Cut on its target. Requires a bow and arrows. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
+      "name": "Barbed Wound VI",
+      "slug": "Barbed_Wound_VI",
+      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Barbed_Wound_VI",
+      "description": "Rake your target with a barbed edge, dealing 50% Weapon Ratio Damage plus 60 (L59) to 61 (L60) Bleed Damage every 6 seconds for 22 seconds. Outside of melee range, fire a barbed shot at your target, dealing the same Weapon Ratio Damage and Bleed Damage for the same duration. This ability is empowered while in Marksman Stance or Warden Stance. This ability shares a cooldown with your other swordplay and marksmanship abilities. This ability stacks up to two times.",
       "category": null,
       "categorySlug": null,
       "categoryUrl": null,
@@ -5748,9 +4756,11 @@
       "level": 59,
       "type": "ability",
       "tags": [
+        "dot",
+        "buff",
         "damage"
       ],
-      "primaryTag": "damage",
+      "primaryTag": "dot",
       "effects": [
         {
           "kind": "damage",
@@ -5819,33 +4829,6 @@
       "primaryTag": null,
       "effects": [],
       "valuesSummary": "",
-      "statTags": []
-    },
-    {
-      "name": "Rending Cut VI",
-      "slug": "Rending_Cut_VI",
-      "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Rending_Cut_VI",
-      "description": "Deal 50% Weapon Ratio Damage plus 60 Bleed Damage every 6 seconds for 22 seconds. In Warden Stance, refreshes Barbed Shot on its target. Shares a cooldown with other swordplay and marksmanship abilities. Stacks up to two times.",
-      "category": null,
-      "categorySlug": null,
-      "categoryUrl": null,
-      "location": "Vendor",
-      "mana": null,
-      "castTime": null,
-      "level": 60,
-      "type": "ability",
-      "tags": [
-        "damage"
-      ],
-      "primaryTag": "damage",
-      "effects": [
-        {
-          "kind": "damage",
-          "display": "50% weapon dmg",
-          "sortKey": 50
-        }
-      ],
-      "valuesSummary": "50% weapon dmg",
       "statTags": []
     },
     {

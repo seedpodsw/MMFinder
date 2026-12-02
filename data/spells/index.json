@@ -1,10 +1,10 @@
 {
   "meta": {
     "source": "https://monstersandmemories.miraheze.org/wiki/Spells_By_Class",
-    "fetchedAt": "2026-11-10T04:34:24.702Z",
+    "fetchedAt": "2026-12-02T00:26:06.225Z",
     "classCount": 18,
-    "totalEntries": 1631,
-    "uniqueEntries": 1397,
+    "totalEntries": 1617,
+    "uniqueEntries": 1382,
     "tags": [
       "damage",
       "dot",
@@ -44,7 +44,7 @@
       "aoe",
       "mana-drain"
     ],
-    "taggedAt": "2026-11-10T04:34:24.702Z"
+    "taggedAt": "2026-12-02T00:26:06.225Z"
   },
   "classes": [
     {
@@ -109,7 +109,7 @@
       "file": "classes/bard.json",
       "type": "ability",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Bard",
-      "entryCount": 57,
+      "entryCount": 59,
       "levels": [
         1,
         2,
@@ -136,6 +136,7 @@
         30,
         32,
         33,
+        34,
         36,
         40,
         44,
@@ -237,7 +238,7 @@
       "file": "classes/druid.json",
       "type": "spell",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Druid",
-      "entryCount": 149,
+      "entryCount": 150,
       "levels": [
         1,
         4,
@@ -549,10 +550,9 @@
       "file": "classes/ranger.json",
       "type": "ability",
       "wikiUrl": "https://monstersandmemories.miraheze.org/wiki/Ranger",
-      "entryCount": 103,
+      "entryCount": 86,
       "levels": [
         1,
-        2,
         3,
         4,
         5,
@@ -573,28 +573,28 @@
         20,
         21,
         22,
+        23,
         24,
         26,
         28,
         29,
-        30,
         31,
         32,
-        34,
+        33,
         36,
         38,
         39,
         40,
         41,
         42,
+        43,
         44,
-        46,
         48,
         49,
         50,
         51,
         52,
-        54,
+        53,
         56,
         59,
         60

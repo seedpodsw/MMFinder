@@ -277,7 +277,7 @@ test("named mobs keep a zone and a written spot", () => {
   assert.ok(kruush, "Captain Kruush");
   assert.equal(kruush.named, true);
   assert.equal(kruush.zoneId, "blacktide-bay");
-  assert.match(kruush.location, /upper deck of main ship/);
+  assert.match(kruush.location, /helm of the leading boat/);
   assert.equal(kruush.location.includes("[["), false);
   assert.ok(mobs.length > 100);
   const ashir = mobs.find((mob) => mob.name === "Ashir the Protector");
@@ -429,4 +429,41 @@ test("wiki levels fill empty pins and correct a stale hand level without moving 
   assert.equal(/Captain Kruush/.test(bay.monsters), false);
   assert.match(bay.monsters, /Blacktide warmage/);
   assert.ok(logged.some((line) => /Blacktide warmage/.test(line)));
+});
+
+test("a camp solo level is the average of the pack, not the lowest mob", () => {
+  const { spotCapability, withWikiLevels } = require("./wiki-hunts");
+  const quarry = spotCapability(
+    "goblin sneak 8–10, cinder harvester 14–15, cinder worker 16–18, Taskmaster Gitch 18, cinder scout 19, cinder herald 30"
+  );
+  assert.equal(quarry.soloMin, 17);
+  assert.equal(quarry.soloMax, 19);
+  assert.equal(quarry.groupMin, 14);
+  assert.equal(quarry.groupMax, 16);
+  const flat = spotCapability("a rat 12, a bat 12, a beetle 12");
+  assert.equal(flat.soloMin, 12);
+  assert.equal(flat.soloMax, 12);
+  assert.equal(flat.groupMin, undefined);
+  assert.equal(spotCapability("a named 40"), null);
+
+  const out = withWikiLevels(
+    [
+      {
+        id: "quarry",
+        zoneId: "sungreet-strand",
+        name: "Quarry",
+        kind: "camp",
+        mx: 30,
+        my: 30,
+        soloMin: 8,
+        soloMax: 8,
+        monsters: "goblin sneak 8–10, cinder worker 16–18, cinder herald 30",
+      },
+    ],
+    { mobs: [], zones: [{ id: "sungreet-strand", name: "Sungreet Strand" }], skipDrops: true }
+  );
+  const camp = out.find((poi) => poi.id === "quarry");
+  assert.ok(camp.soloMin > 8);
+  assert.equal(camp.mx, 30);
+  assert.equal(camp.my, 30);
 });

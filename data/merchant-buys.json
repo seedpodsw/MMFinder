@@ -1,6 +1,6 @@
 {
-  "importedAt": "2026-11-10T04:34:13.918Z",
-  "count": 131,
+  "importedAt": "2026-12-02T00:26:11.945Z",
+  "count": 132,
   "merchants": [
     {
       "name": "A cobbler",
@@ -244,7 +244,10 @@
         "Shallow Shoals"
       ],
       "place": "North gate, first building on the right when heading to the Mage Tower. Smallfolk area in Night Harbor",
-      "items": [],
+      "items": [
+        "Simple Medallion",
+        "Weathered Medallion"
+      ],
       "categories": [
         {
           "phrase": "Bags",
@@ -2554,6 +2557,37 @@
       "categories": [
         {
           "phrase": "Reagents",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "An alchemist supplier",
+      "type": "alchemist supplier",
+      "zones": [
+        "Ail'Vorith"
+      ],
+      "place": "Building in the Outer City",
+      "items": [],
+      "categories": [
+        {
+          "phrase": "Cauldrons",
+          "keywords": []
+        },
+        {
+          "phrase": "Ghoul Bile",
+          "keywords": []
+        },
+        {
+          "phrase": "Limestone",
+          "keywords": []
+        },
+        {
+          "phrase": "Sealants",
+          "keywords": []
+        },
+        {
+          "phrase": "Spectral Dust",
           "keywords": []
         }
       ]

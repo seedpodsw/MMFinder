@@ -1,7 +1,7 @@
 {
-  "importedAt": "2026-11-10T04:37:18.339Z",
+  "importedAt": "2026-12-02T00:27:14.748Z",
   "source": "Template:Quest",
-  "count": 144,
+  "count": 164,
   "quests": [
     {
       "title": "A Letter for Munir Halabi",
@@ -529,6 +529,26 @@
       ]
     },
     {
+      "title": "Bounty Hunting for House Unheard",
+      "wiki": "Bounty_Hunting_for_House_Unheard",
+      "giver": "Reviver Vlarek; an Unheard bounty hunter",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Sewer Sludge"
+      ],
+      "repeatable": false,
+      "notes": [
+        "Find either Reviver Vlarek or his placeholder, an Unheard bounty hunter. You can talk to either one, but you must speak in Common , not Deep Common.",
+        "Killing any deep gnome NPC in Blind Midden may yield a Flatlined inmate. Give it to either Reviver Vlarek or his placeholder, an Unheard bounty hunter."
+      ]
+    },
+    {
       "title": "Burning Bones",
       "wiki": "Burning_Bones",
       "giver": "Bones",
@@ -536,7 +556,8 @@
         "Cordellius Hollmion",
         "Pedram",
         "A Fishwife",
-        "Rallin Wizentrop"
+        "Rallin Wizentrop",
+        "Jasmerin"
       ],
       "levelMin": 16,
       "classIds": [
@@ -671,7 +692,7 @@
         "You can either craft a Copper Dagger or sometimes find them on weapon vendors across Night Harbor.",
         "Charcoal can be purchased from various goods merchants across Night Harbor.",
         "Hand Weaponsmith Sielah Zefir 2 x Cinder Beetle Carapace, 2 x Cinder Beetle Legs, 2 x Charcoal, 1 x Copper Dagger, and 1 x Cinder Beetle Mandible.",
-        "Shipwright Benlink is located behind some crates on the docks in Southwest Night Harbor during the day (located near \"a first mate\" and \"a sailor\")."
+        "Shipwright Benlink is located behind some crates on the docks in Southwest Night Harbor (located near \"a first mate\" and \"a sailor\")."
       ]
     },
     {
@@ -1331,7 +1352,7 @@
       "zoneId": "shallow-shoals",
       "city": "Shallow Shoals",
       "rewards": [],
-      "repeatable": false,
+      "repeatable": true,
       "notes": []
     },
     {
@@ -1361,6 +1382,53 @@
         "Turn in Bundle of Scales and Ancient Mushroom Powder to Sersil Tangleroot to receive Glowing Fae Scale.",
         "Turn in Glowing Fae Scale to Lilac Latespring to receive a 2nd version of it with a different tooltip (A bright, pulsating scale that feels both cold and warm at the same time.) which is the final key.",
         "Find Scout Brightleaf outside the Glinting Hollow zoneline, uphill from the druid ring in Evershade Weald. He is stealthed but can be seen up close at the appropriate level (DB at 42)."
+      ]
+    },
+    {
+      "title": "Glinting Hollow Key Quest(dark elf version)",
+      "wiki": "Glinting_Hollow_Key_Quest(dark_elf_version)",
+      "giver": "Vaslir Kareth",
+      "npcs": [
+        "Scout Brightleaf",
+        "a warped fae",
+        "a twisted fae"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "scarwood",
+      "city": "Scarwood",
+      "rewards": [
+        "Glowing Fae Scale"
+      ],
+      "repeatable": false,
+      "notes": [
+        "Kill Scout Brightleaf, he can be found roaming near the gate to Glinting Hollow while invisible. He will drop a Folded Leafscroll(Brightleaf). Read the note."
+      ]
+    },
+    {
+      "title": "Glinting Hollow Key Quest(deep elf version)",
+      "wiki": "Glinting_Hollow_Key_Quest(deep_elf_version)",
+      "giver": "Vaslir Kareth",
+      "npcs": [
+        "Scout Brightleaf",
+        "a warped fae",
+        "a twisted fae",
+        "Sporeweaver Underveil"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "scarwood",
+      "city": "Scarwood",
+      "rewards": [
+        "Lightly Glowing Fae Scale"
+      ],
+      "repeatable": false,
+      "notes": [
+        "Kill Scout Brightleaf, he can be found roaming near the gate to Glinting Hollow while invisible. He will drop a Folded Leafscroll(Brightleaf). Read the note."
       ]
     },
     {
@@ -1432,6 +1500,21 @@
         "Turn in 4 x Green Drakeling Scale, 2 x Green Drakeling Wing, 2 x Green Drakeling Hide, 1 x Green Drakeling Poison Duct to Takalea Scaletender.",
         "Turn in 2 x Green Drakeling Scale, 1 x Green Drakeling Wing, 1 x Green Drakeling Hide to Takalea Scaletender."
       ]
+    },
+    {
+      "title": "Grimtide Goblin Ears",
+      "wiki": "Grimtide_Goblin_Ears",
+      "giver": "Constable Dolmru",
+      "npcs": [],
+      "levelMin": 30,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "shallow-shoals",
+      "city": "Shallow Shoals",
+      "rewards": [],
+      "repeatable": false,
+      "notes": []
     },
     {
       "title": "Growing Threat of the Sangrel Fist",
@@ -1540,6 +1623,26 @@
         "Find a razorwing runt x2 and give them Bat Feed Cake. Despite the giant insisting they are \"in the low water\", they are deep underwater to the Northeast. Due to incredibly low visibility underwater, it is inadvisable to try to find the bats without the assistance of a tracker.",
         "Do not enter the water. It has no water physics. Do not enter the water. It has no water physics. Do not enter the water. It has no water physics. Do not enter the water. It has no water physics. Honestly, do not even get close to the water. It is bugged. You will fall in and die because it is horribly, horribly bugged. You will then have to petition to get your corpse out. Please update this page if the water is fixed to have water physics. Bugged as of Nov. 4, 2026.",
         "Travel Southwest into the caves with some form of invisibility and find the bright green glowing lake. The bats are KoS and killing them will negatively affect both your giant and bat faction, which may potentially be fixed later. Place the jar on your cursor and type /pour lake."
+      ]
+    },
+    {
+      "title": "Hatchery Marks",
+      "wiki": "Hatchery_Marks",
+      "giver": "Calethra Ish",
+      "npcs": [],
+      "levelMin": 35,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "great-cavern-sea",
+      "city": "Great Cavern Sea",
+      "rewards": [
+        "Crocodile Hide Pack, 20 silver"
+      ],
+      "repeatable": false,
+      "notes": [
+        "Calethra Ish is located in the Great Cavern Sea at the edge of Ratmen Island near a small raft",
+        "Go out and slay a crocodile breeder until you get x6 Brood Pen Mark and return to Calethra Ish with them. They are No Drop and do not currently stack."
       ]
     },
     {
@@ -1698,17 +1801,17 @@
       "repeatable": false,
       "notes": [
         "This quest starts at the conclusion of the Ail'Vorith Starter Quest after you receive your Obsidian Shackle.",
+        "Language: Set your chat language to Deep Common (right-click the Main Chat window, then Languages > Deep Common) before speaking with House Varros NPCs in Ail'Vorith. Player dialogue examples below specify Deep Common where it has been confirmed.",
         "Vaslir Naiyth is located in the Obsidian Academy. As you enter the academy, she is located near the stairs in the back of the room on the right.",
+        "Target the bookshelf next to Vaslir Naiyth, then use the following MUD command to open Thelyen's Encyclopedia.",
+        "In the starting area outside Ail'Vorith, find the fallen skeleton beneath the large illuminated mushroom. Use the MUD interface to inspect and search the remains, then take the mushroom.",
+        "The original walkthrough distinguishes the Mournful Outcast from the Wrathful Outcast. The exact name of the quest corpse item and the hand-in dialogue are not yet documented.",
         "Vaslir Vharkith is located near the top of Ail'Vorith proper, next to some other Vaslir NPCs.",
         "Although Laeran Birchshade cons as \"Ready to attack\", he does not attack on sight. He may either be killed for Vharkith's Research Notes or spoken with instead. Speaking with him also begins a separate optional quest involving the Birchshade Family Bracelet. See Laeran Birchshade for details.",
+        "Lore Connection: Syrsil's Assassin: The invisible, hostile Thug encountered near Laeran Birchshade is the assassin hired by Senior Apprentice Syrsil to eliminate the promising junior apprentice of Vaslir Vharkith. Syrsil hired the assassin to prevent the newcomer from threatening his position as senior apprentice. He has already paid the assassin, leaving himself short of coin and unable to hire help retrieving his master's stolen package. Should you survive this encounter, Syrsil's attempt to eliminate his rival will have failed, setting the stage for the betrayal and rivalry revealed later in Syrsil's Stolen Package and Part 6 of House Varros (Quest).",
         "Vaslir Maryn is located near Vaslir Vharkith in the upper area of Ail'Vorith, standing beside the large fountain. Vaslir Kiannes is also located nearby.",
         "At this point there are two confirmed routes for obtaining Flask of Essairyl. You may gather elemental essences for Vaslir Maryn, or speak with Vaslir Kiannes and complete his water-sample task instead. You only need to complete one route.",
-        "Only the Air and Earth elementals are needed for this step. Water elementals can also be found around the shores near Ail'Vorith proper, but they do not provide the essences Maryn requests.",
-        "There are also Water elementals along the shoreline surrounding the city. Make sure you are hunting Air Elementals and Earth Elementals for this quest.",
-        "Vaslir Kiannes is located near Vaslir Maryn and Vaslir Vharkith in the upper area of Ail'Vorith, near the fountain.",
-        "This is an alternative to gathering Essence of Elemental Air and Essence of Elemental Earth for Vaslir Maryn. You do not need to complete both routes.",
-        "Handing the Letter to Freysia Riftrend to Freysia does not award experience or faction.",
-        "Belot's exact location, level, NPC class, spawn conditions, and complete loot table still need to be documented. It should also be confirmed whether Vharkith's Order is a guaranteed drop."
+        "Only the Air and Earth elementals are needed for this step. Water elementals can also be found around the shores near Ail'Vorith proper, but they do not provide the essences Maryn requests."
       ]
     },
     {
@@ -1743,8 +1846,9 @@
         "Cook Vashuk",
         "Kulzzara",
         "Supplier Jul",
-        "juvenile shark",
-        "Vhalrek Velgarrith"
+        "a juvenile shark",
+        "Vhalrek Velgarrith",
+        "The Discarded"
       ],
       "levelMin": 1,
       "classIds": [
@@ -1753,20 +1857,23 @@
       "zoneId": "ail-vorith",
       "city": "Ail'vorith",
       "rewards": [
-        "House Velgarrith faction"
+        "Frayed Cloak of House Velgarrith",
+        "House Velgarrith"
       ],
       "repeatable": false,
       "notes": [
-        "This quest starts at the conclusion of the Ail'Vorith Starter Quest after you receive your Obsidian Shackle.",
-        "Xilonen Velgarrith is located upstairs in the martial trainer building",
-        "You do not need to return to Xilonen after each trade. Just move to the next person and return to Xilonen once you have the thread.",
-        "Take the Rusted Cleaver and hand it in to Xilonen Velgarrith.",
-        "Take the Shoddy Dagger and hand it in to Xilonen Velgarrith.",
-        "Take the Spool of Spider Silk and hand it in to Xilonen Velgarrith.",
-        "Kill juvenile sharks found in water around the bridge to the Foreign District, and other bridges. Loot 4 juvenile shark fin.",
-        "Hand 4 juvenile shark fin to Xilonen Velgarrith.",
-        "Vhalrek Velgarrith is located in the tunnels down below; he is the Shadow Knight skill trainer near the Shadow Knight spell vendor.",
-        "Hand in your Dark Note. Need confirmation this is the correct name for the item."
+        "Begin after completing the Ail'Vorith Starter Quest and obtaining your Obsidian Shackle.",
+        "Language: The Ail'Vorith Starter Quest instructs players to use Deep Common for dialogue in the city.",
+        "Xilonen Velgarrith is located upstairs in the Foreign Quarter martial trainer building.",
+        "You do not need to return to Xilonen after every trade, it is optional if want to journal all his responses, per each item. You may return to him after acquiring the final traded item.",
+        "If you return the Rusted Cleaver to Xilonen Velgarrith before completing the trading challenge, he will reject its value and return it to you. You can then continue trading for something more valuable.",
+        "If you return the Shoddy Dagger to Xilonen Velgarrith before completing the trading challenge, he will reject its value and return it to you. You can then continue trading for something more valuable.",
+        "Both second part and two-parter are confirmed dialogue triggers for advancing the quest. Either phrase works.",
+        "Kill a juvenile shark found in the water around the bridge to the Foreign Quarter and other nearby bridges. Collect 4 Juvenile Shark Fin.",
+        "Right-click the Dark Note to read Xilonen's recommendation before delivering it to his cousin.",
+        "Hand the Dark Note received from Xilonen Velgarrith to Vhalrek Velgarrith.",
+        "House Velgarrith Initiation Complete: You have earned your place as a member of House Velgarrith and received your house cloak. The original walkthrough also reports that guards in Ail'Vorith proper will now con Disdainful, allowing you to enter the city.",
+        "The original contributor resumed this storyline at level 34. That establishes only the level at which this dialogue was observed, not the minimum level required to receive the assignment. It is also unclear whether this is the next stage of House Velgarrith or a separately named quest."
       ]
     },
     {
@@ -1904,7 +2011,20 @@
         "Experience"
       ],
       "repeatable": false,
-      "notes": []
+      "notes": [
+        "Requires Disdain faction or better",
+        "Reference to the quest Red Mantle Faction Turn In.",
+        "Reference to the quest Night Harbor Cemetery Key Quest.",
+        "After turning in Chunk of Diseased Meat to Commander Otieno:",
+        "Requires Kindly faction or higher",
+        "After turning in Chunk of Diseased Meat to Commander Otieno:",
+        "Jaquim Heyley is in the uppermost section of the Red Mantle castle tower.",
+        "He only appears at night.",
+        "After turning in the Letter of Recommendation to Jaquim Heyley:",
+        "Dubar Falshim can be found in Penshaw Village in Keeper's Bight.",
+        "He is usually found in the Iron Emissaries building -- the domed building with Detective Brunsworth & Reeve Thurston Winter -- he also wanders around the village and stops outside 'Sigil and Spark'",
+        "Make sure you are wearing your Red Mantle Sash."
+      ]
     },
     {
       "title": "Kill Tora'Galdo",
@@ -2000,6 +2120,69 @@
         "Give Guard Iskandar the Patrol Pantaloons:",
         "In Byrthia's Laundry Basket, Combine: Steinn's Dirty Laundry, Layith's Soiled Stockings, and Iskandar's Padded Loin Guard to create Byrthia's Full Laundry Basket.",
         "Return to a wash maiden and give her Byrthia's Full Laundry Basket."
+      ]
+    },
+    {
+      "title": "Learn Blacksmithing",
+      "wiki": "Learn_Blacksmithing",
+      "giver": "Blacksmith Musafar",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "night-harbor",
+      "city": "Night Harbor",
+      "rewards": [],
+      "repeatable": false,
+      "notes": [
+        "Hail Blacksmith Musafar.",
+        "You receive Belt Strap and Damaged Belt Buckle.",
+        "Type \"/take ingot\" to receive a Metal Ingot.",
+        "Buy a Smithing Hammer from a blacksmith next to Blacksmith Musafar.",
+        "In the anvil outside, combine 1x Smithing Hammer, 1x Damaged Buckle and 1x Metal Ingot to get a Repaired Belt Buckle.",
+        "In the anvil, combine 1x Repaired Belt Buckle and 1x Belt Strap to get a Repaired Belt.",
+        "Give the Repaired Belt to Blacksmith Musafar."
+      ]
+    },
+    {
+      "title": "Learn Leatherworking",
+      "wiki": "Learn_Leatherworking",
+      "giver": "Leatherworker Haiat",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "night-harbor",
+      "city": "Night Harbor",
+      "rewards": [],
+      "repeatable": false,
+      "notes": [
+        "Hail Leatherworker Haiat.",
+        "You receive Torn Boot, Thick Thread and Leather Sole.",
+        "In the leatherworking station next to Haiat, combine 1x Torn Boot, 1x Thick Thread and 1x Leather Sole to get a Repaired Boot.",
+        "Give the Repaired Boot to Leatherworker Haiat."
+      ]
+    },
+    {
+      "title": "Learn Tailoring",
+      "wiki": "Learn_Tailoring",
+      "giver": "Noura the Tailor",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "night-harbor",
+      "city": "Night Harbor",
+      "rewards": [],
+      "repeatable": false,
+      "notes": [
+        "Hail Noura the Tailor.",
+        "You receive Ripped Shirt, Cloth Patch and Coarse Sewing Thread.",
+        "In the loom next to Noura, combine 1x Ripped Shirt, 1x Cloth Patch and 1x Coarse Sewing Thread to get a Repaired Shirt.",
+        "Give the Repaired Shirt to Noura the Tailor."
       ]
     },
     {
@@ -2115,7 +2298,41 @@
       "notes": [
         "Kill almost any named within Blind Midden and loot their corpse.",
         "Give Corpse of Blacksmith Jerictus to Receptionist Naleth'ra",
-        "Give Corpse of Davosin the Diabolical to Receptionist Naleth'ra"
+        "Give Corpse of Davosin the Diabolical to Receptionist Naleth'ra",
+        "Give Corpse of Flavic the Fisher to Receptionist Naleth'ra",
+        "Give Corpse of Forager Davra to Receptionist Naleth'ra",
+        "Give Corpse of Gorgeous to Receptionist Naleth'ra",
+        "Give Remains of King Jekom the Ancient to Receptionist Naleth'ra",
+        "Give Corpse of Mother Gummer to Receptionist Naleth'ra",
+        "Give Unrecgonizable Corpse to Receptionist Naleth'ra",
+        "Give Remains of Wikket Two-Wands to Receptionist Naleth'ra"
+      ]
+    },
+    {
+      "title": "Midden Mark Menu",
+      "wiki": "Midden_Mark_Menu",
+      "giver": "Nibs Mudknuckle",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Sewer Sludge",
+        "Recipe: Double-Bladed Retractable Prison Shiv",
+        "Recipe: Morgurah's Mask of the Stifled Snitch",
+        "Recipe: Mudfish Wraps",
+        "Recipe: Prison Gruel",
+        "Recipe: Shale Weightstone",
+        "Recipe: Sewer Survival Salve",
+        "Sightless Seer's Stash"
+      ],
+      "repeatable": true,
+      "notes": [
+        "Go to the spawn point of Wikket Two-Wands. Use the MUD command \"/inspect bucket\"",
+        "go to the spawn point of Reviver Vlarek. In the water near him is a cage. Go to the front of the cage and use the MUD command \"/look\"."
       ]
     },
     {
@@ -2146,7 +2363,7 @@
         "You can purchase The Midden Mark Menu from him for 1c to get vague hints about what he rewards you with for a certain number of coins.",
         "If you hand in one Blind Midden Mark of Merit:",
         "If you hand in five Blind Midden Mark of Merit:",
-        "The various notes give you clues about where to obtain items. It seems you can only receive each item once and the note will be consumed on receipt of the item.",
+        "The various notes give you clues about where to obtain items. The note will be consumed on receipt of the item.",
         "Go to the spawn point of Wikket Two-Wands. Use the MUD command \"/inspect bucket\"",
         "Use the MUD command \"/take scroll\"",
         "Near the spawn point of Cedrius the Cutter there's a workbench. Use the MUD command \"/look\"",
@@ -2300,6 +2517,25 @@
         "Collect 4 Enchanted Water from a beguiled water elemental in the naiad cave upstream and combine them in Underveil's Phial.",
         "After handing Sporeweaver Underveil the completed sample you receive Staff of Spores."
       ]
+    },
+    {
+      "title": "Myconid Parts Bounty (Underdocks)",
+      "wiki": "Myconid_Parts_Bounty_(Underdocks)",
+      "giver": "Mikra Velrane",
+      "npcs": [
+        "Elara Venn"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "underdocks",
+      "city": "The Underdocks",
+      "rewards": [
+        "Coin"
+      ],
+      "repeatable": false,
+      "notes": []
     },
     {
       "title": "Necrolyte's Pouch Quest",
@@ -2722,6 +2958,63 @@
       ]
     },
     {
+      "title": "Restore the Fontpearl",
+      "wiki": "Restore_the_Fontpearl",
+      "giver": "Warden Neh'Ma",
+      "npcs": [
+        "Swarmcaller Skarr'Vokk",
+        "Old Gholruun"
+      ],
+      "levelMin": 25,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "caves-of-irem",
+      "city": "Caves of Irem",
+      "rewards": [],
+      "repeatable": false,
+      "notes": []
+    },
+    {
+      "title": "Revenge for Boris",
+      "wiki": "Revenge_for_Boris",
+      "giver": "Blurgh the Blind",
+      "npcs": [
+        "Brekka the Big Boss",
+        "Forager Frandrah"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Belt of the Breaker"
+      ],
+      "repeatable": false,
+      "notes": []
+    },
+    {
+      "title": "Revenge for Burthah",
+      "wiki": "Revenge_for_Burthah",
+      "giver": "Blurgh the Blind",
+      "npcs": [
+        "Skizik the Schemer"
+      ],
+      "levelMin": 15,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Skizik's Belt of Scheming"
+      ],
+      "repeatable": false,
+      "notes": []
+    },
+    {
       "title": "Revenge for Cha'kvel",
       "wiki": "Revenge_for_Cha'kvel",
       "giver": "Blurgh the Blind",
@@ -2735,15 +3028,55 @@
       "zoneId": "blind-midden",
       "city": "The Blind Midden",
       "rewards": [
-        "[[]]"
+        "Cloak of the Comely Captive"
       ],
       "repeatable": false,
       "notes": [
         "Find Blurgh the Blind in Blind Midden. You must speak in Common , not Deep Common.",
-        "Use the command \"/take water\" near the water in Blind Midden to receive a random type of sludge. Give the sludge to any of the slimes to get it cleaned. You may randomly receive a mirror. Give the Wand to Blurgh the Blind and it will spawn soandso.",
-        "NOTE: Quest is currently broken and NPC does not spawn",
-        "Go kill Sethrine the Unblinking to receive a Corpse of Sethrine the Unblinking. Give the corpse to Blurgh the Blind."
+        "Use the command \"/take water\" near the water in Blind Midden to receive a random type of sludge. Give the sludge to any of the slimes to get it cleaned. You may randomly receive a Broken Mirror of the Dashing Detainee. Give the mirror to Blurgh the Blind and it will spawn Cha'kvel the Chiseled.",
+        "Go kill Sethrine the Unblinking to receive a Corpse of Sethrine the Unblinking. Give the corpse to Blurgh the Blind.",
+        "Go to where Reviver Vlarek spawns and use the MUD command \"/look\" next to the table.",
+        "Use the MUD command \"/take fabric\"."
       ]
+    },
+    {
+      "title": "Revenge for Coralin",
+      "wiki": "Revenge_for_Coralin",
+      "giver": "Blurgh the Blind",
+      "npcs": [
+        "Coralin the Covetous",
+        "Tormenter Tizzix"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Band of the Butchered Burglar"
+      ],
+      "repeatable": false,
+      "notes": []
+    },
+    {
+      "title": "Revenge for Girgen",
+      "wiki": "Revenge_for_Girgen",
+      "giver": "Blurgh the Blind",
+      "npcs": [
+        "Travel Guide Turglek"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Totem of the Timeless Traveler"
+      ],
+      "repeatable": false,
+      "notes": []
     },
     {
       "title": "Revenge for Gizor",
@@ -2768,6 +3101,27 @@
       ]
     },
     {
+      "title": "Revenge for Mernah",
+      "wiki": "Revenge_for_Mernah",
+      "giver": "",
+      "npcs": [
+        "Mernah the Muddled",
+        "Enthraller Gnorah",
+        "Blurgh the Blind"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "",
+      "city": "",
+      "rewards": [
+        "Veil of the Vindicated Vicar"
+      ],
+      "repeatable": false,
+      "notes": []
+    },
+    {
       "title": "Revenge for Wembit",
       "wiki": "Revenge_for_Wembit",
       "giver": "Blurgh the Blind",
@@ -2782,7 +3136,7 @@
       "zoneId": "blind-midden",
       "city": "The Blind Midden",
       "rewards": [
-        "[[]]"
+        "Wembit's Masterwork Wand"
       ],
       "repeatable": false,
       "notes": [
@@ -3102,7 +3456,7 @@
       "wiki": "Slay_Skarr'Vokk",
       "giver": "Warden Neh'Ma",
       "npcs": [
-        "Skarr'Vokk"
+        "Swarmcaller Skarr'Vokk"
       ],
       "levelMin": 30,
       "classIds": [
@@ -3113,7 +3467,10 @@
       "rewards": [],
       "repeatable": false,
       "notes": [
-        "Find Warden Neh'Ma near the inverted waterfall."
+        "Find Warden Neh'Ma near the inverted waterfall.",
+        "Hand in Tail of Skarr'Vokk",
+        "You receive Mur'Hua Warding Knot from Warden Neh'Ma.",
+        "You receive Warden's Token from Warden Neh'Ma."
       ]
     },
     {
@@ -3146,7 +3503,9 @@
       ],
       "zoneId": "night-harbor",
       "city": "Night Harbor",
-      "rewards": [],
+      "rewards": [
+        "Spectral Breastplate"
+      ],
       "repeatable": false,
       "notes": []
     },
@@ -3178,6 +3537,27 @@
         "Give the Bag of Scorched Bones to Buckmarr Gorstagg",
         "Kill an ashira raider in Shaded Dunes and loot missing logbook pages 1-6"
       ]
+    },
+    {
+      "title": "Sproggets' Debt",
+      "wiki": "Sproggets'_Debt",
+      "giver": "",
+      "npcs": [
+        "Blurgh the Blind",
+        "Percy the Purse",
+        "Sproggets Bedsprings"
+      ],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "night-harbor",
+      "city": "Night Harbor",
+      "rewards": [
+        "Coin"
+      ],
+      "repeatable": false,
+      "notes": []
     },
     {
       "title": "Stolen Gems",
@@ -3298,6 +3678,21 @@
       ]
     },
     {
+      "title": "The Bloodletting",
+      "wiki": "The_Bloodletting",
+      "giver": "Tal Drezzorith",
+      "npcs": [],
+      "levelMin": 10,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "ail-vorith",
+      "city": "Ail'vorith",
+      "rewards": [],
+      "repeatable": false,
+      "notes": []
+    },
+    {
       "title": "The Claw Arena",
       "wiki": "The_Claw_Arena",
       "giver": "Ringmaster Vorn",
@@ -3332,10 +3727,31 @@
       ]
     },
     {
+      "title": "The Croc Auditor",
+      "wiki": "The_Croc_Auditor",
+      "giver": "Calethra Ish",
+      "npcs": [
+        "a crocodile breeder"
+      ],
+      "levelMin": 35,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "great-cavern-sea",
+      "city": "Great Cavern Sea",
+      "rewards": [
+        "Coin"
+      ],
+      "repeatable": false,
+      "notes": []
+    },
+    {
       "title": "The Curse of Blind Midden",
       "wiki": "The_Curse_of_Blind_Midden",
       "giver": "Chaplain Cranely",
-      "npcs": [],
+      "npcs": [
+        "Grave Hulk"
+      ],
       "levelMin": 1,
       "classIds": [
         "all"
@@ -3351,8 +3767,12 @@
       "notes": [
         "Chaplain Cranely is located on the top floor of Blind Midden in the sewers are where the gelmothers are at an altar. It is critical that you speak Common, not Deep Common.",
         "New quest update after 10/15 patch",
-        "Clicking on the offering box opens a crafting window; mix in the offering box 1 Sewer Sludge and 1 Enchanted effigy and receive Sludge-Packed Effigy",
-        "hand in the sludge-packed effigy to Chaplain Cranely",
+        "Clicking on the offering box opens a crafting window; mix in the offering box. The following are known valid combinations.",
+        "Combine in the offering box 1 Black Midden Sludge and 1 Compressed Gel to receive the Midden Gel Offering",
+        "Hand in the Midden Gel Offering to Chaplain Cranely",
+        "Five mobs will spawn in a random assortment of a small ooze and a gel ooze. No boss spawned once they were killed (only attempted once).",
+        "Combine in the offering box 1 Sewer Sludge and 1 Enchanted effigy to receive the Sludge-Packed Effigy",
+        "Hand in the sludge-packed effigy to Chaplain Cranely",
         "5 adds a mix of skeletons and floating skull spawn. Kill them then Grave Hulk spawns he drops Skeletal Champion's Shoulderguards or Effigy Warrior's Shiv or Barrow Iron Tower Shield"
       ]
     },
@@ -3377,6 +3797,42 @@
         "Collect 6 Deepcut Overseer Head, place them in the Empty Overseer Bag and click combine to create Full Bag of Overseer Heads.",
         "Hand in the Full Bag of Overseer Heads to Gunder Dinnig",
         "Take the Deepcut Overseer Bounty to Elara Venn in the bounty office beneath the quartermaster."
+      ]
+    },
+    {
+      "title": "The Midden Provides",
+      "wiki": "The_Midden_Provides",
+      "giver": "",
+      "npcs": [],
+      "levelMin": 1,
+      "classIds": [
+        "all"
+      ],
+      "zoneId": "blind-midden",
+      "city": "The Blind Midden",
+      "rewards": [
+        "Mudfish",
+        "Sewer Sludge",
+        "Black Midden Sludge",
+        "Crusted Midden Sludge",
+        "Rusty Metal Shard",
+        "Shale Chunk",
+        "Broken Mirror of the Dashing Detainee",
+        "Smuggled Wand",
+        "Enchanted effigy",
+        "Broad Burthah's Bloody Blouse",
+        "Grimy Ear of the Goblin Guide",
+        "Breaker's Broken Handle",
+        "Broken Hoop of the Fortunate Forager",
+        "Thrall's Sludge Filter",
+        "Hand-Carved Chess Piece"
+      ],
+      "repeatable": false,
+      "notes": [
+        "Anywhere in Blind Midden",
+        "The First Floor (Waterfall Entrance)",
+        "The Middle Floors",
+        "The Basement (Cook Entrance)"
       ]
     },
     {

@@ -89,7 +89,7 @@ const aethorilHotspots = [
   { id: "shallow-shoals", x: 24, y: 62, label: "Shallow Shoals" },
 ];
 
-const MAP_VER = "20261104pins";
+const MAP_VER = "20261201atlas";
 /** Long edge sent to the wiki thumb service, then re-encoded as WebP for Pages. */
 const ART_LONG = 2048;
 
@@ -236,7 +236,8 @@ const zoneMaps = {
     width: 2200,
     aspect: 2200 / 2155,
     fit: "contain",
-    inset: { l: 0.26, t: 0.10, r: 0.03, b: 0.20 },
+    // Bottom crop stops under the Lower Tier platform. A deeper cut hid that deck.
+    inset: { l: 0.26, t: 0.10, r: 0.03, b: 0.09 },
   },
   "infested-crypt": {
     file: "infested-crypt.png",
@@ -308,6 +309,14 @@ const zoneMaps = {
     // Ground floor and basement joined. scripts/rebuild-holds.js
     // Basement drawing stops at a question mark.
     skipDownload: true,
+  },
+  "sunken-resort": {
+    file: "sunken-resort.png",
+    wikiFile: "Sunken resort.png",
+    width: 2695,
+    aspect: 2695 / 4340,
+    fit: "contain",
+    // Skoop v0.3 floor plans. Elemental and wisp caves are marked as a rough sketch.
   },
 };
 

@@ -111,6 +111,89 @@ function stripWikiLevelNote(notes) {
     .trim();
 }
 
+/** A step bigger than this splits a camp into a different level band. */
+const LEVEL_GAP = 4;
+
+function mean(nums) {
+  return nums.reduce((sum, n) => sum + n, 0) / nums.length;
+}
+
+/** Levels written on a camp's monster list. Unleveled names are skipped. */
+function mobLevelEntries(monsters) {
+  if (!monsters) return [];
+  const out = [];
+  for (const part of String(monsters).split(/,\s*/)) {
+    const parsed = part.trim().match(/^(.*\S)\s+(\d+\s*[–-]\s*\d+|\d+\+?|~\d+)$/);
+    if (!parsed) continue;
+    const level = parseLevel(parsed[2]);
+    if (!level) continue;
+    out.push({ lo: level.soloMin, hi: level.soloMax, mid: (level.soloMin + level.soloMax) / 2 });
+  }
+  return out;
+}
+
+/** Consecutive mobs more than LEVEL_GAP apart are not the same spot. */
+function levelClusters(entries) {
+  if (!entries.length) return [];
+  const sorted = [...entries].sort((a, b) => a.mid - b.mid);
+  const groups = [];
+  let cur = [sorted[0]];
+  for (let i = 1; i < sorted.length; i++) {
+    if (sorted[i].mid - cur[cur.length - 1].mid > LEVEL_GAP) {
+      groups.push(cur);
+      cur = [];
+    }
+    cur.push(sorted[i]);
+  }
+  groups.push(cur);
+  return groups;
+}
+
+/**
+ * Solo starts at the average of the main band. The band's floor is the group
+ * range. A named far above the pack, or a stray mob far below it, is left out.
+ */
+function capabilityFromEntries(entries) {
+  if (!entries.length) return null;
+  const clusters = levelClusters(entries);
+  const center = mean(entries.map((entry) => entry.mid));
+  const kept = [...clusters].sort(
+    (a, b) =>
+      b.length - a.length ||
+      Math.abs(mean(a.map((entry) => entry.mid)) - center) - Math.abs(mean(b.map((entry) => entry.mid)) - center)
+  )[0];
+  if (kept.length < 2) {
+    return { soloMin: kept[0].lo, soloMax: kept[0].hi, groupMin: undefined, groupMax: undefined };
+  }
+  const soloMin = Math.max(1, Math.round(mean(kept.map((entry) => entry.mid))));
+  const soloMax = Math.max(soloMin, Math.round(Math.max(...kept.map((entry) => entry.hi))));
+  const groupMin = Math.round(Math.min(...kept.map((entry) => entry.lo)));
+  const groupMax = soloMin - 1;
+  if (groupMax < groupMin) {
+    return { soloMin, soloMax, groupMin: undefined, groupMax: undefined };
+  }
+  return { soloMin, soloMax, groupMin, groupMax };
+}
+
+function spotCapability(monsters) {
+  const entries = mobLevelEntries(monsters);
+  if (entries.length < 2) return null;
+  return capabilityFromEntries(entries);
+}
+
+function applySpotCapability(poi) {
+  if (poi.kind !== "camp") return poi;
+  const cap = spotCapability(poi.monsters);
+  if (!cap) return poi;
+  return {
+    ...poi,
+    soloMin: cap.soloMin,
+    soloMax: cap.soloMax,
+    groupMin: cap.groupMin,
+    groupMax: cap.groupMax,
+  };
+}
+
 /** Replace a listed mob's trailing level when that mob has a wiki level in this zone. */
 function refreshMonsterLevels(monsters, zoneMobs) {
   if (!monsters || !zoneMobs?.length) return monsters;
@@ -143,8 +226,8 @@ function withWikiLevels(pois, options = {}) {
     const monsters = refreshMonsterLevels(poi.monsters, zoneMobs) || poi.monsters;
 
     if (!hit) {
-      if (monsters === poi.monsters) return poi;
-      return { ...poi, monsters };
+      const listed = monsters === poi.monsters ? poi : { ...poi, monsters };
+      return applySpotCapability(listed);
     }
 
     const same = pinLevelMatches(poi, hit.level);
@@ -186,32 +269,44 @@ function withWikiLevels(pois, options = {}) {
     }
     if (!fresh.length) continue;
     fresh.sort((a, b) => a.level.soloMin - b.level.soloMin || a.name.localeCompare(b.name));
-    const shown = fresh.slice(0, 14);
-    const lo = Math.min(...shown.map((m) => m.level.soloMin));
-    const hi = Math.max(...shown.map((m) => m.level.soloMax));
-    const more = fresh.length - shown.length;
-    const drops = options.skipDrops ? [] : dropNames(zone.id, shown.map((m) => m.key));
-    const unplacedNames = shown.map((m) => m.name);
-    log(`Unplaced in ${zone.name || zone.id}: ${unplacedNames.join(", ")}`);
-    const notes = [
-      "Wiki levels for mobs this plate does not mark. No dot, because the client scenes do not give a spot.",
-      more > 0 ? `${more} more leveled mobs are on the wiki.` : "",
-      drops.length ? `Drops include ${drops.join(", ")}.` : "",
-    ]
-      .filter(Boolean)
-      .join(" ");
-    summaries.push({
-      id: `wiki-lv-${zone.id}`,
-      zoneId: zone.id,
-      name: "Wiki hunting levels",
-      kind: "camp",
-      soloMin: lo,
-      soloMax: hi,
-      monsters: shown.map((m) => `${m.name} ${m.level.label}`).join(", "),
-      notes,
+    log(`Unplaced in ${zone.name || zone.id}: ${fresh.map((mob) => mob.name).join(", ")}`);
+    const bands = levelClusters(
+      fresh.map((mob) => ({
+        lo: mob.level.soloMin,
+        hi: mob.level.soloMax,
+        mid: (mob.level.soloMin + mob.level.soloMax) / 2,
+        mob,
+      }))
+    );
+    bands.forEach((band, index) => {
+      const cap = capabilityFromEntries(band);
+      const shown = [...band].sort((a, b) => a.lo - b.lo || a.mob.name.localeCompare(b.mob.name)).slice(0, 14);
+      const more = band.length - shown.length;
+      const drops = options.skipDrops ? [] : dropNames(zone.id, shown.map((entry) => entry.mob.key));
+      const notes = [
+        "Wiki levels for mobs this plate does not mark. No dot, because the client scenes do not give a spot.",
+        "Solo is the average of this band. A mob far outside it is not part of the average.",
+        more > 0 ? `${more} more leveled mobs are in this band.` : "",
+        drops.length ? `Drops include ${drops.join(", ")}.` : "",
+      ]
+        .filter(Boolean)
+        .join(" ");
+      const soloLabel = cap.soloMax !== cap.soloMin ? `${cap.soloMin}–${cap.soloMax}` : String(cap.soloMin);
+      summaries.push({
+        id: index === 0 ? `wiki-lv-${zone.id}` : `wiki-lv-${zone.id}-${index}`,
+        zoneId: zone.id,
+        name: `Wiki hunting levels ${soloLabel}`,
+        kind: "camp",
+        soloMin: cap.soloMin,
+        soloMax: cap.soloMax,
+        groupMin: cap.groupMin,
+        groupMax: cap.groupMax,
+        monsters: shown.map((entry) => `${entry.mob.name} ${entry.mob.level.label}`).join(", "),
+        notes,
+      });
     });
   }
   return [...next, ...summaries];
 }
 
-module.exports = { withWikiLevels, setWikiLevelNote, parseLevel, strongMatch, norm };
+module.exports = { withWikiLevels, setWikiLevelNote, parseLevel, strongMatch, norm, spotCapability };
