@@ -8,6 +8,8 @@ import {
   loadCharacters,
   patchCharacter,
   readLegacyLoadout,
+  readVisitorLevel,
+  rememberVisitorLevel,
   saveCharacters,
   selectCharacter,
   unequipItem,
@@ -118,4 +120,13 @@ test("equip, rename, and delete stay on the selected character", () => {
   assert.deepEqual(book.characters, []);
   assert.equal(book.activeId, null);
   assert.equal(book.seeded, true);
+});
+
+test("a visitor level is remembered only after it is asked", () => {
+  const storage = memory();
+  assert.equal(readVisitorLevel(storage), null);
+  assert.equal(rememberVisitorLevel(storage, 26.4), 26);
+  assert.equal(readVisitorLevel(storage), 26);
+  assert.equal(rememberVisitorLevel(storage, 0), 1);
+  assert.equal(rememberVisitorLevel(storage, 99), 60);
 });

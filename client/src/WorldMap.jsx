@@ -1401,6 +1401,14 @@ function escapeHtml(s) {
 export function rangeLabel(camp) {
   const solo = span(camp.soloMin, camp.soloMax);
   const group = span(camp.groupMin, camp.groupMax);
+  if (camp?.kind === "named") {
+    const named = tight(solo);
+    const grp = tight(group);
+    if (named && grp) return `named ${named} · group ${grp}`;
+    if (grp) return `group ${grp}`;
+    if (named) return `named ${named}`;
+    return "levels unknown";
+  }
   if (solo && group) return `solo ${solo} · group ${group}`;
   if (group) return `group ${group}`;
   if (solo) return `solo ${solo}`;
@@ -1428,6 +1436,14 @@ export function poiMapLabel(poi) {
   if (!isHuntPoi(poi)) return poi.name;
   const solo = span(poi.soloMin, poi.soloMax);
   const group = span(poi.groupMin, poi.groupMax);
+  if (poi.kind === "named") {
+    const named = tight(solo);
+    const grp = tight(group);
+    if (named && grp) return `${poi.name} (${named} · grp ${grp})`;
+    if (grp) return `${poi.name} (grp ${grp})`;
+    if (named) return `${poi.name} (${named})`;
+    return poi.name;
+  }
   if (solo && group) return `${poi.name} (solo ${solo} · grp ${group})`;
   if (group) return `${poi.name} (grp ${group})`;
   if (solo) return `${poi.name} (solo ${solo})`;
@@ -1446,4 +1462,9 @@ function span(a, b) {
   if (a == null) return `–${b}`;
   if (b == null) return `${a}+`;
   return `${a}–${b}`;
+}
+
+function tight(text) {
+  if (!text) return text;
+  return text.replace(/^(\d+)–\1$/, "$1");
 }

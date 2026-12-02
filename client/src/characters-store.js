@@ -21,6 +21,27 @@ export function clampLevel(value) {
   return Math.min(60, Math.max(1, Math.round(n)));
 }
 
+export const LEVEL_ASKED_KEY = "mmfinder.level-asked";
+export const VISITOR_LEVEL_KEY = "mmfinder.visitor-level";
+
+export function readVisitorLevel(storage) {
+  try {
+    if (storage.getItem(LEVEL_ASKED_KEY) !== "1") return null;
+    const raw = storage.getItem(VISITOR_LEVEL_KEY);
+    if (raw == null || raw === "") return null;
+    return clampLevel(raw);
+  } catch {
+    return null;
+  }
+}
+
+export function rememberVisitorLevel(storage, level) {
+  const n = clampLevel(level);
+  storage.setItem(LEVEL_ASKED_KEY, "1");
+  storage.setItem(VISITOR_LEVEL_KEY, String(n));
+  return n;
+}
+
 function cleanName(value) {
   return String(value || "").trim().slice(0, 24);
 }

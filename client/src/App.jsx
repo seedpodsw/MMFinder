@@ -21,6 +21,9 @@ import {
   loadCharacters,
   patchCharacter,
   readLegacyLoadout,
+  readVisitorLevel,
+  VISITOR_LEVEL_KEY,
+  LEVEL_ASKED_KEY,
   saveCharacters,
   selectCharacter,
   unequipItem,
@@ -105,7 +108,7 @@ export default function App() {
   const [foundMob, setFoundMob] = useState(null);
   const [hoverPoi, setHoverPoi] = useState(null);
   const [book, setBook] = useState(() => loadCharacters(localStorage));
-  const [looseLevel, setLooseLevel] = useState(1);
+  const [looseLevel, setLooseLevel] = useState(() => readVisitorLevel(localStorage) ?? 1);
   const [query, setQuery] = useState("");
   const [searchSlot, setSearchSlot] = useState(null);
   const [dropMode, setDropMode] = useState(false);
@@ -157,7 +160,15 @@ export default function App() {
   function setLevel(next) {
     const n = Number(next);
     if (!activeChar) {
-      setLooseLevel(Number.isFinite(n) ? Math.min(60, Math.max(1, Math.round(n))) : 1);
+      const next = Number.isFinite(n) ? Math.min(60, Math.max(1, Math.round(n))) : 1;
+      setLooseLevel(next);
+      try {
+        if (localStorage.getItem(LEVEL_ASKED_KEY) === "1") {
+          localStorage.setItem(VISITOR_LEVEL_KEY, String(next));
+        }
+      } catch {
+        /* the slider still applies for this visit */
+      }
       return;
     }
     commitBook(patchCharacter(book, activeChar.id, { level: n }));
@@ -213,7 +224,9 @@ export default function App() {
       setBook(nextBook);
     }
     if (!nextBook.characters.length) {
-      if (w.settings?.characterLevel) setLooseLevel(w.settings.characterLevel);
+      const visitor = readVisitorLevel(localStorage);
+      if (visitor) setLooseLevel(visitor);
+      else if (w.settings?.characterLevel) setLooseLevel(w.settings.characterLevel);
       if (w.settings?.characterClass && !(opened.view !== "items" && opened.class)) {
         setLooseKlass(w.settings.characterClass);
       }
@@ -222,6 +235,15 @@ export default function App() {
 
   useEffect(() => {
     reload().catch((err) => setError(err.message));
+  }, []);
+
+  useEffect(() => {
+    function onVisitorLevel(event) {
+      const n = Number(event.detail);
+      setLooseLevel(Number.isFinite(n) ? Math.min(60, Math.max(1, Math.round(n))) : 1);
+    }
+    window.addEventListener("mmfinder-level", onVisitorLevel);
+    return () => window.removeEventListener("mmfinder-level", onVisitorLevel);
   }, []);
 
   useEffect(() => {

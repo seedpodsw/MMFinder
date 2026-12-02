@@ -4417,6 +4417,33 @@ button.linkish.npc-go {
   outline-offset: 2px;
 }
 
+.cookie-level {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.06em;
+}
+
+.cookie-level input {
+  width: 5.5rem;
+  padding: 8px 10px;
+  text-align: center;
+  font-size: 22px;
+  font-family: "Source Serif 4", serif;
+  color: #fff8ea;
+  background: #140e09;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.cookie-level input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
 @media (max-width: 800px) {
   .chars-screen {
     grid-template-columns: 1fr;

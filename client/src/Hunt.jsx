@@ -47,8 +47,8 @@ export default function Hunt({ zones, pois, mobs = [], level, onShowPoi, onShowM
     return (pois || []).filter((poi) => {
       if (!isHunt(poi)) return false;
       if (q && String(poi.id).startsWith("wiki-lv-")) return false;
-      if (mode === "solo" && !fitsSolo(poi, level)) return false;
-      if (mode === "group" && !fitsGroup(poi, level)) return false;
+      if (mode === "solo" && (poi.kind === "named" || !fitsSolo(poi, level))) return false;
+      if (mode === "group" && (poi.kind === "named" ? huntSide(poi, level) !== "group" : !fitsGroup(poi, level))) return false;
       if (mode === "me" && !huntSide(poi, level)) return false;
       if (!q) return true;
       const zone = zoneById[poi.zoneId];
@@ -184,8 +184,14 @@ function CampRow({ poi, level, forLevel, onShowPoi }) {
           <p className="hunt-kind">{KIND_LABEL[poi.kind] || poi.kind}</p>
         </div>
         <div className="hunt-ranges">
-          {hasSolo(poi) ? <span className="solo">solo {rangeLabel({ soloMin: poi.soloMin, soloMax: poi.soloMax }).replace(/^solo /, "")}</span> : null}
-          {hasGroup(poi) ? <span className="group">group {rangeLabel({ groupMin: poi.groupMin, groupMax: poi.groupMax }).replace(/^group /, "")}</span> : null}
+          {poi.kind === "named" ? (
+            known ? <span>{rangeLabel(poi)}</span> : null
+          ) : (
+            <>
+              {hasSolo(poi) ? <span className="solo">solo {rangeLabel({ soloMin: poi.soloMin, soloMax: poi.soloMax }).replace(/^solo /, "")}</span> : null}
+              {hasGroup(poi) ? <span className="group">group {rangeLabel({ groupMin: poi.groupMin, groupMax: poi.groupMax }).replace(/^group /, "")}</span> : null}
+            </>
+          )}
           {!known ? <span className="unknown">levels unknown</span> : null}
           {side ? <span className="fit">{side} for you</span> : null}
         </div>

@@ -64,9 +64,17 @@ export function campFits(camp, level) {
   return fitsSolo(camp, level) || fitsGroup(camp, level);
 }
 
-/** "solo" when you are in the solo window, otherwise "group", otherwise null. */
+/**
+ * "solo" when you are in the solo window, otherwise "group", otherwise null.
+ * A named's level is the mob, not a solo camp. Same-level nameds are group targets.
+ */
 export function huntSide(camp, level) {
   if (String(camp?.id || "").startsWith("wiki-lv-") && !listedMobsNear(camp, level)) return null;
+  if (camp?.kind === "named") {
+    if (fitsGroup(camp, level)) return "group";
+    if (!hasSpan(camp?.groupMin, camp?.groupMax) && fitsSolo(camp, level)) return "group";
+    return null;
+  }
   if (fitsSolo(camp, level)) return "solo";
   if (fitsGroup(camp, level)) return "group";
   return null;
