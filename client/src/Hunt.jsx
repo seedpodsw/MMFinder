@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { fitsGroup, fitsSolo, hasHuntLevel, huntSide } from "./finder";
+import { fitsGroup, fitsSolo, hasHuntLevel, huntSide, monstersForLevel } from "./finder";
 import { pinForMob, searchMobs } from "./mob-find";
 import { KIND_LABEL, monsterList, rangeLabel } from "./WorldMap";
 
@@ -115,31 +115,31 @@ export default function Hunt({ zones, pois, mobs = [], level, onShowPoi, onShowM
           <p className="empty">No camps match. Camps without a level only show under All camps.</p>
         ) : camps.length === 0 ? null : mode === "me" ? (
           <>
-            <HuntBlock title={`Solo · level ${level}`} camps={soloMine} zoneById={zoneById} level={level} onShowPoi={onShowPoi} />
-            <HuntBlock title={`Group · level ${level}`} camps={groupMine} zoneById={zoneById} level={level} onShowPoi={onShowPoi} />
+            <HuntBlock title={`Solo · level ${level}`} camps={soloMine} zoneById={zoneById} level={level} forLevel onShowPoi={onShowPoi} />
+            <HuntBlock title={`Group · level ${level}`} camps={groupMine} zoneById={zoneById} level={level} forLevel onShowPoi={onShowPoi} />
           </>
         ) : (
-          <ZoneList camps={camps} zoneById={zoneById} level={level} onShowPoi={onShowPoi} />
+          <ZoneList camps={camps} zoneById={zoneById} level={level} forLevel={mode !== "all"} onShowPoi={onShowPoi} />
         )}
       </div>
     </div>
   );
 }
 
-function HuntBlock({ title, camps, zoneById, level, onShowPoi }) {
+function HuntBlock({ title, camps, zoneById, level, forLevel, onShowPoi }) {
   return (
     <section className="hunt-block">
       <h2>{title}</h2>
       {camps.length === 0 ? (
         <p className="empty">Nothing in this range.</p>
       ) : (
-        <ZoneList camps={camps} zoneById={zoneById} level={level} onShowPoi={onShowPoi} />
+        <ZoneList camps={camps} zoneById={zoneById} level={level} forLevel={forLevel} onShowPoi={onShowPoi} />
       )}
     </section>
   );
 }
 
-function ZoneList({ camps, zoneById, level, onShowPoi }) {
+function ZoneList({ camps, zoneById, level, forLevel, onShowPoi }) {
   const groups = new Map();
   for (const poi of camps) {
     const list = groups.get(poi.zoneId) || [];
@@ -164,15 +164,16 @@ function ZoneList({ camps, zoneById, level, onShowPoi }) {
           </span>
         </header>
         {sorted.map((poi) => (
-          <CampRow key={poi.id} poi={poi} level={level} onShowPoi={onShowPoi} />
+          <CampRow key={poi.id} poi={poi} level={level} forLevel={forLevel} onShowPoi={onShowPoi} />
         ))}
       </section>
     );
   });
 }
 
-function CampRow({ poi, level, onShowPoi }) {
-  const mobs = monsterList(poi.monsters).map(parseMob);
+function CampRow({ poi, level, forLevel, onShowPoi }) {
+  const listed = forLevel ? monstersForLevel(poi.monsters, level) : poi.monsters;
+  const mobs = monsterList(listed).map(parseMob);
   const side = huntSide(poi, level);
   const known = hasHuntLevel(poi);
   return (
@@ -204,7 +205,7 @@ function CampRow({ poi, level, onShowPoi }) {
       ) : (
         <p className="hint">No monster list on this pin.</p>
       )}
-      {poi.notes ? <p className="hint">{poi.notes}</p> : null}
+      {poi.notes && !String(poi.id).startsWith("wiki-lv-") ? <p className="hint">{poi.notes}</p> : null}
     </article>
   );
 }

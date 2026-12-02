@@ -25,7 +25,7 @@ import {
   selectCharacter,
   unequipItem,
 } from "./characters-store.js";
-import { huntsHere, huntsAtLevel, huntZonesNear, huntSide, nextForYou, questTarget, routeBetween, startCityFor } from "./finder";
+import { huntsHere, huntsAtLevel, huntZonesNear, huntSide, monstersForLevel, nextForYou, questTarget, routeBetween, startCityFor } from "./finder";
 import { findMob, pinForMob } from "./mob-find";
 import { loadHero } from "../../shared/field.js";
 import { appView, breadcrumb, itemLinkFilters, kindFor, readPlace, writePlace } from "../../shared/place.js";
@@ -1335,8 +1335,13 @@ export default function App() {
                         <span className="range">{KIND_LABEL[poi.kind] || poi.kind}</span>
                       </header>
                       {(poi.soloMin || poi.groupMin) && <p className="kind-pill">{rangeLabel(poi)}</p>}
-                      {poi.monsters && <p className="mobs">{poi.monsters}</p>}
-                      {poi.notes && <p className="hint">{poi.notes}</p>}
+                      {(() => {
+                        const listed = String(poi.id).startsWith("wiki-lv-")
+                          ? monstersForLevel(poi.monsters, level)
+                          : poi.monsters;
+                        return listed ? <p className="mobs">{listed}</p> : null;
+                      })()}
+                      {poi.notes && !String(poi.id).startsWith("wiki-lv-") && <p className="hint">{poi.notes}</p>}
                       {poi.quests?.length > 0 && <p className="mobs">Turn-in for: {poi.quests.join(" · ")}</p>}
                       <div className="row">
                         <button className="tiny" onClick={() => selectPoi(poi)}>

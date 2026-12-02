@@ -467,3 +467,29 @@ test("a camp solo level is the average of the pack, not the lowest mob", () => {
   assert.equal(camp.mx, 30);
   assert.equal(camp.my, 30);
 });
+
+test("unplaced hunt bands stay near one level and do not explain the math", () => {
+  const { withWikiLevels } = require("./wiki-hunts");
+  const mobs = [1, 2, 3, 8, 12, 16, 22, 26, 40].map((level) => ({
+    name: `Mob ${level}`,
+    key: `mob ${level}`,
+    zoneId: "night-harbor",
+    zoneCount: 1,
+    level: { soloMin: level, soloMax: level, label: String(level) },
+  }));
+  const rows = withWikiLevels([], {
+    mobs,
+    zones: [{ id: "night-harbor", name: "Night Harbor" }],
+    skipDrops: true,
+  }).filter((poi) => String(poi.id).startsWith("wiki-lv-"));
+  assert.ok(rows.length > 1);
+  for (const row of rows) {
+    assert.equal(row.notes, undefined);
+    assert.ok(row.soloMax - row.soloMin <= 8);
+    const nums = [...String(row.monsters).matchAll(/(\d+)/g)].map((hit) => Number(hit[1]));
+    assert.ok(Math.max(...nums) - Math.min(...nums) <= 8);
+  }
+  const low = rows.find((row) => row.monsters.includes("Mob 1"));
+  assert.ok(low.soloMax < 12);
+  assert.equal(low.monsters.includes("Mob 26"), false);
+});

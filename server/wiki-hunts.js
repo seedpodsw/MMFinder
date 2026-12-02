@@ -111,8 +111,9 @@ function stripWikiLevelNote(notes) {
     .trim();
 }
 
-/** A step bigger than this splits a camp into a different level band. */
+/** A step bigger than this, or a band wider than this, is a different spot. */
 const LEVEL_GAP = 4;
+const BAND_SPAN = 8;
 
 function mean(nums) {
   return nums.reduce((sum, n) => sum + n, 0) / nums.length;
@@ -139,7 +140,9 @@ function levelClusters(entries) {
   const groups = [];
   let cur = [sorted[0]];
   for (let i = 1; i < sorted.length; i++) {
-    if (sorted[i].mid - cur[cur.length - 1].mid > LEVEL_GAP) {
+    const gap = sorted[i].mid - cur[cur.length - 1].mid;
+    const span = sorted[i].mid - cur[0].mid;
+    if (gap > LEVEL_GAP || span > BAND_SPAN) {
       groups.push(cur);
       cur = [];
     }
@@ -280,17 +283,10 @@ function withWikiLevels(pois, options = {}) {
     );
     bands.forEach((band, index) => {
       const cap = capabilityFromEntries(band);
-      const shown = [...band].sort((a, b) => a.lo - b.lo || a.mob.name.localeCompare(b.mob.name)).slice(0, 14);
-      const more = band.length - shown.length;
-      const drops = options.skipDrops ? [] : dropNames(zone.id, shown.map((entry) => entry.mob.key));
-      const notes = [
-        "Wiki levels for mobs this plate does not mark. No dot, because the client scenes do not give a spot.",
-        "Solo is the average of this band. A mob far outside it is not part of the average.",
-        more > 0 ? `${more} more leveled mobs are in this band.` : "",
-        drops.length ? `Drops include ${drops.join(", ")}.` : "",
-      ]
-        .filter(Boolean)
-        .join(" ");
+      const center = mean(band.map((entry) => entry.mid));
+      const shown = [...band]
+        .sort((a, b) => Math.abs(a.mid - center) - Math.abs(b.mid - center) || a.mob.name.localeCompare(b.mob.name))
+        .slice(0, 14);
       const soloLabel = cap.soloMax !== cap.soloMin ? `${cap.soloMin}–${cap.soloMax}` : String(cap.soloMin);
       summaries.push({
         id: index === 0 ? `wiki-lv-${zone.id}` : `wiki-lv-${zone.id}-${index}`,
@@ -302,7 +298,6 @@ function withWikiLevels(pois, options = {}) {
         groupMin: cap.groupMin,
         groupMax: cap.groupMax,
         monsters: shown.map((entry) => `${entry.mob.name} ${entry.mob.level.label}`).join(", "),
-        notes,
       });
     });
   }

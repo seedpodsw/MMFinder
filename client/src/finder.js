@@ -11,6 +11,41 @@ function inSpan(level, lo, hi) {
   return level >= lo - 3 && level <= hi + 3;
 }
 
+const LEVEL_WINDOW = 6;
+
+function mobMid(text) {
+  const range = String(text).match(/(\d+)\s*[–-]\s*(\d+)/);
+  if (range) return (Number(range[1]) + Number(range[2])) / 2;
+  const one = String(text).match(/(\d+)\s*\+?$/);
+  if (one) return Number(one[1]);
+  return null;
+}
+
+/** Monster names whose level sits near the character. Names with no level stay. */
+export function monstersForLevel(monsters, level) {
+  const parts = String(monsters || "")
+    .split(/,\s*/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+  if (level == null) return parts.join(", ");
+  return parts
+    .filter((part) => {
+      const mid = mobMid(part);
+      return mid == null || Math.abs(mid - level) <= LEVEL_WINDOW;
+    })
+    .join(", ");
+}
+
+function listedMobsNear(poi, level) {
+  const parts = String(poi?.monsters || "")
+    .split(/,\s*/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+  const leveled = parts.map(mobMid).filter((n) => n != null);
+  if (!leveled.length) return true;
+  return leveled.some((n) => Math.abs(n - level) <= LEVEL_WINDOW);
+}
+
 export function hasHuntLevel(camp) {
   return hasSpan(camp?.soloMin, camp?.soloMax) || hasSpan(camp?.groupMin, camp?.groupMax);
 }
@@ -31,6 +66,7 @@ export function campFits(camp, level) {
 
 /** "solo" when you are in the solo window, otherwise "group", otherwise null. */
 export function huntSide(camp, level) {
+  if (String(camp?.id || "").startsWith("wiki-lv-") && !listedMobsNear(camp, level)) return null;
   if (fitsSolo(camp, level)) return "solo";
   if (fitsGroup(camp, level)) return "group";
   return null;
