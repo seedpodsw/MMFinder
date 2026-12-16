@@ -89,7 +89,7 @@ const aethorilHotspots = [
   { id: "shallow-shoals", x: 24, y: 62, label: "Shallow Shoals" },
 ];
 
-const MAP_VER = "20261215shore";
+const MAP_VER = "20261215doors";
 /** Long edge sent to the wiki thumb service, then re-encoded as WebP for Pages. */
 const ART_LONG = 2048;
 
@@ -828,6 +828,138 @@ function relaxSeams(placed, poisByZone, nameIdx, edges, frozenId) {
       } else {
         nudge(a, 0, -push * 0.5);
         nudge(b, 0, push * 0.5);
+      }
+    }
+  }
+  // Art edges are seated. Slide each connected group along the seam so the
+  // zoneline pins meet. A north-south join slides sideways; an east-west join
+  // slides up and down. Plates that already share that edge move together.
+  alignZonelines();
+
+  function alignZonelines() {
+    const measure = (a, b) => {
+      const d = shiftFor(a, b);
+      if (!d) return null;
+      const gateA = findGate(poisByZone, a, b, nameIdx);
+      const gateB = findGate(poisByZone, b, a, nameIdx);
+      const ga = gateA || oppositeGate(pct(gateB.mx, 50), pct(gateB.my, 50));
+      const gb = gateB || oppositeGate(pct(ga.mx, 50), pct(ga.my, 50));
+      const pA = poiAt(placed[a], ga.mx, ga.my);
+      const pB = poiAt(placed[b], gb.mx, gb.my);
+      if (d.axis === "ns") return { axis: "ns", cross: pA.x - pB.x, along: d.y, doorAlong: pA.y - pB.y };
+      return { axis: "ew", cross: pA.y - pB.y, along: d.x, doorAlong: pA.x - pB.x };
+    };
+    const artOverlap = (a, b) => {
+      const A = artBox(a, placed[a]);
+      const B = artBox(b, placed[b]);
+      return {
+        ox: Math.min(A.x + A.w, B.x + B.w) - Math.max(A.x, B.x),
+        oy: Math.min(A.y + A.h, B.y + B.h) - Math.max(A.y, B.y),
+      };
+    };
+    const stacks = (id, dx, dy, movers) => {
+      const box = { ...placed[id], x: placed[id].x + dx, y: placed[id].y + dy };
+      const art = artBox(id, box);
+      for (const [oid, other] of Object.entries(placed)) {
+        if (!other || movers.has(oid) || ZONE_ROLE[oid] === "nested") continue;
+        const o = artBox(oid, other);
+        const ox = Math.min(art.x + art.w, o.x + o.w) - Math.max(art.x, o.x);
+        const oy = Math.min(art.y + art.h, o.y + o.h) - Math.max(art.y, o.y);
+        if (ox > 64 && oy > 64) return true;
+      }
+      return false;
+    };
+    const slide = (ids, axis, delta) => {
+      const dx = axis === "x" ? delta : 0;
+      const dy = axis === "y" ? delta : 0;
+      const movers = new Set(ids);
+      if (ids.some((id) => stacks(id, dx, dy, movers))) return false;
+      let moved = false;
+      for (const id of ids) {
+        if (id === frozenId || !placed[id]) continue;
+        if (axis === "x") placed[id].x += delta;
+        else placed[id].y += delta;
+        moved = true;
+      }
+      return moved;
+    };
+    const skipped = new Set();
+    for (let pass = 0; pass < 24; pass++) {
+      const rows = [];
+      for (const [a, b] of live) {
+        const m = measure(a, b);
+        if (m) rows.push([a, b, m]);
+      }
+      const open = rows
+        .filter((row) => Math.abs(row[2].cross) >= 12 && Math.abs(row[2].along) < 56)
+        .sort((p, q) => Math.abs(q[2].cross) - Math.abs(p[2].cross));
+      let moved = false;
+      for (const [a, b, m] of open) {
+        const key = a < b ? `${a}|${b}` : `${b}|${a}`;
+        if (skipped.has(key)) continue;
+        const glueAxis = m.axis === "ns" ? "ew" : "ns";
+        const withPartners = (id) => {
+          const ids = [id];
+          for (const [u, v, e] of rows) {
+            if (e.axis !== glueAxis || Math.abs(e.along) >= 56) continue;
+            if (u === id && !ids.includes(v)) ids.push(v);
+            if (v === id && !ids.includes(u)) ids.push(u);
+          }
+          return ids;
+        };
+        const sideA = withPartners(a);
+        const sideB = withPartners(b);
+        const shift = Math.max(-160, Math.min(160, m.cross));
+        const axis = m.axis === "ns" ? "x" : "y";
+        const attempts = [];
+        if (!sideB.includes(frozenId)) attempts.push({ ids: sideB, delta: shift });
+        if (!sideA.includes(frozenId)) attempts.push({ ids: sideA, delta: -shift });
+        if (b !== frozenId) attempts.push({ ids: [b], delta: shift });
+        if (a !== frozenId) attempts.push({ ids: [a], delta: -shift });
+        let did = false;
+        for (const attempt of attempts) {
+          if (slide(attempt.ids, axis, attempt.delta)) {
+            did = true;
+            break;
+          }
+        }
+        if (did) {
+          moved = true;
+          break;
+        }
+        skipped.add(key);
+      }
+      if (!moved) break;
+    }
+    for (const [a, b] of live) {
+      const m = measure(a, b);
+      if (!m || Math.abs(m.cross) > 28 || Math.abs(m.doorAlong) < 6 || Math.abs(m.doorAlong) > 40) continue;
+      const overlap = artOverlap(a, b);
+      const depth = m.axis === "ns" ? overlap.oy : overlap.ox;
+      if (depth > 36) continue;
+      const delta = Math.max(-36, Math.min(36, m.doorAlong));
+      const axis = m.axis === "ns" ? "y" : "x";
+      if (b !== frozenId) slide([b], axis, delta);
+      else if (a !== frozenId) slide([a], axis, -delta);
+    }
+    // Sungreet stays on the harbor gate. Glass Flats, and the Vale seated on
+    // its west edge, slide until the Glass Flats door sits on Sungreet's.
+    const flats =
+      placed["sungreet-strand"] && placed["glass-flats"] ? measure("sungreet-strand", "glass-flats") : null;
+    if (flats && placed["glass-flats"]) {
+      for (const id of [
+        "glass-flats",
+        "vale-of-zintar",
+        "keepers-bight",
+        "shallow-shoals",
+        "scarwood",
+        "ashenhold",
+        "evershade-weald",
+        "faelindral",
+      ]) {
+        if (!placed[id]) continue;
+        placed[id].x += flats.cross;
+        placed[id].y += flats.doorAlong;
       }
     }
   }

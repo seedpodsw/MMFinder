@@ -876,8 +876,8 @@ export default function WorldMap({
         overlay.setInView(inView, z >= 0.85);
         overlay.setOpacity(inView ? opacity : 0);
         let zIndex = isSel ? (nested ? 9 : 7) : isHost ? 6 : nested ? 5 : 4;
-        if (spec.id === "shaded-dunes") zIndex = Math.min(zIndex, 4);
-        if (spec.id === "night-harbor") zIndex = Math.max(zIndex, 5);
+        if (spec.id === "shaded-dunes" || spec.id === "sungreet-strand") zIndex = Math.min(zIndex, 4);
+        if (spec.id === "night-harbor" || spec.id === "glass-flats") zIndex = Math.max(zIndex, 5);
         overlay.setZIndex(zIndex);
         applyClip(overlay, spec, { fullMap: true });
         const im = overlay.getElement();
