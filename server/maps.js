@@ -89,7 +89,7 @@ const aethorilHotspots = [
   { id: "shallow-shoals", x: 24, y: 62, label: "Shallow Shoals" },
 ];
 
-const MAP_VER = "20261201atlas";
+const MAP_VER = "20261215shore";
 /** Long edge sent to the wiki thumb service, then re-encoded as WebP for Pages. */
 const ART_LONG = 2048;
 
@@ -104,86 +104,82 @@ const { seedPois } = require("./poi-seed");
 const zoneMaps = {
   "night-harbor": {
     file: "night-harbor.jpg",
-    wikiFile: "Night harbor V5.jpg",
-    width: 2800,
-    aspect: 2800 / 2380,
+    width: 1536,
+    aspect: 3072 / 2688,
     fit: "contain",
-    inset: { l: 0.035, t: 0.11, r: 0.04, b: 0.19 },
+    // MnM Atlas chart. scripts/stitch-atlas.js
+    skipDownload: true,
   },
   "shaded-dunes": {
     file: "shaded-dunes.jpg",
-    wikiFile: "Shaded Dunes Map.jpg",
-    width: 2800,
-    aspect: 2800 / 1715,
+    width: 3541,
+    aspect: 7082 / 5582,
     fit: "contain",
-    inset: { l: 0.03, t: 0.13, r: 0.03, b: 0.08 },
+    skipDownload: true,
   },
   "sungreet-strand": {
     file: "sungreet-strand.jpg",
-    wikiFile: "Sungreet Strand v4.jpg",
-    width: 1808,
-    aspect: 1808 / 2800,
+    width: 3406,
+    aspect: 6812 / 9362,
     fit: "contain",
-    // North-up plate with upright labels. scripts/rebuild-sungreet.js rebuilds it.
     skipDownload: true,
-    inset: { l: 0.034, t: 0.028, r: 0.03, b: 0.032 },
   },
   "fallen-pass": {
     file: "fallen-pass.jpg",
-    wikiFile: "Fallen pass v1.jpg",
-    width: 2800,
-    aspect: 2800 / 2696,
+    width: 2160,
+    aspect: 4320 / 3968,
     fit: "contain",
-    inset: { l: 0.04, t: 0.06, r: 0.04, b: 0.16 },
+    skipDownload: true,
   },
   "glass-flats": {
     file: "glass-flats.jpg",
-    wikiFile: "Glass Flats Map.png",
-    width: 2400,
-    aspect: 2400 / 1440,
+    width: 5406,
+    aspect: 10812 / 7856,
     fit: "contain",
-    inset: { l: 0.03, t: 0.08, r: 0.02, b: 0.05 },
+    skipDownload: true,
   },
   "vale-of-zintar": {
     file: "vale-of-zintar.png",
-    wikiFile: "Vale of Zintar Map.png",
-    width: 3680,
-    aspect: 3680 / 4762,
+    width: 4320,
+    aspect: 8640 / 9728,
     fit: "contain",
-    inset: { l: 0.05, t: 0.04, r: 0.04, b: 0.08 },
+    skipDownload: true,
   },
   "shallow-shoals": {
     file: "shallow-shoals.png",
-    wikiFile: "Shallowshoalseg.png",
-    width: 2000,
-    aspect: 2000 / 4020,
+    width: 3488,
+    aspect: 6976 / 14784,
     fit: "contain",
-    // Title sits above the north border. The credit line sits under the south border.
-    // Keeper's Bight and Vale of Zintar are drawn on the east edge, so the sides stay.
-    inset: { l: 0, t: 0.038, r: 0, b: 0.017 },
+    skipDownload: true,
   },
   "evershade-weald": {
     file: "evershade-weald.jpg",
-    wikiFile: "Evershade Weald june 26.jpg",
-    width: 2200,
-    aspect: 2200 / 1470,
+    width: 2656,
+    aspect: 5312 / 4160,
     fit: "contain",
-    inset: { l: 0.02, t: 0.07, r: 0.02, b: 0.06 },
+    skipDownload: true,
+  },
+  ashenhold: {
+    file: "ashenhold.png",
+    width: 1760,
+    aspect: 3520 / 6080,
+    fit: "contain",
+    // MnM Atlas outside sheet, half resolution. scripts/rebuild-ashenhold.js
+    skipDownload: true,
   },
   scarwood: {
     file: "scarwood.jpg",
-    wikiFile: "Scarwood.png",
-    width: 2200,
-    aspect: 2200 / 1361,
+    width: 5440,
+    aspect: 10880 / 6464,
     fit: "contain",
-    inset: { l: 0.03, t: 0.07, r: 0.03, b: 0.03 },
+    skipDownload: true,
   },
   "tel-ekir": {
     file: "tel-ekir.jpg",
-    wikiFile: "Tel-ekir-isometric.jpg",
-    width: 1800,
-    aspect: 1800 / 1350,
+    width: 2160,
+    aspect: 4320 / 3200,
     fit: "contain",
+    skipDownload: true,
   },
   "tomb-wyrmsbane": {
     file: "tomb-wyrmsbane.png",
@@ -202,10 +198,11 @@ const zoneMaps = {
   },
   underdocks: {
     file: "underdocks.png",
-    wikiFile: "Underdocks AI.png",
-    width: 900,
-    aspect: 1122 / 1402,
+    width: 3072,
+    aspect: 6144 / 6496,
     fit: "contain",
+    // Lower docks sheet from the atlas. That floor is the one that meets the caves.
+    skipDownload: true,
   },
   "grimtide-sanctum": {
     file: "grimtide.png",
@@ -216,10 +213,10 @@ const zoneMaps = {
   },
   "caves-of-irem": {
     file: "caves-of-irem.png",
-    wikiFile: "Caves of Irem By Naawa.png",
-    width: 1600,
-    aspect: 1600 / 1251,
+    width: 4032,
+    aspect: 8064 / 10112,
     fit: "contain",
+    skipDownload: true,
   },
   "great-cavern-sea": {
     file: "great-cavern-sea.png",
@@ -232,12 +229,10 @@ const zoneMaps = {
   },
   faelindral: {
     file: "faelindral.jpg",
-    wikiFile: "Faelindral V2.jpg",
-    width: 2200,
-    aspect: 2200 / 2155,
+    width: 1460,
+    aspect: 2920 / 2860,
     fit: "contain",
-    // Bottom crop stops under the Lower Tier platform. A deeper cut hid that deck.
-    inset: { l: 0.26, t: 0.10, r: 0.03, b: 0.09 },
+    skipDownload: true,
   },
   "infested-crypt": {
     file: "infested-crypt.png",
@@ -265,15 +260,10 @@ const zoneMaps = {
   },
   "keepers-bight": {
     file: "keepers-bight.jpg",
-    wikiFile: "Keepersbighteg.png",
-    width: 1800,
-    aspect: 1800 / 2385,
+    width: 3264,
+    aspect: 6528 / 8064,
     fit: "contain",
-    // scripts/rebuild-keepers.js joins the Vale road to the orc cave.
     skipDownload: true,
-    // White title ends at 3.6%. The Evershade, Scarwood, Shoals, and Vale
-    // labels sit outside that, so a deeper inset slices the words.
-    inset: { l: 0, t: 0.037, r: 0, b: 0.012 },
   },
   "fallen-watch": {
     file: "fallen-watch.png",
@@ -295,19 +285,18 @@ const zoneMaps = {
   },
   rothold: {
     file: "rothold.png",
-    width: 4096,
-    aspect: 4096 / 2015,
+    width: 3232,
+    aspect: 6464 / 5216,
     fit: "contain",
-    // Wiki sheet File:Rothold map by skoop.png. scripts/rebuild-holds.js
+    // Caves sheet (level 1). The keep floors are separate atlas levels.
     skipDownload: true,
   },
   "blind-midden": {
     file: "blind-midden.png",
-    width: 2026,
-    aspect: 2026 / 900,
+    width: 1664,
+    aspect: 3328 / 3936,
     fit: "contain",
-    // Ground floor and basement joined. scripts/rebuild-holds.js
-    // Basement drawing stops at a question mark.
+    // Canyon sheet, the floor that meets Ail'vorith.
     skipDownload: true,
   },
   "sunken-resort": {
@@ -317,6 +306,13 @@ const zoneMaps = {
     aspect: 2695 / 4340,
     fit: "contain",
     // Skoop v0.3 floor plans. Elemental and wisp caves are marked as a rough sketch.
+  },
+  "glinting-hollow": {
+    file: "glinting-hollow.png",
+    width: 2592,
+    aspect: 5184 / 3488,
+    fit: "contain",
+    skipDownload: true,
   },
 };
 
@@ -359,6 +355,7 @@ const ZONE_ROLE = {
   faelindral: "outdoor",
   "blacktide-bay": "nested",
   "glinting-hollow": "nested",
+  ashenhold: "outdoor",
   scarwood: "outdoor",
   "sunken-resort": "nested",
   "keepers-bight": "outdoor",
@@ -401,6 +398,7 @@ const GATE_ALIASES = {
   "blacktide bay dungeon": "blacktide-bay",
   "great cavern sea": "great-cavern-sea",
   "glinting hollow": "glinting-hollow",
+  ashenhold: "ashenhold",
   "caves of irem": "caves-of-irem",
   "ancient crypt": "ancient-crypt",
   "infested crypt": "infested-crypt",
@@ -474,8 +472,15 @@ function tileSize(meta, role) {
   return { w: long * aspect, h: long };
 }
 
+let contentInsets = {};
+try {
+  contentInsets = require("./content-insets.json");
+} catch {
+  contentInsets = {};
+}
+
 function insetOf(id) {
-  return zoneMaps[id]?.inset || { l: 0, t: 0, r: 0, b: 0 };
+  return contentInsets[id] || zoneMaps[id]?.inset || { l: 0, t: 0, r: 0, b: 0 };
 }
 
 function artInner(box, inset) {
@@ -495,7 +500,9 @@ function artBox(id, overlay) {
   return artInner(overlay, insetOf(id));
 }
 
-const STITCH_GAP = 0;
+/** Feathered plates overlap a little so the faded edges crossfade. */
+const STITCH_GAP = 12;
+const BLEND = -12;
 
 function pct(value, fallback) {
   const n = Number(value);
@@ -548,12 +555,12 @@ function placeEdgeToEdge(host, gateA, sizeB, gateB, hostId, newId) {
     (hostId === "blind-midden" && newId === "ail-vorith");
   const axis = seaToCity || cityToMidden ? "ew" : seaToHold ? "ns" : connectionAxis(gateA, gateB);
   if (axis === "ew") {
-    if (pct(gateA.mx, 50) <= 50) box.x = artA.x - (1 - iB.r) * sizeB.w;
-    else box.x = artA.x + artA.w - iB.l * sizeB.w;
+    if (pct(gateA.mx, 50) <= 50) box.x = artA.x - (1 - iB.r) * sizeB.w + BLEND;
+    else box.x = artA.x + artA.w - iB.l * sizeB.w - BLEND;
     box.y = pA.y - (pct(gateB.my, 50) / 100) * sizeB.h;
   } else {
-    if (pct(gateA.my, 50) <= 50) box.y = artA.y - (1 - iB.b) * sizeB.h;
-    else box.y = artA.y + artA.h - iB.t * sizeB.h;
+    if (pct(gateA.my, 50) <= 50) box.y = artA.y - (1 - iB.b) * sizeB.h + BLEND;
+    else box.y = artA.y + artA.h - iB.t * sizeB.h - BLEND;
     box.x = pA.x - (pct(gateB.mx, 50) / 100) * sizeB.w;
   }
   // The caves sheet is wider than the sea. Keep it in the gap north of the
@@ -643,6 +650,186 @@ function separateAll(placed, frozenId = "night-harbor", gap = STITCH_GAP) {
       }
     }
     if (!moved) break;
+  }
+}
+
+function seamAxis(a, b, ga, gb) {
+  const pair = (x, y) => (a === x && b === y) || (a === y && b === x);
+  if (pair("great-cavern-sea", "ail-vorith") || pair("ail-vorith", "blind-midden")) return "ew";
+  if (pair("great-cavern-sea", "rothold")) return "ns";
+  return connectionAxis(ga, gb);
+}
+
+function gateSide(mx, my) {
+  const d = edgeDist(mx, my);
+  let side = "n";
+  let best = d.n;
+  if (d.s < best) {
+    best = d.s;
+    side = "s";
+  }
+  if (d.w < best) {
+    best = d.w;
+    side = "w";
+  }
+  if (d.e < best) side = "e";
+  return side;
+}
+
+/** A zone whose doors to A and B sit on opposite edges is the land between them. */
+function bridgeBetween(a, b, placed, poisByZone, nameIdx) {
+  const opposite = { n: "s", s: "n", e: "w", w: "e" };
+  for (const id of Object.keys(placed)) {
+    if (id === a || id === b || ZONE_ROLE[id] === "nested" || !placed[id]) continue;
+    const toA = findGate(poisByZone, id, a, nameIdx);
+    const toB = findGate(poisByZone, id, b, nameIdx);
+    if (!toA || !toB) continue;
+    if (opposite[gateSide(toA.mx, toA.my)] === gateSide(toB.mx, toB.my)) return true;
+  }
+  return false;
+}
+
+/**
+ * Seat each neighbor against the door's edge. A zone that already sits
+ * between two neighbors (Ashenhold between Evershade and Keeper's) keeps
+ * that chain, so the outer pair is not pulled shut on top of it.
+ */
+function relaxSeams(placed, poisByZone, nameIdx, edges, frozenId) {
+  const SEAM = -12;
+  const live = [];
+  for (const [a, b] of edges) {
+    if (ZONE_ROLE[a] === "nested" || ZONE_ROLE[b] === "nested") continue;
+    if (!placed[a] || !placed[b]) continue;
+    if (bridgeBetween(a, b, placed, poisByZone, nameIdx)) continue;
+    live.push([a, b]);
+  }
+  const nudge = (id, ox, oy) => {
+    if (!placed[id] || id === frozenId) return;
+    placed[id].x += Math.max(-80, Math.min(80, ox));
+    placed[id].y += Math.max(-80, Math.min(80, oy));
+  };
+  const shiftFor = (a, b) => {
+    const gateA = findGate(poisByZone, a, b, nameIdx);
+    const gateB = findGate(poisByZone, b, a, nameIdx);
+    if (!gateA && !gateB) return null;
+    const ga = gateA || oppositeGate(pct(gateB.mx, 50), pct(gateB.my, 50));
+    const gb = gateB || oppositeGate(pct(ga.mx, 50), pct(ga.my, 50));
+    const harborDunes =
+      (a === "night-harbor" && b === "shaded-dunes") || (a === "shaded-dunes" && b === "night-harbor");
+    const seam = harborDunes ? 28 : SEAM;
+    const axis = seamAxis(a, b, ga, gb);
+    const artA = artBox(a, placed[a]);
+    const artB = artBox(b, placed[b]);
+    const pA = poiAt(placed[a], ga.mx, ga.my);
+    const pB = poiAt(placed[b], gb.mx, gb.my);
+    if (axis === "ew") {
+      const bOnRight = pct(ga.mx, 50) >= 50;
+      const targetX = bOnRight ? artA.x + artA.w - seam : artA.x - artB.w + seam;
+      const seamX = targetX - artB.x;
+      const crossY = Math.abs(seamX) < 36 ? (pA.y - pB.y) * 0.4 : 0;
+      return { x: seamX, y: crossY, seam: Math.abs(seamX), axis: "ew" };
+    }
+    const bBelow = pct(ga.my, 50) >= 50;
+    const targetY = bBelow ? artA.y + artA.h - seam : artA.y - artB.h + seam;
+    const seamY = targetY - artB.y;
+    const crossX = Math.abs(seamY) < 36 ? (pA.x - pB.x) * 0.4 : 0;
+    return { x: crossX, y: seamY, seam: Math.abs(seamY), axis: "ns" };
+  };
+  for (let n = 0; n < 48; n++) {
+    for (const [a, b] of live) {
+      const d = shiftFor(a, b);
+      if (!d) continue;
+      const ox = d.x * 0.55;
+      const oy = d.y * 0.55;
+      if (a === frozenId) nudge(b, ox, oy);
+      else if (b === frozenId) nudge(a, -ox, -oy);
+      else {
+        nudge(a, -ox * 0.5, -oy * 0.5);
+        nudge(b, ox * 0.5, oy * 0.5);
+      }
+    }
+  }
+  const rootOf = (parent, id) => {
+    let guard = 0;
+    while (parent[id] !== id && guard < 30) {
+      parent[id] = parent[parent[id]];
+      id = parent[id];
+      guard += 1;
+    }
+    return id;
+  };
+  for (let n = 0; n < 16; n++) {
+    const parent = {};
+    for (const id of Object.keys(placed)) {
+      if (placed[id] && ZONE_ROLE[id] !== "nested") parent[id] = id;
+    }
+    const unite = (p, q) => {
+      const ra = rootOf(parent, p);
+      const rb = rootOf(parent, q);
+      if (ra !== rb) parent[rb] = ra;
+    };
+    const measured = [];
+    for (const [a, b] of live) {
+      const d = shiftFor(a, b);
+      if (d) measured.push([a, b, d]);
+    }
+    const open = measured.filter((row) => row[2].seam >= 36).sort((p, q) => q[2].seam - p[2].seam);
+    for (const [a, b, d] of open) {
+      for (const id of Object.keys(parent)) parent[id] = id;
+      for (const [u, v, e] of measured) {
+        if (e.axis !== d.axis || e.seam >= 36) continue;
+        if ((u === a && v === b) || (u === b && v === a)) continue;
+        unite(u, v);
+      }
+      if (rootOf(parent, a) === rootOf(parent, b)) continue;
+      const members = (r) => Object.keys(parent).filter((id) => rootOf(parent, id) === r);
+      const sideA = members(rootOf(parent, a));
+      const sideB = members(rootOf(parent, b));
+      const blocked = new Set(d.axis === "ns" ? sideA : sideB);
+      const moving = new Set(d.axis === "ns" ? sideB : sideA);
+      let grew = true;
+      while (grew) {
+        grew = false;
+        for (const [u, v, e] of measured) {
+          if (e.seam >= 36) continue;
+          const pull = (from, to) => {
+            if (moving.has(from) && !moving.has(to) && !blocked.has(to)) {
+              moving.add(to);
+              grew = true;
+            }
+          };
+          pull(u, v);
+          pull(v, u);
+        }
+      }
+      const ox = Math.max(-70, Math.min(70, d.x));
+      const oy = Math.max(-70, Math.min(70, d.y));
+      const ids = [...moving];
+      if (sideA.includes(frozenId)) {
+        for (const id of ids) nudge(id, ox, oy);
+      } else if (ids.includes(frozenId) || sideB.includes(frozenId)) {
+        for (const id of sideA) nudge(id, -ox, -oy);
+      } else {
+        for (const id of sideA) nudge(id, -ox * 0.5, -oy * 0.5);
+        for (const id of ids) nudge(id, ox * 0.5, oy * 0.5);
+      }
+    }
+  }
+  // A plate wider than the gap between its neighbors has to cover them.
+  // Ease the outer neighbor back so the coasts kiss instead of stacking.
+  for (let n = 0; n < 8; n++) {
+    for (const [a, b] of live) {
+      const d = shiftFor(a, b);
+      if (!d || d.seam < 8) continue;
+      const push = Math.max(-48, Math.min(48, d.axis === "ew" ? d.x : d.y));
+      if (d.axis === "ew") {
+        nudge(a, -push * 0.5, 0);
+        nudge(b, push * 0.5, 0);
+      } else {
+        nudge(a, 0, -push * 0.5);
+        nudge(b, 0, push * 0.5);
+      }
+    }
   }
 }
 
@@ -758,6 +945,8 @@ function layoutStitch(pois, layer, seedId) {
     }
   }
 
+  relaxSeams(placed, poisByZone, nameIdx, edges, seedBox);
+
   let minX = Infinity;
   let minY = Infinity;
   let maxX = -Infinity;
@@ -831,7 +1020,8 @@ function cover(box, aspect, anchor = "c") {
   return { x: box.x, y, w: box.w, h: height };
 }
 
-function artClip(meta) {
+function artClip(meta, id) {
+  if (id && contentInsets[id]) return null;
   const i = meta?.inset;
   if (!i) return null;
   const pad = (n) => Math.max(0, +(n * 100).toFixed(2));
@@ -916,7 +1106,7 @@ function buildAtlas(customMaps = {}, pois = seedPois) {
         geoBounds: imageBounds(art),
         role,
         clip: null,
-        artClip: custom || placeholder ? null : artClip(meta),
+        artClip: custom || placeholder ? null : artClip(meta, id),
         inset: placeholder ? null : meta?.inset || null,
         minZoom: role === "nested" ? 0.4 : -2,
         center: [WORLD.h - (art.y + art.h / 2), art.x + art.w / 2],

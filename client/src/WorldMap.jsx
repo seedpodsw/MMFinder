@@ -94,7 +94,7 @@ const MaggotLayer = L.Layer.extend({
     ));
     const plate = this.spec.placeholder ? " is-placeholder" : "";
     el.className += plate;
-    el.innerHTML = `<img src="${this.spec.src}" alt="" draggable="false" /><div class="zone-pins"></div>`;
+    el.innerHTML = `<img alt="" draggable="false" decoding="async" /><div class="zone-pins"></div>`;
     this._img = el.firstChild;
     this._pinBox = el.lastChild;
     map.getPanes().overlayPane.appendChild(el);
@@ -139,6 +139,20 @@ const MaggotLayer = L.Layer.extend({
   getBounds() {
     return this._bounds;
   },
+  setInView(on, full) {
+    if (!this._el) return;
+    if (this._inView !== on) {
+      this._inView = on;
+      this._el.style.display = on ? "" : "none";
+    }
+    if (!on || !this._img) return;
+    const preview =
+      this.spec.src.startsWith("/maps/") &&
+      !this.spec.src.startsWith("/maps/custom/") &&
+      !this.spec.src.startsWith("/maps/preview/");
+    const next = full || !preview ? this.spec.src : this.spec.src.replace("/maps/", "/maps/preview/");
+    if (this._img.getAttribute("src") !== next) this._img.src = next;
+  },
   setOpacity(opacity) {
     if (this._el) {
       this._el.style.opacity = String(opacity);
@@ -156,7 +170,7 @@ const MaggotLayer = L.Layer.extend({
   setPois(pois) {
     this._poiById = new Map((pois || []).map((p) => [p.id, p]));
     if (!this._pinBox) return;
-    this._pinBox.innerHTML = (pois || [])
+    const html = (pois || [])
       .filter((p) => p.mx != null && p.my != null)
       .slice()
       .sort((a, b) => (PIN_PRIORITY[a.kind] || 1) - (PIN_PRIORITY[b.kind] || 1))
@@ -165,6 +179,9 @@ const MaggotLayer = L.Layer.extend({
         return `<button type="button" class="${cls}" data-poi="${escapeHtml(p.id)}" style="left:${p.mx}%;top:${p.my}%"><div class="gpoi-pin"${pinFace(p)}></div><span class="gpoi-label">${escapeHtml(poiMapLabel(p))}</span></button>`;
       })
       .join("");
+    if (html === this._pinHtml) return;
+    this._pinHtml = html;
+    this._pinBox.innerHTML = html;
   },
 });
 
@@ -384,9 +401,12 @@ export default function WorldMap({
       crs: L.CRS.Simple,
       minZoom: -6,
       maxZoom: 5,
-      zoomSnap: 0,
+      zoomSnap: 0.25,
       zoomDelta: 0.5,
       wheelPxPerZoomLevel: 70,
+      zoomAnimation: false,
+      fadeAnimation: false,
+      markerZoomAnimation: false,
       doubleClickZoom: false,
       attributionControl: false,
       zoomControl: false,
@@ -834,7 +854,8 @@ export default function WorldMap({
     const currentLayer = layerRef.current;
     const selected = selectedIdRef.current;
     const hostId = outdoorHostId(selected, overlaysRef.current);
-    for (const { spec, zone, overlay } of overlaysRef.current.values()) {
+    const view = map.getBounds().pad(0.55);
+    for (const { spec, zone, overlay, bounds } of overlaysRef.current.values()) {
       const onLayer = zone.layer === currentLayer;
       const nested = spec.role === "nested";
       const isSel = spec.id === selected;
@@ -851,8 +872,13 @@ export default function WorldMap({
         }
       }
       if (overlay) {
-        overlay.setOpacity(opacity);
-        overlay.setZIndex(isSel ? (nested ? 9 : 7) : isHost ? 6 : nested ? 5 : 4);
+        const inView = show && (!bounds || view.intersects(bounds));
+        overlay.setInView(inView, z >= 0.85);
+        overlay.setOpacity(inView ? opacity : 0);
+        let zIndex = isSel ? (nested ? 9 : 7) : isHost ? 6 : nested ? 5 : 4;
+        if (spec.id === "shaded-dunes") zIndex = Math.min(zIndex, 4);
+        if (spec.id === "night-harbor") zIndex = Math.max(zIndex, 5);
+        overlay.setZIndex(zIndex);
         applyClip(overlay, spec, { fullMap: true });
         const im = overlay.getElement();
         if (im) im.style.pointerEvents = "none";

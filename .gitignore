@@ -2,6 +2,7 @@ node_modules/
 data/store.json
 data/*.sqlite
 data/maps/
+tmp-maps/
 client/public/data/
 client/public/maps/custom/
 dist/

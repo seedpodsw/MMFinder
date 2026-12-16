@@ -769,7 +769,7 @@ const zones = [
     layer: "surface",
     levelMin: 5,
     levelMax: 48,
-    adjacent: ["evershade-weald", "scarwood", "vale-of-zintar", "blacktide-bay", "shallow-shoals"],
+    adjacent: ["evershade-weald", "scarwood", "vale-of-zintar", "blacktide-bay", "shallow-shoals", "ashenhold"],
     description:
       "Coastal forest between Evershade and the Vale. Penshaw is the river town. Poachers and a small Sangrel camp sit by the southeast treehouse. The large Sangrel camp is on the northwest coast. Blacktide orcs hold the south bay, and giants camp on the Vale line.",
     path: "M 500 198 L 470 130 L 620 95 L 780 115 L 790 175 L 760 175 L 620 155 Z",
@@ -811,7 +811,7 @@ const zones = [
     start: true,
     levelMin: 1,
     levelMax: 15,
-    adjacent: ["keepers-bight", "faelindral", "glinting-hollow", "blacktide-bay"],
+    adjacent: ["keepers-bight", "faelindral", "glinting-hollow", "blacktide-bay", "ashenhold"],
     description:
       "Wood Elf and Halfling starting forest. Faelindral, the City in the Trees, sits here.",
     path: "M 470 130 L 455 48 L 700 40 L 820 70 L 800 130 L 780 115 L 620 95 Z",
@@ -867,6 +867,22 @@ const zones = [
         y: 70,
       },
     ],
+  },
+  {
+    id: "ashenhold",
+    name: "Ashenhold",
+    regionId: "calafrey",
+    kind: "dungeon",
+    layer: "surface",
+    levelMin: 25,
+    levelMax: 40,
+    adjacent: ["evershade-weald", "keepers-bight"],
+    description:
+      "Sangrel Fist stronghold between Evershade Weald and Keeper's Bight. A moated palisade fort and central tower sit in a forest valley, with tunnels under the tower.",
+    path: "M 500 100 L 560 90 L 580 140 L 520 155 Z",
+    labelX: 540,
+    labelY: 120,
+    camps: [],
   },
   {
     id: "faelindral",
